@@ -1,0 +1,11 @@
+*.o
+/perceptron
+*.exe
+/train
+/use
+a.c
+/test
+/misc/*
+/misc
+/datasets/qa.csv
+/datasets/dataset.parquet
