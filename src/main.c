@@ -7,8 +7,8 @@
 int main(int argc, char *argv[]) {
 
     if (argc<3) {
-        fprintf(stderr, "Usage: %s <dataset_path> <save_path> <nb_epoques> <learning_rate> <train_ratio> <N> <d> <H> <couches_cache> <HumanOutput> <graine>\n", argv[0]);
-        fprintf(stderr, "Example: %s ./datasets/corpus.txt 20 0.03 0.8 16 16 256 1 1 42\n", argv[0]);
+        fprintf(stderr, "Usage: %s <dataset_path> <save_path> <nb_epoques> <learning_rate> <train_ratio> <N> <d> <H> <couches_cache> <HumanOutput> <graine> <V_cible>\n", argv[0]);
+        fprintf(stderr, "Example: %s ./datasets/corpus.txt 20 0.03 0.8 16 16 256 1 1 42 4000\n", argv[0]);
         return 1;
     }
 
@@ -24,13 +24,14 @@ int main(int argc, char *argv[]) {
     int nb_couche_cache = (argc > 9) ? atoi(argv[9]) : 1;
     int HumanOutput = (argc > 10) ? atoi(argv[10]) : 1;
     unsigned int seed = (argc > 11) ? (unsigned int)strtoul(argv[11], NULL, 10) : (unsigned int)time(NULL);
+    int V_cible = (argc > 12) ? atoi(argv[12]) : 3000;
     
 
     srand(seed);   // avant new_network, qui choisie les poids initiaux
     if(HumanOutput==1) printf("Graine : %u\n", seed);
 
     Vocab *voc;
-    Texte *text_l = load_texte(filepath,&voc,d); // <- load text & set le nb de caractères distinct dans le text
+    Texte *text_l = load_texte(filepath,&voc,d,V_cible); // <- load text & set le nb de caractères distinct dans le text
     if(text_l==NULL) {
         printf("Erreur de chargement du texte");
         return 1;

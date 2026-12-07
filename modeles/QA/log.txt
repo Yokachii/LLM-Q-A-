@@ -1,0 +1,2 @@
+07/12/2026 15:09:46/:epoque 0 / 19 ; i : 32311 / 646239 ; lr=0.00600 perte train=6.9019 val=6.9227 perplexite val=1015.10 ; best=6.9227 [NOUVEAU MEILLEUR -> best.txt]
+

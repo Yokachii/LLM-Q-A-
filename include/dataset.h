@@ -5,6 +5,8 @@
 #define ACT_TANH 2
 #define ACT_SIG 3
 
+#include "./token.h"
+
 typedef struct couche_s
 {
     float *b;
@@ -23,9 +25,10 @@ typedef struct reseau_s {
 typedef struct {
     int V;                       // nombre de caractères distincts
     int d;                       // taille du vecteur de chaque caractère
-    int *dic;                // caractère -> indice, -1 si absent
-    unsigned char *dic_inv;  // indice -> caractère
+    // int *dic;                // caractère -> indice, -1 si absent
+    // unsigned char *dic_inv;  // indice -> caractère
     float **emb;                 // emb[indice][j] : V lignes de d floats (appris)
+    Tokenizer *tk;    // propriété du Vocab
 } Vocab; // <- table d'embeding + vocab
 
 typedef struct {
@@ -55,11 +58,10 @@ Texte *new_text(int n, Vocab *voc);
 void free_text(Texte *t);
 void free_vocab(Vocab *v);
 
-Texte *load_texte(char *path, Vocab **v, int d);
+Texte *load_texte(char *path, Vocab **v, int d, int V_cible);
 Vocab *construire_vocab(const char *path, int d);
 Texte *encoder_texte(const char *path, Vocab *voc);
 
-void display_Text(Texte t);
 void display_Vocab(Vocab v);
 
 

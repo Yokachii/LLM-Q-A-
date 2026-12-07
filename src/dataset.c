@@ -23,78 +23,58 @@ void free_vocab(Vocab *v){
         }
     }
     free(v->emb);
-    free(v->dic);
-    free(v->dic_inv);
+    bpe_free(v->tk);
     free(v);
 }
 
-void display_Text(Texte t){
-    if (t.n < 0 || (t.n > 0 && t.tok == NULL)) {
-        fprintf(stderr, "Erreur : texte invalide\n");
-        return;
+Vocab *new_vocab(Tokenizer *tk, int d){
+    Vocab *v = malloc(sizeof(Vocab));
+    v->tk = tk;
+    v->V = tk->V;
+    v->d = d;
+    v->emb = calloc((size_t)v->V, sizeof(float *));
+    for (int i = 0; i < v->V; i++) {
+        v->emb[i] = malloc(d * sizeof(float));
+        for (int j = 0; j < d; j++) v->emb[i][j] = (float)rand() / RAND_MAX - 0.5f;
     }
-
-    for(int i = 0; i < t.n; i++) {
-        unsigned char c = (unsigned char)(t.voc->dic_inv[t.tok[i]]);
-        if (isprint(c)) {
-            putchar(c);
-        } else {
-            switch (c) {
-                case '\n':
-                    printf("\\n");
-                    break;
-                case '\r':
-                    printf("\\r");
-                    break;
-                case '\t':
-                    printf("\\t");
-                    break;
-                case '\0':
-                    printf("\\0");
-                    break;
-                default:
-                    printf("\\x%02X", (unsigned int)c);
-                    break;
-            }
-        }
-    }
+    return v;
 }
 
-void display_Vocab(Vocab v){
-    if (v.V < 0 || (v.V > 0 && (v.dic == NULL || v.dic_inv == NULL))) {
-        fprintf(stderr, "Erreur : vocabulaire invalide\n");
-        return;
-    }
+// void display_Vocab(Vocab v){
+//     if (v.V < 0 || (v.V > 0 && (v.tk == NULL))) {
+//         fprintf(stderr, "Erreur : vocabulaire invalide\n");
+//         return;
+//     }
 
-    printf("Vocabulaire (%d caractères) :\n", v.V);
-    for (int i = 0; i < v.V; i++) {
-        unsigned char c = (unsigned char)v.dic_inv[i];
+//     printf("Vocabulaire (%d caractères) :\n", v.V);
+//     for (int i = 0; i < v.V; i++) {
+//         unsigned char c = (unsigned char)v.dic_inv[i];
 
-        printf("  %d : ", i);
-        if (isprint(c)) {
-            printf("'%c'", c);
-        } else {
-            switch (c) {
-                case '\n':
-                    printf("'\\n'");
-                    break;
-                case '\r':
-                    printf("'\\r'");
-                    break;
-                case '\t':
-                    printf("'\\t'");
-                    break;
-                case '\0':
-                    printf("'\\0'");
-                    break;
-                default:
-                    printf("'\\x%02X'", (unsigned int)c);
-                    break;
-            }
-        }
-        printf(" (dic[%u] = %d)\n", (unsigned int)c, v.dic[c]);
-    }
-}
+//         printf("  %d : ", i);
+//         if (isprint(c)) {
+//             printf("'%c'", c);
+//         } else {
+//             switch (c) {
+//                 case '\n':
+//                     printf("'\\n'");
+//                     break;
+//                 case '\r':
+//                     printf("'\\r'");
+//                     break;
+//                 case '\t':
+//                     printf("'\\t'");
+//                     break;
+//                 case '\0':
+//                     printf("'\\0'");
+//                     break;
+//                 default:
+//                     printf("'\\x%02X'", (unsigned int)c);
+//                     break;
+//             }
+//         }
+//         printf(" (dic[%u] = %d)\n", (unsigned int)c, v.dic[c]);
+//     }
+// }
 
 static unsigned char *lire_fichier(const char *path, long *n){
     FILE *f = fopen(path, "rb");
@@ -115,67 +95,28 @@ static unsigned char *lire_fichier(const char *path, long *n){
     *n = size;
     return buf;
 }
-
-Vocab *construire_vocab(const char *path, int d){
-    long n = 0;
-    unsigned char *buf = lire_fichier(path, &n);
-    if (buf == NULL) return NULL;
-
-    int *dic = malloc(sizeof(int) * 256);
-    unsigned char *dic_inv = malloc(256);
-    for (int i = 0; i < 256; i++) dic[i] = -1;
-
-    int V = 0;
-    for (long i = 0; i < n; i++) {
-        unsigned char c = buf[i];
-        if (dic[c] == -1) {
-            dic[c] = V;
-            dic_inv[V] = c;
-            V++;
-        }
-    }
-    free(buf);
-
-    Vocab *voc = malloc(sizeof(Vocab));
-    voc->V = V;
-    voc->d = d;
-    voc->dic = dic;
-    voc->dic_inv = realloc(dic_inv, (size_t)V);
-    voc->emb = malloc(sizeof(float *) * (size_t)V);
-    for (int i = 0; i < V; i++) {
-        voc->emb[i] = malloc(sizeof(float) * (size_t)d);
-        for (int j = 0; j < d; j++)
-            voc->emb[i][j] = (float)rand() / RAND_MAX * 2.0f - 1.0f;
-    }
-    return voc;
-}
-
 Texte *encoder_texte(const char *path, Vocab *voc){
     long n = 0;
     unsigned char *buf = lire_fichier(path, &n);
     if (buf == NULL) return NULL;
-
-    Texte *t = malloc(sizeof(Texte));
-    t->tok = malloc((size_t)n * sizeof(int));
-    t->voc = voc;
-
-    long k = 0, inconnus = 0;
-    for (long i = 0; i < n; i++) {
-        int id = voc->dic[buf[i]];
-        if (id >= 0) t->tok[k++] = id;
-        else inconnus++;
-    }
-    t->n = (int)k;
+    int *tok = malloc((size_t)n * sizeof(int));
+    long nt = bpe_encode(voc->tk, buf, n, tok);
     free(buf);
-
-    if (inconnus > 0)
-        fprintf(stderr, "Attention : %ld caractères hors vocabulaire ignorés\n", inconnus);
+    if (nt > 0) tok = realloc(tok, (size_t)nt * sizeof(int));
+    Texte *t = malloc(sizeof(Texte));
+    t->tok = tok; t->n = (int)nt; t->voc = voc;
     return t;
 }
 
-Texte *load_texte(char *path, Vocab **v, int d){
-    *v = construire_vocab(path, d);
-    if (*v == NULL) return NULL;
+
+Texte *load_texte(char *path, Vocab **v, int d, int V_cible){
+    long n = 0;
+    unsigned char *buf = lire_fichier(path, &n);
+    if (buf == NULL) return NULL;
+    Tokenizer *tk = bpe_train(buf, n, V_cible);
+    free(buf);
+    if (tk == NULL) return NULL;
+    *v = new_vocab(tk, d);
     return encoder_texte(path, *v);
 }
 
@@ -229,4 +170,4 @@ void split_texte(Texte *t, Texte **train, Texte **test, float ratio){
     *train = resTrain;
     *test = resTest;
     free_text(t);
-}
+};

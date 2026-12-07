@@ -27,6 +27,8 @@ void display_perceptron(Couche p);
 
 void generer(Modele *m, int longueur, float temperature, const int *amorce);
 
+void generer_f(Modele *m, int longueur, float temperature, const int *amorce, FILE *o);
+
 void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, float taux0, char *best_path, int NbDisplayPerEpoque);
 
 float calc_perte(Modele *m, const Texte *t, int pas);

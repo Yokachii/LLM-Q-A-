@@ -234,57 +234,35 @@ float calc_perte(Modele *m, const Texte *t, int pas){   // pas = 1 <=> tous les 
     return (float)(L / c);
 }
 
-void generer(Modele *m, int longueur, float temperature, const int *amorce){
+void generer_f(Modele *m, int longueur, float temperature, const int *amorce, FILE *o){
     int N = m->N, V = m->voc->V;
+    const Tokenizer *tk = m->voc->tk;
+    int nl = tk->base_id['\n'], consec = 0;
     int *ctx = malloc(N * sizeof(int));
     double *q = malloc(V * sizeof(double));
-
-    // Création du ctx initial
-    for (int i = 0; i < N; i++) { ctx[i] = amorce[i]; putchar(m->voc->dic_inv[ctx[i]]); }
-
-    
+    for (int i = 0; i < N; i++) ctx[i] = amorce[i];
 
     for (int s = 0; s < longueur; s++) {
         float *p = forward_modele(m, ctx);
         double somme = 0;
         for (int k = 0; k < V; k++) { q[k] = pow(p[k], 1.0 / temperature); somme += q[k]; }
-        
         double r = ((double)rand() / RAND_MAX) * somme, cumul = 0;
         int c = V - 1;
         for (int k = 0; k < V; k++) { cumul += q[k]; if (r <= cumul) { c = k; break; } }
-        putchar(m->voc->dic_inv[c]);                    // indice -> caractère
-        for (int i = 0; i < N - 1; i++) ctx[i] = ctx[i + 1];   // la fenêtre glisse
+
+        fwrite(tk->str[c], 1, tk->len[c], o);                      // le token tiré, en octets
+        for (int i = 0; i < N - 1; i++) ctx[i] = ctx[i + 1];
         ctx[N - 1] = c;
+
+        if (c == nl) { if (++consec == 2) break; }        // "\n\n" = fin de réponse
+        else consec = 0;
     }
-
-
-    putchar('\n');
+    fputc('\n', o);
     free(ctx); free(q);
 }
 
-void generer_f(Modele *m, int longueur, float temperature, const int *amorce, FILE *o){
-    int N = m->N, V = m->voc->V;
-    int *ctx = malloc(N * sizeof(int));
-    double *q = malloc(V * sizeof(double));
-
-    // Création du ctx initial
-    for (int i = 0; i < N; i++) { ctx[i] = amorce[i]; fprintf(o,"%c",m->voc->dic_inv[ctx[i]]); }
-
-    for (int s = 0; s < longueur; s++) {
-        float *p = forward_modele(m, ctx);
-        double somme = 0;
-        for (int k = 0; k < V; k++) { q[k] = pow(p[k], 1.0 / temperature); somme += q[k]; }
-        double r = ((double)rand() / RAND_MAX) * somme, cumul = 0;
-        int c = V - 1;
-        for (int k = 0; k < V; k++) { cumul += q[k]; if (r <= cumul) { c = k; break; } }
-        fprintf(o,"%c",m->voc->dic_inv[c]);                    // indice -> caractère
-        for (int i = 0; i < N - 1; i++) ctx[i] = ctx[i + 1];   // la fenêtre glisse
-        ctx[N - 1] = c;
-    }
-
-
-    fprintf(o,"\n");
-    free(ctx); free(q);
+void generer(Modele *m, int longueur, float temperature, const int *amorce){
+    generer_f(m, longueur, temperature, amorce, stdout);
 }
 
 void update_modele(Modele *m, int *ctx, int cible) {
@@ -465,7 +443,8 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
         writelog(log_file,m->name);
         fprintf(log_file,"epoque %d / %d ; lr=%.4f perte train=%.4f val=%.4f perplexite val=%.2f\n\n\n",e,maxEpoques - 1, lr, perte_train, perte_val, perplexite_val);
         fflush(log_file);
-        generer_f(m,500,0.5,val->tok,log_file);
+        bpe_decode(m->voc->tk, val->tok, m->N, log_file);            // l'amorce, pour le log
+        generer_f(m, 300, 0.7f, val->tok, log_file);
 
         if((perte_val < meilleure)){
             meilleure = perte_val;
@@ -479,13 +458,14 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
 void encoder_amorce(const Vocab *voc, const char *texte, int N, int *out){
     if (voc == NULL || texte == NULL || out == NULL || N <= 0) return;
-
-    int pad = (voc->dic[(unsigned char)' '] >= 0) ? voc->dic[(unsigned char)' '] : 0;
-    int len = (int)strlen(texte);
-    
+    long len = (long)strlen(texte);
+    int *tmp = malloc((size_t)(len + 1) * sizeof(int));
+    long nt = bpe_encode(voc->tk, (const unsigned char *)texte, len, tmp);
+    int nl = voc->tk->base_id['\n'];
+    int pad = (nl >= 0) ? nl : 0;
     for (int i = 0; i < N; i++) {
-        int idx = len - N + i;
-        int token = (idx >= 0) ? voc->dic[(unsigned char)texte[idx]] : pad;
-        out[i] = (token >= 0) ? token : pad;
+        long idx = nt - N + i;
+        out[i] = (idx >= 0) ? tmp[idx] : pad;
     }
+    free(tmp);
 }

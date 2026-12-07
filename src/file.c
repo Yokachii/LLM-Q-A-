@@ -16,6 +16,8 @@ int writelog(FILE *log_path, char *name){
     strftime(buffer, sizeof(buffer), "%d/%m/%Y %H:%M:%S", info_locale);
 
     fprintf(log_path,"%s/%s:",buffer,name);
+
+    return 1;
 };
 
 int creer_dossier(const char *dir){
@@ -34,6 +36,13 @@ long getFileSize(FILE* fp)
    size = ftell(fp);
    fseek(fp, 0, SEEK_SET);
    return size;
+}
+
+static void chemin_tokenizer(const char *chemin_modele, char *out, size_t n){
+    snprintf(out, n, "%s", chemin_modele);
+    char *slash = strrchr(out, '/');
+    if (slash) snprintf(slash + 1, n - (size_t)(slash + 1 - out), "tokenizer.txt");
+    else       snprintf(out, n, "tokenizer.txt");
 }
 
 int sauver_modele(const Modele *m, char *chemin){
@@ -105,25 +114,14 @@ int sauver_modele(const Modele *m, char *chemin){
     }
     fprintf(file,")\n");
 
-    fprintf(file, "dic : (");
-    for(int j = 0; j<voc->V; j++){
-        int value = voc->dic[j];
-        if(j==0) fprintf(file,"%d",value);
-        else fprintf(file,",%d",value);
-    }
-
-    fprintf(file, ")\ndic_inv : (");
-    for(int j = 0; j<voc->V; j++){
-        char value = voc->dic_inv[j];
-        if(j==0) fprintf(file,"'%c'",value);
-        else fprintf(file,",'%c'",value);
-    }
-    fprintf(file,")\n");
-
     if (fclose(file) != 0) {
         perror("Erreur");
         return -1;
     }
+
+    char tkp[600];
+    chemin_tokenizer(chemin, tkp, sizeof tkp);
+    if (bpe_save(m->voc->tk, tkp) != 0) return -1;
 
     return 0;
 }
@@ -527,6 +525,7 @@ Modele *charger_modele(const char *chemin){
     p++;
 
     Vocab *voc = malloc(sizeof(Vocab));
+    voc->tk = NULL;
     if (voc == NULL) {
         free_network(net);
         free(buffer);
@@ -534,20 +533,15 @@ Modele *charger_modele(const char *chemin){
     }
     voc->V = V;
     voc->d = d;
-    voc->dic = calloc(512, sizeof(int));
-    voc->dic_inv = calloc((size_t)V, sizeof(unsigned char));
-    voc->emb = malloc(sizeof(float *) * (size_t)V);
-    if (voc->dic == NULL || voc->dic_inv == NULL || voc->emb == NULL) {
-        free(voc->dic);
-        free(voc->dic_inv);
+    voc->emb = calloc((size_t)V, sizeof(float *));
+    if (voc->emb == NULL) { free(voc); free_network(net); free(buffer); return NULL; }
+    if (voc->emb == NULL) {
         free(voc->emb);
         free(voc);
         free_network(net);
         free(buffer);
         return NULL;
     }
-
-    for (int i = 0; i < 512; i++) voc->dic[i] = -1;
 
     tag = strstr(p, "emb : (");
     if (tag == NULL) {
@@ -613,26 +607,6 @@ Modele *charger_modele(const char *chemin){
         free(buffer);
         return NULL;
     }
-    p = tag + strlen(")\ndic : (");
-    for (int i = 0; i < V; i++) {
-        while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
-        if (*p == ')') break;
-        int value = (int)strtol(p, &p, 10);
-        if (i + 1 < V) {
-            while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
-            if (*p != ',') {
-                free_vocab(voc);
-                free_network(net);
-                free(buffer);
-                return NULL;
-            }
-            p++;
-        }
-        if (value >= 0 && value < V) {
-            voc->dic_inv[value] = (unsigned char)i;
-            voc->dic[(unsigned char)i] = value;
-        }
-    }
 
     tag = strstr(p, ")\ndic_inv : (");
     if (tag == NULL) {
@@ -663,8 +637,6 @@ Modele *charger_modele(const char *chemin){
                 default: c = *p; break;
             }
         }
-        voc->dic_inv[i] = (unsigned char)c;
-        voc->dic[(unsigned char)c] = i;
         p++;
         if (*p == '\'') p++;
         if (i + 1 < V) {
@@ -680,6 +652,16 @@ Modele *charger_modele(const char *chemin){
     }
 
     free(buffer);
+
+    char tkp[600];
+    chemin_tokenizer(chemin, tkp, sizeof tkp);
+    voc->tk = bpe_load(tkp);
+    if (voc->tk == NULL || voc->tk->V != V) {
+        fprintf(stderr, "Erreur : tokenizer '%s' absent ou incompatible (V=%d attendu)\n", tkp, V);
+        free_vocab(voc);
+        free_network(net);
+        return NULL;
+    }
 
     Modele *m = malloc(sizeof(Modele));
     if (m == NULL) {
