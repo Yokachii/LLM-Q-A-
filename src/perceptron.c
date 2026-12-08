@@ -357,7 +357,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
     int *pos = malloc(ni * sizeof(int));
     for (int i = 0; i < ni; i++) pos[i] = N + i;
 
-    float meilleure = calc_perte(m, val, 1);
+    // float meilleure = calc_perte(m, val, 1);
 
     int epoques_initial = m->nbEpoque;
     int maxEpoques = epoques + m->nbEpoque;
@@ -365,11 +365,11 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
     printf("%d epoques\n",epoques);
 
     for (int e = epoques_initial; e < maxEpoques; e++) {
-        const int VSTRIDE = 10;
-        float meilleure = calc_perte(m, val, VSTRIDE);   // même sous-échantillon que les contrôles
         long total = (long)epoques * ni, step = 0;
         float lr = taux0, lr_scale = 1.0f;
         int sans_amelio = 0;
+        float meilleure = calc_perte(m, val, VSTRIDE);
+        sauver_modele(m, best_path);     // best.txt = modèle de départ, cohérent avec 'meilleure'
 
         for (int i = ni - 1; i > 0; i--) {                // Fisher-Yates
             int j = rand() % (i + 1);
@@ -415,6 +415,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
                         evt = "ROLLBACK -> retour au meilleur modele, lr reduit";
                     } else {
                         evt = "ROLLBACK impossible (best.txt illisible)";
+                        lr_scale *= DECAY_ROLLBACK;
                     }
                     sans_amelio = 0;
 

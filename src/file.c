@@ -160,11 +160,14 @@ static char *read_entire_file(const char *chemin, size_t *total_size) {
 }
 
 Modele *charger_modele(const char *chemin){
+    printf("path : %s\n",chemin);
     if (chemin == NULL) return NULL;
 
     size_t size = 0;
     char *buffer = read_entire_file(chemin, &size);
+    printf("size : %d\n",size);
     if (buffer == NULL) return NULL;
+    // printf("buffer : %s\n",buffer);
 
     char *p = buffer;
     int N = 0, nbEpoque = 0, nbTraining = 0, nb_layer = 0, V = 0, d = 0;
@@ -600,56 +603,56 @@ Modele *charger_modele(const char *chemin){
         }
     }
 
-    tag = strstr(p, ")\ndic : (");
-    if (tag == NULL) {
-        free_vocab(voc);
-        free_network(net);
-        free(buffer);
-        return NULL;
-    }
+    // tag = Lstrstr(p, ")\ndic : (");
+    // if (tag == NULL) {
+    //     free_vocab(voc);
+    //     free_network(net);
+    //     free(buffer);
+    //     return NULL;
+    // }
 
-    tag = strstr(p, ")\ndic_inv : (");
-    if (tag == NULL) {
-        free_vocab(voc);
-        free_network(net);
-        free(buffer);
-        return NULL;
-    }
-    p = tag + strlen(")\ndic_inv : (");
-    for (int i = 0; i < V; i++) {
-        while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
-        if (*p == ')') break;
-        if (*p != '\'') {
-            free_vocab(voc);
-            free_network(net);
-            free(buffer);
-            return NULL;
-        }
-        p++;
-        char c = *p;
-        if (*p == '\\') {
-            p++;
-            switch (*p) {
-                case 'n': c = '\n'; break;
-                case 'r': c = '\r'; break;
-                case 't': c = '\t'; break;
-                case '0': c = '\0'; break;
-                default: c = *p; break;
-            }
-        }
-        p++;
-        if (*p == '\'') p++;
-        if (i + 1 < V) {
-            while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
-            if (*p != ',') {
-                free_vocab(voc);
-                free_network(net);
-                free(buffer);
-                return NULL;
-            }
-            p++;
-        }
-    }
+    // tag = strstr(p, ")\ndic_inv : (");
+    // if (tag == NULL) {
+    //     free_vocab(voc);
+    //     free_network(net);
+    //     free(buffer);
+    //     return NUL;
+    // }
+    // p = tag + strlen(")\ndic_inv : (");
+    // for (int i = 0; i < V; i++) {
+    //     while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
+    //     if (*p == ')') break;
+    //     if (*p != '\'') {
+    //         free_vocab(voc);
+    //         free_network(net);
+    //         free(buffer);
+    //         return NULL;
+    //     }
+    //     p++;
+    //     char c = *p;
+    //     if (*p == '\\') {
+    //         p++;
+    //         switch (*p) {
+    //             case 'n': c = '\n'; break;
+    //             case 'r': c = '\r'; break;
+    //             case 't': c = '\t'; break;
+    //             case '0': c = '\0'; break;
+    //             default: c = *p; break;
+    //         }
+    //     }
+    //     p++;
+    //     if (*p == '\'') p++;
+    //     if (i + 1 < V) {
+    //         while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
+    //         if (*p != ',') {
+    //             free_vocab(voc);
+    //             free_network(net);
+    //             free(buffer);
+    //             return NULL;
+    //         }
+    //         p++;
+    //     }
+    // }
 
     free(buffer);
 

@@ -50,6 +50,10 @@ int main(int argc, char *argv[]) {
     
     split_texte(text_l,&tr,&tt,train_ratio);
 
+    long P = (long)voc->V * d;
+    for (int l = 0; l < n->nb_layer; l++) P += (long)n->Layers[l]->nb_neuronnes * (n->Layers[l]->dim + 1);
+    printf("%ld paramètres, %d tokens d'entraînement => %.1f tokens/paramètre\n", P, tr->n, (double)tr->n / P);
+
     int isFreed = 0;
 
     if(tt->n==0){
