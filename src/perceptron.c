@@ -330,7 +330,6 @@ void displayPerfs(Modele *m, const Texte *t){
     float Lt = calc_perte(m, t, 1);
     printf("perte train=%.4f perplexite val=%.2f\n",Lt, expf(Lt));
 }
-
 void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, float taux0, char *savepath, int NbDisplayPerEpoque){
 
     char best_path[512], last_path[512], log_path[512];
@@ -338,43 +337,47 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
     snprintf(last_path, sizeof last_path, "%s/last.txt", savepath);
     snprintf(log_path,  sizeof log_path,  "%s/log.txt", savepath);
 
-    FILE *log_file = fopen(log_path,"ab");
+    FILE *log_file = fopen(log_path, "ab");
+    if (log_file == NULL) { perror(log_path); return; }
 
     // Réglages
     const int   VSTRIDE        = 10;     // sous-échantillon fixe de val pour toutes les décisions
     const float TOL_ROLLBACK   = 0.01f;  // retour au meilleur si val > best * (1 + tol)
     const float DECAY_ROLLBACK = 0.7f;   // lr *= 0.7 après un retour
-    const int   PATIENCE       = 3;      // contrôles sans amélioration avant de baisser le lr
-    const float DECAY_PLATEAU  = 0.5f;
+    const int   PATIENCE       = 8;      // le cosinus décroit déjà : le plateau n'est qu'un filet
+    const float DECAY_PLATEAU  = 0.7f;
+    const float LR_SCALE_MIN   = 0.25f;  // le lr ne tombe jamais sous 25 % du cosinus
 
+    m->nbTraining = m->nbTraining + 1;
+    m->version = m->version + 0.1;
 
-    m->nbTraining=m->nbTraining+1;
-    m->version=m->version+0.1;
-
-    int N = m->N;      // Taille du ctx
-    int ni = train->n - N; // Taille du texte - taille ctx -> nombre d'incrementation possible avant de depasser
-    int modDisplayNi = (int)ni/NbDisplayPerEpoque;
+    int N = m->N;
+    int ni = train->n - N;
+    if (NbDisplayPerEpoque < 1) NbDisplayPerEpoque = 1;
+    int modDisplayNi = ni / NbDisplayPerEpoque;
+    if (modDisplayNi < 1) modDisplayNi = 1;
     int *pos = malloc(ni * sizeof(int));
     for (int i = 0; i < ni; i++) pos[i] = N + i;
-
-    // float meilleure = calc_perte(m, val, 1);
 
     int epoques_initial = m->nbEpoque;
     int maxEpoques = epoques + m->nbEpoque;
 
-    printf("%d epoques\n",epoques);
+    // État de la run declare hors boucl
+    long total = (long)epoques * ni, step = 0;
+    float lr = taux0, lr_scale = 1.0f;
+    int sans_amelio = 0;
+    float meilleure = calc_perte(m, val, VSTRIDE);
+    sauver_modele(m, best_path);     // best.txt = modèle de départ, cohérent avec 'meilleure'
+
+    printf("%d epoques, perte val de depart (stride %d) = %.4f\n", epoques, VSTRIDE, meilleure);
 
     for (int e = epoques_initial; e < maxEpoques; e++) {
-        long total = (long)epoques * ni, step = 0;
-        float lr = taux0, lr_scale = 1.0f;
-        int sans_amelio = 0;
-        float meilleure = calc_perte(m, val, VSTRIDE);
-        sauver_modele(m, best_path);     // best.txt = modèle de départ, cohérent avec 'meilleure'
 
         for (int i = ni - 1; i > 0; i--) {                // Fisher-Yates
             int j = rand() % (i + 1);
             int tmp = pos[i]; pos[i] = pos[j]; pos[j] = tmp;
         }
+
         for (int i = 0; i < ni; i++, step++) {
             lr = lr_scale * taux0 * (0.02f + 0.98f * 0.5f * (1.0f + cosf(3.14159265f * (float)step / (float)total)));
             for (int l = 0; l < m->net->nb_layer; l++) m->net->Layers[l]->taux = lr;
@@ -384,6 +387,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
             if ((i + 1) % modDisplayNi == 0 || i == ni - 1) {
                 if (i == ni - 1) m->nbEpoque = m->nbEpoque + 1;
+
                 float perte_train = calc_perte(m, train, 20);
                 float perte_val   = calc_perte(m, val, VSTRIDE);
                 const char *evt = "";
@@ -395,7 +399,6 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
                     evt = "NOUVEAU MEILLEUR -> best.txt";
 
                 } else if (perte_val > meilleure * (1.0f + TOL_ROLLBACK)) {
-                    // RETOUR au meilleur modèle : on relit best.txt dans un modèle temporaire
                     Modele *b = charger_modele(best_path);
                     if (b != NULL) {
                         for (int l = 0; l < m->net->nb_layer; l++) {
@@ -410,13 +413,11 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
                         Reseau *bn = b->net; Vocab *bv = b->voc;
                         free_modele(b); free_network(bn); free_vocab(bv);
-
-                        lr_scale *= DECAY_ROLLBACK;
                         evt = "ROLLBACK -> retour au meilleur modele, lr reduit";
                     } else {
                         evt = "ROLLBACK impossible (best.txt illisible)";
-                        lr_scale *= DECAY_ROLLBACK;
                     }
+                    lr_scale *= DECAY_ROLLBACK;
                     sans_amelio = 0;
 
                 } else if (++sans_amelio >= PATIENCE) {
@@ -424,36 +425,27 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
                     sans_amelio = 0;
                     evt = "plateau -> lr reduit";
                 }
+                if (lr_scale < LR_SCALE_MIN) lr_scale = LR_SCALE_MIN;
 
-                sauver_modele(m, last_path);              // état courant (après rollback éventuel)
+                sauver_modele(m, last_path);
 
                 writelog(log_file, m->name);
                 fprintf(log_file, "epoque %d / %d ; i : %d / %d ; lr=%.5f perte train=%.4f val=%.4f perplexite val=%.2f ; best=%.4f [%s]\n\n",
                         e, maxEpoques - 1, i + 1, ni, lr, perte_train, perte_val, expf(perte_val), meilleure, evt);
                 fflush(log_file);
-                printf("e=%d %d/%d val=%.4f best=%.4f %s\n", e, i + 1, ni, perte_val, meilleure, evt);
+                printf("e=%d %d/%d lr=%.5f val=%.4f best=%.4f %s\n", e, i + 1, ni, lr, perte_val, meilleure, evt);
                 fflush(stdout);
             }
         }
 
-        m->nbEpoque=m->nbEpoque+1;
-
-        float perte_train = calc_perte(m, train, 1);
-        float perte_val = calc_perte(m, val, 1);
-        float perplexite_val = expf(perte_val);
-        writelog(log_file,m->name);
-        fprintf(log_file,"epoque %d / %d ; lr=%.4f perte train=%.4f val=%.4f perplexite val=%.2f\n\n\n",e,maxEpoques - 1, lr, perte_train, perte_val, perplexite_val);
-        fflush(log_file);
-        bpe_decode(m->voc->tk, val->tok, m->N, log_file);            // l'amorce, pour le log
+        // Fin d'époque : juste un échantillon de texte (le dernier contrôle a déjà tout logué)
+        writelog(log_file, m->name);
+        bpe_decode(m->voc->tk, val->tok, m->N, log_file);
         generer_f(m, 300, 0.7f, val->tok, log_file);
-
-        if((perte_val < meilleure)){
-            meilleure = perte_val;
-            sauver_modele(m, best_path);
-        }
-
+        fflush(log_file);
     }
 
+    fclose(log_file);
     free(pos);
 }
 
