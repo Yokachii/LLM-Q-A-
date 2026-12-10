@@ -165,9 +165,7 @@ Modele *charger_modele(const char *chemin){
 
     size_t size = 0;
     char *buffer = read_entire_file(chemin, &size);
-    printf("size : %d\n",size);
     if (buffer == NULL) return NULL;
-    // printf("buffer : %s\n",buffer);
 
     char *p = buffer;
     int N = 0, nbEpoque = 0, nbTraining = 0, nb_layer = 0, V = 0, d = 0;
@@ -528,16 +526,16 @@ Modele *charger_modele(const char *chemin){
     p++;
 
     Vocab *voc = malloc(sizeof(Vocab));
-    voc->tk = NULL;
+    
     if (voc == NULL) {
         free_network(net);
         free(buffer);
         return NULL;
     }
+    voc->tk = NULL;
     voc->V = V;
     voc->d = d;
     voc->emb = calloc((size_t)V, sizeof(float *));
-    if (voc->emb == NULL) { free(voc); free_network(net); free(buffer); return NULL; }
     if (voc->emb == NULL) {
         free(voc->emb);
         free(voc);
@@ -686,10 +684,6 @@ Modele *charger_modele(const char *chemin){
     m->a = malloc(sizeof(float *) * (size_t)net->nb_layer);
     m->delta = malloc(sizeof(float *) * (size_t)net->nb_layer);
     if (m->x == NULL || m->dx == NULL || m->a == NULL || m->delta == NULL) {
-        free(m->x);
-        free(m->dx);
-        free(m->a);
-        free(m->delta);
         free_modele(m);
         free_vocab(voc);
         free_network(net);

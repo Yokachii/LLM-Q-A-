@@ -265,11 +265,13 @@ void generer(Modele *m, int longueur, float temperature, const int *amorce){
     generer_f(m, longueur, temperature, amorce, stdout);
 }
 
-void update_modele(Modele *m, int *ctx, int cible) {
+float update_modele(Modele *m, int *ctx, int cible) {
     Reseau *net = m->net;
     int L = net->nb_layer, N = m->N, d = m->voc->d;
-    float *p = forward_modele(m, ctx);
 
+
+    float *p = forward_modele(m, ctx);
+    float perte = -logf(fmaxf(p[cible], 1e-12f));
 
     // delta de sortie
     int V = net->Layers[L-1]->nb_neuronnes;
@@ -298,15 +300,6 @@ void update_modele(Modele *m, int *ctx, int cible) {
         const float *w = c0->poids[j];
         for (int i = 0; i < c0->dim; i++) m->dx[i] += w[i] * dj;
     }
-    
-    
-    // // gradient par rapport à l'entrée : AVANT de modifier les poids de la couche 0
-    // Couche *c0 = net->Layers[0];
-    // for (int i = 0; i < c0->dim; i++) {
-    //     float s = 0;
-    //     for (int j = 0; j < c0->nb_neuronnes; j++) s += c0->poids[j][i] * m->delta[0][j];
-    //     m->dx[i] = s;
-    // }
 
     // poids et biais de toutes les couches
     for (int l = 0; l < L; l++) {
@@ -324,6 +317,8 @@ void update_modele(Modele *m, int *ctx, int cible) {
     for (int k = 0; k < N; k++)
         for (int j = 0; j < d; j++)
             m->voc->emb[ctx[k]][j] -= lr * m->dx[k*d + j];
+
+    return perte;
 }
 
 void displayPerfs(Modele *m, const Texte *t){
@@ -347,6 +342,8 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
     const int   PATIENCE       = 8;      // le cosinus décroit déjà : le plateau n'est qu'un filet
     const float DECAY_PLATEAU  = 0.7f;
     const float LR_SCALE_MIN   = 0.25f;  // le lr ne tombe jamais sous 25 % du cosinus
+
+    double somme_train = 0; long n_train = 0;
 
     m->nbTraining = m->nbTraining + 1;
     m->version = m->version + 0.1;
@@ -383,12 +380,15 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
             for (int l = 0; l < m->net->nb_layer; l++) m->net->Layers[l]->taux = lr;
 
             int t = pos[i];
-            update_modele(m, train->tok + t - N, train->tok[t]);
+            somme_train += update_modele(m, train->tok + t - N, train->tok[t]);
+            n_train++;
 
             if ((i + 1) % modDisplayNi == 0 || i == ni - 1) {
                 if (i == ni - 1) m->nbEpoque = m->nbEpoque + 1;
 
-                float perte_train = calc_perte(m, train, 20);
+                float perte_train = somme_train / n_train;
+                somme_train = 0;
+                n_train = 0;
                 float perte_val   = calc_perte(m, val, VSTRIDE);
                 const char *evt = "";
 

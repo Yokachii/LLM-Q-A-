@@ -367,3 +367,94 @@ R: Censée 2. Élaborence d'économie intelligence articles villes pour réussir
 
 10/12/2026 10:22:09/:epoque 6 / 8 ; i : 2047140 / 2408409 ; lr=0.00002 perte train=2.7821 val=3.1559 perplexite val=23.47 ; best=3.1541 []
 
+10/12/2026 10:23:39/:epoque 6 / 8 ; i : 2167560 / 2408409 ; lr=0.00002 perte train=2.7817 val=3.1554 perplexite val=23.46 ; best=3.1541 []
+
+10/12/2026 10:25:20/:epoque 6 / 8 ; i : 2287980 / 2408409 ; lr=0.00002 perte train=2.7814 val=3.1550 perplexite val=23.45 ; best=3.1541 []
+
+10/12/2026 10:26:41/:epoque 6 / 8 ; i : 2408400 / 2408409 ; lr=0.00002 perte train=2.7814 val=3.1548 perplexite val=23.45 ; best=3.1541 []
+
+10/12/2026 10:27:04/:epoque 6 / 8 ; i : 2408409 / 2408409 ; lr=0.00002 perte train=2.7814 val=3.1548 perplexite val=23.45 ; best=3.1541 []
+
+10/12/2026 10:27:04/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous plus une façon de charge peut aider à réduire les émissions socialisés par le titre du pomme, des machines souvent un sentir de s'animitez à des logos, des pâtes et des plus ibles et d'eau au capital pour leur banque avec un seul de frisson d'auches. Pourriez-vous touchant.
+
+
+10/12/2026 10:28:22/:epoque 7 / 8 ; i : 120420 / 2408409 ; lr=0.00002 perte train=2.7814 val=3.1544 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:29:35/:epoque 7 / 8 ; i : 240840 / 2408409 ; lr=0.00002 perte train=2.7814 val=3.1546 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:31:11/:epoque 7 / 8 ; i : 361260 / 2408409 ; lr=0.00002 perte train=2.7813 val=3.1544 perplexite val=23.44 ; best=3.1541 [plateau -> lr reduit]
+
+10/12/2026 10:32:53/:epoque 7 / 8 ; i : 481680 / 2408409 ; lr=0.00001 perte train=2.7811 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:34:12/:epoque 7 / 8 ; i : 602100 / 2408409 ; lr=0.00001 perte train=2.7810 val=3.1542 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:35:33/:epoque 7 / 8 ; i : 722520 / 2408409 ; lr=0.00001 perte train=2.7810 val=3.1543 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:37:00/:epoque 7 / 8 ; i : 842940 / 2408409 ; lr=0.00001 perte train=2.7809 val=3.1546 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:38:36/:epoque 7 / 8 ; i : 963360 / 2408409 ; lr=0.00001 perte train=2.7808 val=3.1545 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:39:49/:epoque 7 / 8 ; i : 1083780 / 2408409 ; lr=0.00001 perte train=2.7808 val=3.1546 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:41:05/:epoque 7 / 8 ; i : 1204200 / 2408409 ; lr=0.00001 perte train=2.7807 val=3.1546 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:42:30/:epoque 7 / 8 ; i : 1324620 / 2408409 ; lr=0.00001 perte train=2.7806 val=3.1544 perplexite val=23.44 ; best=3.1541 [plateau -> lr reduit]
+
+10/12/2026 10:43:45/:epoque 7 / 8 ; i : 1445040 / 2408409 ; lr=0.00001 perte train=2.7806 val=3.1545 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:45:17/:epoque 7 / 8 ; i : 1565460 / 2408409 ; lr=0.00001 perte train=2.7805 val=3.1543 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 10:46:41/:epoque 7 / 8 ; i : 1685880 / 2408409 ; lr=0.00001 perte train=2.7805 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:47:58/:epoque 7 / 8 ; i : 1806300 / 2408409 ; lr=0.00001 perte train=2.7804 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:49:14/:epoque 7 / 8 ; i : 1926720 / 2408409 ; lr=0.00000 perte train=2.7804 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:50:33/:epoque 7 / 8 ; i : 2047140 / 2408409 ; lr=0.00000 perte train=2.7803 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:51:53/:epoque 7 / 8 ; i : 2167560 / 2408409 ; lr=0.00000 perte train=2.7803 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:53:07/:epoque 7 / 8 ; i : 2287980 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 [plateau -> lr reduit]
+
+10/12/2026 10:54:22/:epoque 7 / 8 ; i : 2408400 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:54:43/:epoque 7 / 8 ; i : 2408409 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:54:43/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous que cela ? Explique comme si j'avais cinq ans.
+R: Applon a-t-il de vous donner que ce n'est pas une chempignée ? Explique comme si j'avais cinq ans.
+R: Syball s'engagne au bond joyeux examen.
+R: Internet des sites web - Grix Manheica, Reddographe #Automie League : Un examensibilité et mort qu'elle remise de Python, il n'y autiers et des réseaux sociaux. Elle a rencontré une chaleureuse du modigne de côté deux objets. D'autres opérations personnelles.
+
+
+10/12/2026 10:55:55/:epoque 8 / 8 ; i : 120420 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:57:08/:epoque 8 / 8 ; i : 240840 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:58:21/:epoque 8 / 8 ; i : 361260 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 10:59:31/:epoque 8 / 8 ; i : 481680 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 11:00:42/:epoque 8 / 8 ; i : 602100 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 11:01:59/:epoque 8 / 8 ; i : 722520 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 [plateau -> lr reduit]
+
+10/12/2026 11:03:19/:epoque 8 / 8 ; i : 842940 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 11:04:40/:epoque 8 / 8 ; i : 963360 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1541 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 11:06:02/:epoque 8 / 8 ; i : 1083780 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 11:07:21/:epoque 8 / 8 ; i : 1204200 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 11:08:32/:epoque 8 / 8 ; i : 1324620 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 11:09:43/:epoque 8 / 8 ; i : 1445040 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1542 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 11:10:57/:epoque 8 / 8 ; i : 1565460 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1543 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 11:12:08/:epoque 8 / 8 ; i : 1685880 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1543 perplexite val=23.44 ; best=3.1541 [plateau -> lr reduit]
+
+10/12/2026 11:13:19/:epoque 8 / 8 ; i : 1806300 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1543 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 11:14:32/:epoque 8 / 8 ; i : 1926720 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1543 perplexite val=23.44 ; best=3.1541 []
+

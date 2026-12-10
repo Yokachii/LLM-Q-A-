@@ -129,7 +129,7 @@ void bpe_decode(const Tokenizer *t, const int *tok, long n, FILE *o){
 }
 
 void bpe_decode_o(const Tokenizer *t, const int *tok, long n){
-    for (long i = 0; i < n; i++) printf("tok : %s\n",t->str[tok[i]]);
+    for (long i = 0; i < n; i++) printf("tok : %.*s\n", t->len[tok[i]], t->str[tok[i]]);
 }
 
 int bpe_save(const Tokenizer *t, const char *path){

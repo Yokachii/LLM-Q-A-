@@ -8,7 +8,7 @@ int main(int argc, char *argv[]) {
 
     if (argc<3) {
         fprintf(stderr, "Usage: %s <dataset_path> <save_path> <nb_epoques> <learning_rate> <train_ratio> <N> <d> <H> <couches_cache> <HumanOutput> <graine> <V_cible>\n", argv[0]);
-        fprintf(stderr, "Example: %s ./datasets/corpus.txt 20 0.03 0.8 16 16 256 1 1 42 4000\n", argv[0]);
+        fprintf(stderr, "Example: %s ./datasets/corpus.txt ./modeles/QA2/ 20 0.03 0.8 16 16 256 1 1 42 4000\n", argv[0]);
         return 1;
     }
 
@@ -25,6 +25,13 @@ int main(int argc, char *argv[]) {
     int HumanOutput = (argc > 10) ? atoi(argv[10]) : 1;
     unsigned int seed = (argc > 11) ? (unsigned int)strtoul(argv[11], NULL, 10) : (unsigned int)time(NULL);
     int V_cible = (argc > 12) ? atoi(argv[12]) : 3000;
+
+    if (nb_epoques < 1 || taux <= 0 || taux > 0.1f || train_ratio <= 0 || train_ratio >= 1
+        || N < 1 || d < 1 || H < 1 || nb_couche_cache < 0 || V_cible < 100) {
+        fprintf(stderr, "Arguments invalides (argument oublié ou décalé ?)\n"); return 1;
+    }
+
+    creer_dossier(savepath);
     
 
     srand(seed);   // avant new_network, qui choisie les poids initiaux

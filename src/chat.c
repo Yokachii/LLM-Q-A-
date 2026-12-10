@@ -23,7 +23,7 @@ int main(int argc, char *argv[]) {
     printf("Question > ");
     while (fgets(question, sizeof question, stdin) && question[0] != '\n') {
         question[strcspn(question, "\n")] = '\0';
-        snprintf(prompt, sizeof prompt, "Q: %s\nR:\n", question);
+        snprintf(prompt, sizeof prompt, "Q: %s\nR: ", question);
         encoder_amorce(voc, prompt, m->N, amorce);
         generer_f(m, taille, temp, amorce, stdout);
         printf("Question > ");
