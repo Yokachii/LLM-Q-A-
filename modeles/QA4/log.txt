@@ -1,0 +1,369 @@
+09/12/2026 10:07:20/:epoque 0 / 19 ; i : 120420 / 2408409 ; lr=0.00300 perte train=5.9063 val=5.9150 perplexite val=370.57 ; best=5.9150 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:09:00/:epoque 0 / 19 ; i : 240840 / 2408409 ; lr=0.00300 perte train=5.3423 val=5.3632 perplexite val=213.41 ; best=5.3632 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:10:36/:epoque 0 / 19 ; i : 361260 / 2408409 ; lr=0.00300 perte train=4.9633 val=4.9921 perplexite val=147.24 ; best=4.9921 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:12:09/:epoque 0 / 19 ; i : 481680 / 2408409 ; lr=0.00300 perte train=4.7063 val=4.7452 perplexite val=115.03 ; best=4.7452 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:13:50/:epoque 0 / 19 ; i : 602100 / 2408409 ; lr=0.00300 perte train=4.5172 val=4.5548 perplexite val=95.08 ; best=4.5548 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:16:07/:epoque 0 / 19 ; i : 722520 / 2408409 ; lr=0.00300 perte train=4.3778 val=4.4083 perplexite val=82.13 ; best=4.4083 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:18:41/:epoque 0 / 19 ; i : 842940 / 2408409 ; lr=0.00300 perte train=4.2630 val=4.2950 perplexite val=73.33 ; best=4.2950 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:22:54/:epoque 0 / 19 ; i : 963360 / 2408409 ; lr=0.00300 perte train=4.1695 val=4.2059 perplexite val=67.08 ; best=4.2059 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:26:08/:epoque 0 / 19 ; i : 1083780 / 2408409 ; lr=0.00300 perte train=4.0878 val=4.1107 perplexite val=60.99 ; best=4.1107 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 10:28:28/:epoque 0 / 19 ; i : 1204200 / 2408409 ; lr=0.00300 perte train=4.0206 val=4.0661 perplexite val=58.33 ; best=4.0661 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:32:06/:epoque 0 / 19 ; i : 1324620 / 2408409 ; lr=0.00299 perte train=3.9610 val=4.0130 perplexite val=55.31 ; best=4.0130 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:34:28/:epoque 0 / 19 ; i : 1445040 / 2408409 ; lr=0.00299 perte train=3.9108 val=3.9616 perplexite val=52.54 ; best=3.9616 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:36:46/:epoque 0 / 19 ; i : 1565460 / 2408409 ; lr=0.00299 perte train=3.8554 val=3.9060 perplexite val=49.70 ; best=3.9060 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:38:11/:epoque 0 / 19 ; i : 1685880 / 2408409 ; lr=0.00299 perte train=3.8176 val=3.8855 perplexite val=48.69 ; best=3.8855 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:39:22/:epoque 0 / 19 ; i : 1806300 / 2408409 ; lr=0.00299 perte train=3.7812 val=3.8500 perplexite val=46.99 ; best=3.8500 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:40:34/:epoque 0 / 19 ; i : 1926720 / 2408409 ; lr=0.00299 perte train=3.7435 val=3.8201 perplexite val=45.61 ; best=3.8201 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:41:46/:epoque 0 / 19 ; i : 2047140 / 2408409 ; lr=0.00299 perte train=3.7264 val=3.8081 perplexite val=45.06 ; best=3.8081 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:42:56/:epoque 0 / 19 ; i : 2167560 / 2408409 ; lr=0.00299 perte train=3.6803 val=3.7656 perplexite val=43.19 ; best=3.7656 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:44:07/:epoque 0 / 19 ; i : 2287980 / 2408409 ; lr=0.00298 perte train=3.6714 val=3.7512 perplexite val=42.57 ; best=3.7512 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:45:18/:epoque 0 / 19 ; i : 2408400 / 2408409 ; lr=0.00298 perte train=3.6353 val=3.7284 perplexite val=41.61 ; best=3.7284 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:45:39/:epoque 0 / 19 ; i : 2408409 / 2408409 ; lr=0.00298 perte train=3.6353 val=3.7280 perplexite val=41.60 ; best=3.7280 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:45:39/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous fournir plus de contexte ou de nouveau placement des clients dans des planifiés par l'océoration et sa rapitation et la ferte.
+
+
+09/12/2026 13:46:49/:epoque 1 / 19 ; i : 120420 / 2408409 ; lr=0.00298 perte train=3.6127 val=3.7110 perplexite val=40.89 ; best=3.7110 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:48:00/:epoque 1 / 19 ; i : 240840 / 2408409 ; lr=0.00298 perte train=3.6089 val=3.7219 perplexite val=41.34 ; best=3.7110 []
+
+09/12/2026 13:49:11/:epoque 1 / 19 ; i : 361260 / 2408409 ; lr=0.00298 perte train=3.5993 val=3.7041 perplexite val=40.61 ; best=3.7041 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:50:21/:epoque 1 / 19 ; i : 481680 / 2408409 ; lr=0.00297 perte train=3.5604 val=3.6734 perplexite val=39.39 ; best=3.6734 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:51:32/:epoque 1 / 19 ; i : 602100 / 2408409 ; lr=0.00297 perte train=3.5546 val=3.6686 perplexite val=39.20 ; best=3.6686 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:52:49/:epoque 1 / 19 ; i : 722520 / 2408409 ; lr=0.00297 perte train=3.5477 val=3.6642 perplexite val=39.03 ; best=3.6642 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:54:02/:epoque 1 / 19 ; i : 842940 / 2408409 ; lr=0.00297 perte train=3.5296 val=3.6603 perplexite val=38.87 ; best=3.6603 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:55:15/:epoque 1 / 19 ; i : 963360 / 2408409 ; lr=0.00296 perte train=3.5153 val=3.6329 perplexite val=37.82 ; best=3.6329 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:56:29/:epoque 1 / 19 ; i : 1083780 / 2408409 ; lr=0.00296 perte train=3.4968 val=3.6282 perplexite val=37.64 ; best=3.6282 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 13:57:41/:epoque 1 / 19 ; i : 1204200 / 2408409 ; lr=0.00296 perte train=3.4896 val=3.6288 perplexite val=37.67 ; best=3.6282 []
+
+09/12/2026 13:58:55/:epoque 1 / 19 ; i : 1324620 / 2408409 ; lr=0.00296 perte train=3.4795 val=3.6114 perplexite val=37.02 ; best=3.6114 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:00:08/:epoque 1 / 19 ; i : 1445040 / 2408409 ; lr=0.00295 perte train=3.4714 val=3.5988 perplexite val=36.55 ; best=3.5988 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:01:23/:epoque 1 / 19 ; i : 1565460 / 2408409 ; lr=0.00295 perte train=3.4634 val=3.5945 perplexite val=36.40 ; best=3.5945 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:02:37/:epoque 1 / 19 ; i : 1685880 / 2408409 ; lr=0.00295 perte train=3.4649 val=3.6006 perplexite val=36.62 ; best=3.5945 []
+
+09/12/2026 14:03:51/:epoque 1 / 19 ; i : 1806300 / 2408409 ; lr=0.00294 perte train=3.4491 val=3.5980 perplexite val=36.52 ; best=3.5945 []
+
+09/12/2026 14:05:05/:epoque 1 / 19 ; i : 1926720 / 2408409 ; lr=0.00294 perte train=3.4452 val=3.5745 perplexite val=35.68 ; best=3.5745 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:06:19/:epoque 1 / 19 ; i : 2047140 / 2408409 ; lr=0.00294 perte train=3.4234 val=3.5706 perplexite val=35.54 ; best=3.5706 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:07:34/:epoque 1 / 19 ; i : 2167560 / 2408409 ; lr=0.00294 perte train=3.4222 val=3.5582 perplexite val=35.10 ; best=3.5582 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:08:48/:epoque 1 / 19 ; i : 2287980 / 2408409 ; lr=0.00293 perte train=3.4094 val=3.5533 perplexite val=34.93 ; best=3.5533 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:10:03/:epoque 1 / 19 ; i : 2408400 / 2408409 ; lr=0.00293 perte train=3.4099 val=3.5722 perplexite val=35.59 ; best=3.5533 []
+
+09/12/2026 14:10:23/:epoque 1 / 19 ; i : 2408409 / 2408409 ; lr=0.00293 perte train=3.4148 val=3.5768 perplexite val=35.76 ; best=3.5533 []
+
+09/12/2026 14:10:23/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous des quats ? C'exbais ? Explique comme si j'avais cinq ans.
+R: Les personnages d'un taux d'intelligence artificielle ? - Que sont que je n'ai pas accer en nous aider à des informations sur le mas et vous n'a pas utilisé pour le mieux vous placer ou utilisées.
+
+
+09/12/2026 14:11:38/:epoque 2 / 19 ; i : 120420 / 2408409 ; lr=0.00292 perte train=3.3935 val=3.5606 perplexite val=35.19 ; best=3.5533 []
+
+09/12/2026 14:12:54/:epoque 2 / 19 ; i : 240840 / 2408409 ; lr=0.00292 perte train=3.3829 val=3.5589 perplexite val=35.12 ; best=3.5533 []
+
+09/12/2026 14:14:09/:epoque 2 / 19 ; i : 361260 / 2408409 ; lr=0.00292 perte train=3.3696 val=3.5476 perplexite val=34.73 ; best=3.5476 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:15:23/:epoque 2 / 19 ; i : 481680 / 2408409 ; lr=0.00291 perte train=3.3788 val=3.5502 perplexite val=34.82 ; best=3.5476 []
+
+09/12/2026 14:16:38/:epoque 2 / 19 ; i : 602100 / 2408409 ; lr=0.00291 perte train=3.3637 val=3.5373 perplexite val=34.37 ; best=3.5373 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:18:07/:epoque 2 / 19 ; i : 722520 / 2408409 ; lr=0.00291 perte train=3.3734 val=3.5526 perplexite val=34.90 ; best=3.5373 []
+
+09/12/2026 14:19:18/:epoque 2 / 19 ; i : 842940 / 2408409 ; lr=0.00290 perte train=3.3803 val=3.5472 perplexite val=34.72 ; best=3.5373 []
+
+09/12/2026 14:20:29/:epoque 2 / 19 ; i : 963360 / 2408409 ; lr=0.00290 perte train=3.3627 val=3.5424 perplexite val=34.55 ; best=3.5373 []
+
+09/12/2026 14:21:42/:epoque 2 / 19 ; i : 1083780 / 2408409 ; lr=0.00289 perte train=3.3549 val=3.5383 perplexite val=34.41 ; best=3.5373 []
+
+09/12/2026 14:22:53/:epoque 2 / 19 ; i : 1204200 / 2408409 ; lr=0.00289 perte train=3.3402 val=3.5301 perplexite val=34.13 ; best=3.5301 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:24:04/:epoque 2 / 19 ; i : 1324620 / 2408409 ; lr=0.00288 perte train=3.3388 val=3.5250 perplexite val=33.95 ; best=3.5250 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:25:15/:epoque 2 / 19 ; i : 1445040 / 2408409 ; lr=0.00288 perte train=3.3312 val=3.5177 perplexite val=33.71 ; best=3.5177 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:26:26/:epoque 2 / 19 ; i : 1565460 / 2408409 ; lr=0.00287 perte train=3.3240 val=3.5048 perplexite val=33.27 ; best=3.5048 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:27:37/:epoque 2 / 19 ; i : 1685880 / 2408409 ; lr=0.00287 perte train=3.3342 val=3.5227 perplexite val=33.88 ; best=3.5048 []
+
+09/12/2026 14:28:48/:epoque 2 / 19 ; i : 1806300 / 2408409 ; lr=0.00286 perte train=3.3194 val=3.5085 perplexite val=33.40 ; best=3.5048 []
+
+09/12/2026 14:29:58/:epoque 2 / 19 ; i : 1926720 / 2408409 ; lr=0.00286 perte train=3.3180 val=3.5165 perplexite val=33.67 ; best=3.5048 []
+
+09/12/2026 14:31:09/:epoque 2 / 19 ; i : 2047140 / 2408409 ; lr=0.00286 perte train=3.3052 val=3.5075 perplexite val=33.37 ; best=3.5048 []
+
+09/12/2026 14:32:25/:epoque 2 / 19 ; i : 2167560 / 2408409 ; lr=0.00285 perte train=3.2997 val=3.4979 perplexite val=33.05 ; best=3.4979 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:33:36/:epoque 2 / 19 ; i : 2287980 / 2408409 ; lr=0.00284 perte train=3.2898 val=3.4891 perplexite val=32.76 ; best=3.4891 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:34:46/:epoque 2 / 19 ; i : 2408400 / 2408409 ; lr=0.00284 perte train=3.2984 val=3.4912 perplexite val=32.83 ; best=3.4891 []
+
+09/12/2026 14:35:07/:epoque 2 / 19 ; i : 2408409 / 2408409 ; lr=0.00284 perte train=3.2962 val=3.4891 perplexite val=32.76 ; best=3.4891 []
+
+09/12/2026 14:35:07/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous s'il vous plaît fournir plus de contexte ou des préditions pour savoir quels alimentaires réussir des données, des rayonnes de collecture, des yeux sont des compagnis sont des clients d'apprentissage automatique. Vous devriez l'utilisation des propres pour réduire des denses.
+
+
+09/12/2026 14:36:18/:epoque 3 / 19 ; i : 120420 / 2408409 ; lr=0.00283 perte train=3.2744 val=3.4879 perplexite val=32.72 ; best=3.4879 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:37:30/:epoque 3 / 19 ; i : 240840 / 2408409 ; lr=0.00283 perte train=3.2800 val=3.5011 perplexite val=33.15 ; best=3.4879 []
+
+09/12/2026 14:38:43/:epoque 3 / 19 ; i : 361260 / 2408409 ; lr=0.00282 perte train=3.2745 val=3.4899 perplexite val=32.78 ; best=3.4879 []
+
+09/12/2026 14:39:54/:epoque 3 / 19 ; i : 481680 / 2408409 ; lr=0.00282 perte train=3.2758 val=3.4965 perplexite val=33.00 ; best=3.4879 []
+
+09/12/2026 14:41:06/:epoque 3 / 19 ; i : 602100 / 2408409 ; lr=0.00281 perte train=3.2780 val=3.4905 perplexite val=32.80 ; best=3.4879 []
+
+09/12/2026 14:42:20/:epoque 3 / 19 ; i : 722520 / 2408409 ; lr=0.00281 perte train=3.2750 val=3.4974 perplexite val=33.03 ; best=3.4879 []
+
+09/12/2026 14:43:34/:epoque 3 / 19 ; i : 842940 / 2408409 ; lr=0.00280 perte train=3.2677 val=3.4910 perplexite val=32.82 ; best=3.4879 []
+
+09/12/2026 14:44:48/:epoque 3 / 19 ; i : 963360 / 2408409 ; lr=0.00280 perte train=3.2614 val=3.4747 perplexite val=32.29 ; best=3.4747 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:46:03/:epoque 3 / 19 ; i : 1083780 / 2408409 ; lr=0.00279 perte train=3.2560 val=3.4917 perplexite val=32.84 ; best=3.4747 []
+
+09/12/2026 14:47:20/:epoque 3 / 19 ; i : 1204200 / 2408409 ; lr=0.00278 perte train=3.2675 val=3.4961 perplexite val=32.99 ; best=3.4747 []
+
+09/12/2026 14:48:31/:epoque 3 / 19 ; i : 1324620 / 2408409 ; lr=0.00278 perte train=3.2468 val=3.4912 perplexite val=32.82 ; best=3.4747 []
+
+09/12/2026 14:49:42/:epoque 3 / 19 ; i : 1445040 / 2408409 ; lr=0.00277 perte train=3.2491 val=3.4817 perplexite val=32.51 ; best=3.4747 []
+
+09/12/2026 14:50:52/:epoque 3 / 19 ; i : 1565460 / 2408409 ; lr=0.00276 perte train=3.2435 val=3.4941 perplexite val=32.92 ; best=3.4747 []
+
+09/12/2026 14:52:04/:epoque 3 / 19 ; i : 1685880 / 2408409 ; lr=0.00276 perte train=3.2373 val=3.4788 perplexite val=32.42 ; best=3.4747 []
+
+09/12/2026 14:53:16/:epoque 3 / 19 ; i : 1806300 / 2408409 ; lr=0.00275 perte train=3.2328 val=3.4684 perplexite val=32.08 ; best=3.4684 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:54:26/:epoque 3 / 19 ; i : 1926720 / 2408409 ; lr=0.00275 perte train=3.2352 val=3.4813 perplexite val=32.50 ; best=3.4684 []
+
+09/12/2026 14:55:37/:epoque 3 / 19 ; i : 2047140 / 2408409 ; lr=0.00274 perte train=3.2389 val=3.4788 perplexite val=32.42 ; best=3.4684 []
+
+09/12/2026 14:56:48/:epoque 3 / 19 ; i : 2167560 / 2408409 ; lr=0.00273 perte train=3.2421 val=3.4702 perplexite val=32.14 ; best=3.4684 []
+
+09/12/2026 14:57:58/:epoque 3 / 19 ; i : 2287980 / 2408409 ; lr=0.00273 perte train=3.2285 val=3.4658 perplexite val=32.00 ; best=3.4658 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:59:09/:epoque 3 / 19 ; i : 2408400 / 2408409 ; lr=0.00272 perte train=3.2212 val=3.4511 perplexite val=31.54 ; best=3.4511 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:59:30/:epoque 3 / 19 ; i : 2408409 / 2408409 ; lr=0.00272 perte train=3.2215 val=3.4508 perplexite val=31.53 ; best=3.4508 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 14:59:30/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous les prix de ses précises à faire des ventes ou les plus importantes pour entraînés selon les deux personnes qui peuvent aider parce que qu'ils sont constructivité et menture ?
+R: Les facteurs du lecuminer avec le goût noir qui ne sont pas grille, perroquement", "succès un logiciel de suivre d'échec : Les jours lutci avec le magasin pour réer un chat ?
+R: Cette avant les éléments, des salaires douce, l'utilisation de transformation.
+R: Censée 2. Élaborence d'économie intelligence articles villes pour réussir dans leur prophain et d'programmation.
+
+
+09/12/2026 15:00:46/:epoque 4 / 19 ; i : 120420 / 2408409 ; lr=0.00271 perte train=3.2160 val=3.4641 perplexite val=31.95 ; best=3.4508 []
+
+09/12/2026 15:02:06/:epoque 4 / 19 ; i : 240840 / 2408409 ; lr=0.00271 perte train=3.2081 val=3.4490 perplexite val=31.47 ; best=3.4490 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:03:20/:epoque 4 / 19 ; i : 361260 / 2408409 ; lr=0.00270 perte train=3.2082 val=3.4502 perplexite val=31.51 ; best=3.4490 []
+
+09/12/2026 15:04:36/:epoque 4 / 19 ; i : 481680 / 2408409 ; lr=0.00269 perte train=3.2165 val=3.4522 perplexite val=31.57 ; best=3.4490 []
+
+09/12/2026 15:05:46/:epoque 4 / 19 ; i : 602100 / 2408409 ; lr=0.00268 perte train=3.2018 val=3.4532 perplexite val=31.60 ; best=3.4490 []
+
+09/12/2026 15:06:57/:epoque 4 / 19 ; i : 722520 / 2408409 ; lr=0.00268 perte train=3.2044 val=3.4707 perplexite val=32.16 ; best=3.4490 []
+
+09/12/2026 15:08:08/:epoque 4 / 19 ; i : 842940 / 2408409 ; lr=0.00267 perte train=3.2048 val=3.4671 perplexite val=32.04 ; best=3.4490 []
+
+09/12/2026 15:09:18/:epoque 4 / 19 ; i : 963360 / 2408409 ; lr=0.00266 perte train=3.2119 val=3.4742 perplexite val=32.27 ; best=3.4490 []
+
+09/12/2026 15:12:28/:epoque 4 / 6 ; i : 120420 / 2408409 ; lr=0.00180 perte train=3.1279 val=3.3890 perplexite val=29.64 ; best=3.3890 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:13:43/:epoque 4 / 6 ; i : 240840 / 2408409 ; lr=0.00180 perte train=3.1088 val=3.3844 perplexite val=29.50 ; best=3.3844 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:14:54/:epoque 4 / 6 ; i : 361260 / 2408409 ; lr=0.00179 perte train=3.1019 val=3.3753 perplexite val=29.23 ; best=3.3753 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:16:06/:epoque 4 / 6 ; i : 481680 / 2408409 ; lr=0.00178 perte train=3.0891 val=3.3604 perplexite val=28.80 ; best=3.3604 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:17:18/:epoque 4 / 6 ; i : 602100 / 2408409 ; lr=0.00177 perte train=3.0851 val=3.3616 perplexite val=28.84 ; best=3.3604 []
+
+09/12/2026 15:18:30/:epoque 4 / 6 ; i : 722520 / 2408409 ; lr=0.00176 perte train=3.0792 val=3.3641 perplexite val=28.91 ; best=3.3604 []
+
+09/12/2026 15:19:41/:epoque 4 / 6 ; i : 842940 / 2408409 ; lr=0.00174 perte train=3.0740 val=3.3588 perplexite val=28.76 ; best=3.3588 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:20:53/:epoque 4 / 6 ; i : 963360 / 2408409 ; lr=0.00172 perte train=3.0694 val=3.3578 perplexite val=28.73 ; best=3.3578 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:22:04/:epoque 4 / 6 ; i : 1083780 / 2408409 ; lr=0.00170 perte train=3.0631 val=3.3516 perplexite val=28.55 ; best=3.3516 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:23:16/:epoque 4 / 6 ; i : 1204200 / 2408409 ; lr=0.00168 perte train=3.0534 val=3.3408 perplexite val=28.24 ; best=3.3408 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:24:27/:epoque 4 / 6 ; i : 1324620 / 2408409 ; lr=0.00166 perte train=3.0411 val=3.3363 perplexite val=28.12 ; best=3.3363 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:25:39/:epoque 4 / 6 ; i : 1445040 / 2408409 ; lr=0.00163 perte train=3.0355 val=3.3291 perplexite val=27.91 ; best=3.3291 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:26:51/:epoque 4 / 6 ; i : 1565460 / 2408409 ; lr=0.00160 perte train=3.0303 val=3.3224 perplexite val=27.73 ; best=3.3224 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:28:02/:epoque 4 / 6 ; i : 1685880 / 2408409 ; lr=0.00157 perte train=3.0281 val=3.3187 perplexite val=27.62 ; best=3.3187 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:29:14/:epoque 4 / 6 ; i : 1806300 / 2408409 ; lr=0.00154 perte train=3.0211 val=3.3164 perplexite val=27.56 ; best=3.3164 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:30:26/:epoque 4 / 6 ; i : 1926720 / 2408409 ; lr=0.00151 perte train=3.0144 val=3.3122 perplexite val=27.45 ; best=3.3122 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:31:40/:epoque 4 / 6 ; i : 2047140 / 2408409 ; lr=0.00147 perte train=3.0021 val=3.3000 perplexite val=27.11 ; best=3.3000 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:32:56/:epoque 4 / 6 ; i : 2167560 / 2408409 ; lr=0.00144 perte train=2.9892 val=3.2901 perplexite val=26.85 ; best=3.2901 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:34:12/:epoque 4 / 6 ; i : 2287980 / 2408409 ; lr=0.00140 perte train=2.9854 val=3.2853 perplexite val=26.72 ; best=3.2853 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:35:27/:epoque 4 / 6 ; i : 2408400 / 2408409 ; lr=0.00136 perte train=2.9822 val=3.2812 perplexite val=26.61 ; best=3.2812 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:35:49/:epoque 4 / 6 ; i : 2408409 / 2408409 ; lr=0.00136 perte train=2.9818 val=3.2807 perplexite val=26.59 ; best=3.2807 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:35:49/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous avec une famille de saléfie avec des activités et des problèmes de microsent, ainsi que nous avons russème. 2. Des véchessements et génétiques et nécessitent de cerveau de feuilles d'or des sources de jeux pour des groupes et les transférées.
+
+
+09/12/2026 15:37:04/:epoque 5 / 6 ; i : 120420 / 2408409 ; lr=0.00132 perte train=2.9718 val=3.2695 perplexite val=26.30 ; best=3.2695 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:38:19/:epoque 5 / 6 ; i : 240840 / 2408409 ; lr=0.00128 perte train=2.9643 val=3.2740 perplexite val=26.42 ; best=3.2695 []
+
+09/12/2026 15:39:34/:epoque 5 / 6 ; i : 361260 / 2408409 ; lr=0.00123 perte train=2.9574 val=3.2771 perplexite val=26.50 ; best=3.2695 []
+
+09/12/2026 15:40:49/:epoque 5 / 6 ; i : 481680 / 2408409 ; lr=0.00119 perte train=2.9504 val=3.2681 perplexite val=26.26 ; best=3.2681 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:42:04/:epoque 5 / 6 ; i : 602100 / 2408409 ; lr=0.00115 perte train=2.9456 val=3.2658 perplexite val=26.20 ; best=3.2658 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:43:19/:epoque 5 / 6 ; i : 722520 / 2408409 ; lr=0.00110 perte train=2.9355 val=3.2595 perplexite val=26.04 ; best=3.2595 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:44:34/:epoque 5 / 6 ; i : 842940 / 2408409 ; lr=0.00106 perte train=2.9285 val=3.2481 perplexite val=25.74 ; best=3.2481 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:45:49/:epoque 5 / 6 ; i : 963360 / 2408409 ; lr=0.00101 perte train=2.9188 val=3.2457 perplexite val=25.68 ; best=3.2457 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:47:04/:epoque 5 / 6 ; i : 1083780 / 2408409 ; lr=0.00096 perte train=2.9147 val=3.2409 perplexite val=25.56 ; best=3.2409 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:48:19/:epoque 5 / 6 ; i : 1204200 / 2408409 ; lr=0.00092 perte train=2.9051 val=3.2465 perplexite val=25.70 ; best=3.2409 []
+
+09/12/2026 15:49:34/:epoque 5 / 6 ; i : 1324620 / 2408409 ; lr=0.00087 perte train=2.8993 val=3.2383 perplexite val=25.49 ; best=3.2383 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:50:49/:epoque 5 / 6 ; i : 1445040 / 2408409 ; lr=0.00083 perte train=2.8927 val=3.2330 perplexite val=25.36 ; best=3.2330 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:52:05/:epoque 5 / 6 ; i : 1565460 / 2408409 ; lr=0.00078 perte train=2.8835 val=3.2291 perplexite val=25.26 ; best=3.2291 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:53:20/:epoque 5 / 6 ; i : 1685880 / 2408409 ; lr=0.00073 perte train=2.8774 val=3.2210 perplexite val=25.05 ; best=3.2210 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:54:37/:epoque 5 / 6 ; i : 1806300 / 2408409 ; lr=0.00069 perte train=2.8728 val=3.2135 perplexite val=24.87 ; best=3.2135 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:55:54/:epoque 5 / 6 ; i : 1926720 / 2408409 ; lr=0.00065 perte train=2.8635 val=3.2018 perplexite val=24.58 ; best=3.2018 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:57:09/:epoque 5 / 6 ; i : 2047140 / 2408409 ; lr=0.00060 perte train=2.8583 val=3.2032 perplexite val=24.61 ; best=3.2018 []
+
+09/12/2026 15:58:25/:epoque 5 / 6 ; i : 2167560 / 2408409 ; lr=0.00056 perte train=2.8487 val=3.1953 perplexite val=24.42 ; best=3.1953 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 15:59:40/:epoque 5 / 6 ; i : 2287980 / 2408409 ; lr=0.00052 perte train=2.8401 val=3.1881 perplexite val=24.24 ; best=3.1881 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:00:55/:epoque 5 / 6 ; i : 2408400 / 2408409 ; lr=0.00048 perte train=2.8331 val=3.1855 perplexite val=24.18 ; best=3.1855 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:01:17/:epoque 5 / 6 ; i : 2408409 / 2408409 ; lr=0.00048 perte train=2.8330 val=3.1851 perplexite val=24.17 ; best=3.1851 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:01:17/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous fournir plus de contexte ou clarifier votre question ?
+
+
+09/12/2026 16:02:32/:epoque 6 / 6 ; i : 120420 / 2408409 ; lr=0.00044 perte train=2.8298 val=3.1872 perplexite val=24.22 ; best=3.1851 []
+
+09/12/2026 16:03:48/:epoque 6 / 6 ; i : 240840 / 2408409 ; lr=0.00040 perte train=2.8269 val=3.1862 perplexite val=24.20 ; best=3.1851 []
+
+09/12/2026 16:05:02/:epoque 6 / 6 ; i : 361260 / 2408409 ; lr=0.00036 perte train=2.8244 val=3.1819 perplexite val=24.09 ; best=3.1819 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:06:18/:epoque 6 / 6 ; i : 481680 / 2408409 ; lr=0.00033 perte train=2.8189 val=3.1796 perplexite val=24.04 ; best=3.1796 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:07:34/:epoque 6 / 6 ; i : 602100 / 2408409 ; lr=0.00029 perte train=2.8168 val=3.1814 perplexite val=24.08 ; best=3.1796 []
+
+09/12/2026 16:08:49/:epoque 6 / 6 ; i : 722520 / 2408409 ; lr=0.00026 perte train=2.8135 val=3.1760 perplexite val=23.95 ; best=3.1760 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:10:05/:epoque 6 / 6 ; i : 842940 / 2408409 ; lr=0.00023 perte train=2.8080 val=3.1722 perplexite val=23.86 ; best=3.1722 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:11:19/:epoque 6 / 6 ; i : 963360 / 2408409 ; lr=0.00020 perte train=2.8059 val=3.1711 perplexite val=23.83 ; best=3.1711 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:12:36/:epoque 6 / 6 ; i : 1083780 / 2408409 ; lr=0.00018 perte train=2.8033 val=3.1685 perplexite val=23.77 ; best=3.1685 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:13:52/:epoque 6 / 6 ; i : 1204200 / 2408409 ; lr=0.00015 perte train=2.7998 val=3.1675 perplexite val=23.75 ; best=3.1675 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:15:07/:epoque 6 / 6 ; i : 1324620 / 2408409 ; lr=0.00013 perte train=2.7971 val=3.1632 perplexite val=23.65 ; best=3.1632 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:16:23/:epoque 6 / 6 ; i : 1445040 / 2408409 ; lr=0.00011 perte train=2.7951 val=3.1623 perplexite val=23.63 ; best=3.1623 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:17:39/:epoque 6 / 6 ; i : 1565460 / 2408409 ; lr=0.00009 perte train=2.7925 val=3.1607 perplexite val=23.59 ; best=3.1607 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:18:54/:epoque 6 / 6 ; i : 1685880 / 2408409 ; lr=0.00008 perte train=2.7911 val=3.1610 perplexite val=23.59 ; best=3.1607 []
+
+09/12/2026 16:20:10/:epoque 6 / 6 ; i : 1806300 / 2408409 ; lr=0.00007 perte train=2.7892 val=3.1593 perplexite val=23.55 ; best=3.1593 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:21:27/:epoque 6 / 6 ; i : 1926720 / 2408409 ; lr=0.00006 perte train=2.7884 val=3.1578 perplexite val=23.52 ; best=3.1578 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:22:43/:epoque 6 / 6 ; i : 2047140 / 2408409 ; lr=0.00005 perte train=2.7877 val=3.1570 perplexite val=23.50 ; best=3.1570 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:24:00/:epoque 6 / 6 ; i : 2167560 / 2408409 ; lr=0.00004 perte train=2.7866 val=3.1562 perplexite val=23.48 ; best=3.1562 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:25:17/:epoque 6 / 6 ; i : 2287980 / 2408409 ; lr=0.00004 perte train=2.7861 val=3.1557 perplexite val=23.47 ; best=3.1557 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:26:34/:epoque 6 / 6 ; i : 2408400 / 2408409 ; lr=0.00004 perte train=2.7852 val=3.1549 perplexite val=23.45 ; best=3.1549 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:27:03/:epoque 6 / 6 ; i : 2408409 / 2408409 ; lr=0.00004 perte train=2.7852 val=3.1549 perplexite val=23.45 ; best=3.1549 []
+
+09/12/2026 16:27:03/:pourraient avoir des résultats différents sans plus de contexte ou d'informations sur ce que vous demandez. Pourriez-vous fournir plus de contexte ou clarifier votre question ?
+
+
+09/12/2026 16:43:49/:epoque 6 / 8 ; i : 120420 / 2408409 ; lr=0.00004 perte train=2.7852 val=3.1552 perplexite val=23.46 ; best=3.1549 []
+
+09/12/2026 16:45:02/:epoque 6 / 8 ; i : 240840 / 2408409 ; lr=0.00004 perte train=2.7852 val=3.1544 perplexite val=23.44 ; best=3.1544 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:46:18/:epoque 6 / 8 ; i : 361260 / 2408409 ; lr=0.00004 perte train=2.7853 val=3.1550 perplexite val=23.45 ; best=3.1544 []
+
+09/12/2026 16:47:31/:epoque 6 / 8 ; i : 481680 / 2408409 ; lr=0.00004 perte train=2.7848 val=3.1551 perplexite val=23.46 ; best=3.1544 []
+
+09/12/2026 16:48:43/:epoque 6 / 8 ; i : 602100 / 2408409 ; lr=0.00004 perte train=2.7845 val=3.1550 perplexite val=23.45 ; best=3.1544 []
+
+09/12/2026 16:50:01/:epoque 6 / 8 ; i : 722520 / 2408409 ; lr=0.00004 perte train=2.7842 val=3.1550 perplexite val=23.45 ; best=3.1544 []
+
+09/12/2026 16:51:14/:epoque 6 / 8 ; i : 842940 / 2408409 ; lr=0.00004 perte train=2.7842 val=3.1544 perplexite val=23.44 ; best=3.1544 []
+
+09/12/2026 16:52:27/:epoque 6 / 8 ; i : 963360 / 2408409 ; lr=0.00004 perte train=2.7839 val=3.1541 perplexite val=23.43 ; best=3.1541 [NOUVEAU MEILLEUR -> best.txt]
+
+09/12/2026 16:53:39/:epoque 6 / 8 ; i : 1083780 / 2408409 ; lr=0.00004 perte train=2.7838 val=3.1552 perplexite val=23.46 ; best=3.1541 []
+
+09/12/2026 16:55:14/:epoque 6 / 8 ; i : 1204200 / 2408409 ; lr=0.00004 perte train=2.7837 val=3.1546 perplexite val=23.44 ; best=3.1541 []
+
+09/12/2026 16:56:55/:epoque 6 / 8 ; i : 1324620 / 2408409 ; lr=0.00004 perte train=2.7835 val=3.1542 perplexite val=23.43 ; best=3.1541 []
+
+10/12/2026 00:02:00/:epoque 6 / 8 ; i : 1445040 / 2408409 ; lr=0.00004 perte train=2.7833 val=3.1547 perplexite val=23.44 ; best=3.1541 []
+
+10/12/2026 08:58:33/:epoque 6 / 8 ; i : 1565460 / 2408409 ; lr=0.00004 perte train=2.7832 val=3.1552 perplexite val=23.46 ; best=3.1541 []
+
+10/12/2026 10:18:23/:epoque 6 / 8 ; i : 1685880 / 2408409 ; lr=0.00003 perte train=2.7831 val=3.1557 perplexite val=23.47 ; best=3.1541 []
+
+10/12/2026 10:19:39/:epoque 6 / 8 ; i : 1806300 / 2408409 ; lr=0.00003 perte train=2.7828 val=3.1554 perplexite val=23.46 ; best=3.1541 []
+
+10/12/2026 10:20:56/:epoque 6 / 8 ; i : 1926720 / 2408409 ; lr=0.00003 perte train=2.7826 val=3.1556 perplexite val=23.47 ; best=3.1541 [plateau -> lr reduit]
+
+10/12/2026 10:22:09/:epoque 6 / 8 ; i : 2047140 / 2408409 ; lr=0.00002 perte train=2.7821 val=3.1559 perplexite val=23.47 ; best=3.1541 []
+

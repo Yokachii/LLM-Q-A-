@@ -20,5 +20,6 @@ void bpe_decode(const Tokenizer *t, const int *tok, long n, FILE *o);
 int bpe_save(const Tokenizer *t, const char *path);
 Tokenizer *bpe_load(const char *path);
 void bpe_free(Tokenizer *t);
+void display_token(Tokenizer *t);
 
 #endif

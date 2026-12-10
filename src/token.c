@@ -128,6 +128,10 @@ void bpe_decode(const Tokenizer *t, const int *tok, long n, FILE *o){
     for (long i = 0; i < n; i++) fwrite(t->str[tok[i]], 1, t->len[tok[i]], o);
 }
 
+void bpe_decode_o(const Tokenizer *t, const int *tok, long n){
+    for (long i = 0; i < n; i++) printf("tok : %s\n",t->str[tok[i]]);
+}
+
 int bpe_save(const Tokenizer *t, const char *path){
     FILE *f = fopen(path, "w");
     if (!f) { perror(path); return -1; }
@@ -184,4 +188,10 @@ erreur:
     fclose(f);
     bpe_free(t);
     return NULL;
+}
+
+void display_token(Tokenizer *t){
+    for (int j = 0; j<t->nb_base+t->nb_merges; j++){
+        bpe_decode_o(t,&j,1);
+    }
 }

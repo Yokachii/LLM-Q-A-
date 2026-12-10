@@ -17,6 +17,8 @@ int main(int argc, char *argv[]) {
     Vocab *voc = m->voc;
     int *amorce = malloc(m->N * sizeof(int));
 
+    display_token(voc->tk);
+
     char question[1024], prompt[1200];
     printf("Question > ");
     while (fgets(question, sizeof question, stdin) && question[0] != '\n') {
