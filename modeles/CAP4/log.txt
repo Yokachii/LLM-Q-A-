@@ -1,0 +1,1959 @@
+11/12/2026 13:36:57/:epoque 0 / 49 ; i : 838 / 16778 ; lr=0.0099999756 perte train=2.5447 val=1.9113 perplexite val=6.76 ; best=1.9113 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:01/:epoque 0 / 49 ; i : 1676 / 16778 ; lr=0.0099999029 perte train=1.8862 val=1.5468 perplexite val=4.70 ; best=1.5468 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:05/:epoque 0 / 49 ; i : 2514 / 16778 ; lr=0.0099997828 perte train=1.5302 val=1.4002 perplexite val=4.06 ; best=1.4002 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:09/:epoque 0 / 49 ; i : 3352 / 16778 ; lr=0.0099996133 perte train=1.4037 val=1.2609 perplexite val=3.53 ; best=1.2609 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:13/:epoque 0 / 49 ; i : 4190 / 16778 ; lr=0.0099993963 perte train=1.2861 val=1.2306 perplexite val=3.42 ; best=1.2306 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:17/:epoque 0 / 49 ; i : 5028 / 16778 ; lr=0.0099991318 perte train=1.3546 val=1.1899 perplexite val=3.29 ; best=1.1899 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:21/:epoque 0 / 49 ; i : 5866 / 16778 ; lr=0.0099988179 perte train=1.2637 val=1.1209 perplexite val=3.07 ; best=1.1209 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:25/:epoque 0 / 49 ; i : 6704 / 16778 ; lr=0.0099984556 perte train=1.1859 val=1.1297 perplexite val=3.09 ; best=1.1209 []
+
+11/12/2026 13:37:29/:epoque 0 / 49 ; i : 7542 / 16778 ; lr=0.0099980459 perte train=1.1403 val=1.0756 perplexite val=2.93 ; best=1.0756 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:33/:epoque 0 / 49 ; i : 8380 / 16778 ; lr=0.0099975877 perte train=1.2096 val=1.0517 perplexite val=2.86 ; best=1.0517 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:37/:epoque 0 / 49 ; i : 9218 / 16778 ; lr=0.0099970819 perte train=1.0919 val=1.0699 perplexite val=2.92 ; best=1.0517 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:37:41/:epoque 0 / 49 ; i : 10056 / 16778 ; lr=0.0069975681 perte train=1.1338 val=0.9777 perplexite val=2.66 ; best=0.9777 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:45/:epoque 0 / 49 ; i : 10894 / 16778 ; lr=0.0069971462 perte train=1.1096 val=0.9746 perplexite val=2.65 ; best=0.9746 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:49/:epoque 0 / 49 ; i : 11732 / 16778 ; lr=0.0069966903 perte train=1.1773 val=0.9615 perplexite val=2.62 ; best=0.9615 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:53/:epoque 0 / 49 ; i : 12570 / 16778 ; lr=0.0069962009 perte train=1.0467 val=0.9306 perplexite val=2.54 ; best=0.9306 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:37:58/:epoque 0 / 49 ; i : 13408 / 16778 ; lr=0.0069956770 perte train=1.1118 val=0.9280 perplexite val=2.53 ; best=0.9280 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:02/:epoque 0 / 49 ; i : 14246 / 16778 ; lr=0.0069951201 perte train=1.1055 val=0.8883 perplexite val=2.43 ; best=0.8883 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:05/:epoque 0 / 49 ; i : 15084 / 16778 ; lr=0.0069945296 perte train=1.1581 val=0.8966 perplexite val=2.45 ; best=0.8883 []
+
+11/12/2026 13:38:09/:epoque 0 / 49 ; i : 15922 / 16778 ; lr=0.0069939047 perte train=1.0877 val=0.8793 perplexite val=2.41 ; best=0.8793 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:13/:epoque 0 / 49 ; i : 16760 / 16778 ; lr=0.0069932467 perte train=1.0719 val=0.8445 perplexite val=2.33 ; best=0.8445 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:15/:epoque 0 / 49 ; i : 16778 / 16778 ; lr=0.0069932323 perte train=1.5637 val=0.8566 perplexite val=2.36 ; best=0.8445 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:38:15/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de liIkis est es uur
+
+
+11/12/2026 13:38:19/:epoque 1 / 49 ; i : 838 / 16778 ; lr=0.0048947777 perte train=0.7898 val=0.8044 perplexite val=2.24 ; best=0.8044 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:24/:epoque 1 / 49 ; i : 1676 / 16778 ; lr=0.0048942692 perte train=0.8483 val=0.7848 perplexite val=2.19 ; best=0.7848 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:27/:epoque 1 / 49 ; i : 2514 / 16778 ; lr=0.0048937369 perte train=0.8729 val=0.8046 perplexite val=2.24 ; best=0.7848 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:38:31/:epoque 1 / 49 ; i : 3352 / 16778 ; lr=0.0034252268 perte train=0.8078 val=0.7512 perplexite val=2.12 ; best=0.7512 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:35/:epoque 1 / 49 ; i : 4190 / 16778 ; lr=0.0034248217 perte train=0.7370 val=0.7413 perplexite val=2.10 ; best=0.7413 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:39/:epoque 1 / 49 ; i : 5028 / 16778 ; lr=0.0034243995 perte train=0.7336 val=0.7395 perplexite val=2.09 ; best=0.7395 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:43/:epoque 1 / 49 ; i : 5866 / 16778 ; lr=0.0034239609 perte train=0.8211 val=0.7270 perplexite val=2.07 ; best=0.7270 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:47/:epoque 1 / 49 ; i : 6704 / 16778 ; lr=0.0034235062 perte train=0.8036 val=0.7171 perplexite val=2.05 ; best=0.7171 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:51/:epoque 1 / 49 ; i : 7542 / 16778 ; lr=0.0034230349 perte train=0.7198 val=0.7042 perplexite val=2.02 ; best=0.7042 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:38:55/:epoque 1 / 49 ; i : 8380 / 16778 ; lr=0.0034225467 perte train=0.7534 val=0.7008 perplexite val=2.02 ; best=0.7008 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:00/:epoque 1 / 49 ; i : 9218 / 16778 ; lr=0.0034220424 perte train=0.7328 val=0.6863 perplexite val=1.99 ; best=0.6863 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:04/:epoque 1 / 49 ; i : 10056 / 16778 ; lr=0.0034215215 perte train=0.8229 val=0.6666 perplexite val=1.95 ; best=0.6666 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:07/:epoque 1 / 49 ; i : 10894 / 16778 ; lr=0.0034209841 perte train=0.6735 val=0.6678 perplexite val=1.95 ; best=0.6666 []
+
+11/12/2026 13:39:10/:epoque 1 / 49 ; i : 11732 / 16778 ; lr=0.0034204302 perte train=0.7624 val=0.6713 perplexite val=1.96 ; best=0.6666 []
+
+11/12/2026 13:39:14/:epoque 1 / 49 ; i : 12570 / 16778 ; lr=0.0034198600 perte train=0.7131 val=0.6470 perplexite val=1.91 ; best=0.6470 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:18/:epoque 1 / 49 ; i : 13408 / 16778 ; lr=0.0034192733 perte train=0.7419 val=0.6347 perplexite val=1.89 ; best=0.6347 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:21/:epoque 1 / 49 ; i : 14246 / 16778 ; lr=0.0034186700 perte train=0.7521 val=0.6379 perplexite val=1.89 ; best=0.6347 []
+
+11/12/2026 13:39:25/:epoque 1 / 49 ; i : 15084 / 16778 ; lr=0.0034180505 perte train=0.8077 val=0.6374 perplexite val=1.89 ; best=0.6347 []
+
+11/12/2026 13:39:28/:epoque 1 / 49 ; i : 15922 / 16778 ; lr=0.0034174144 perte train=0.7380 val=0.6371 perplexite val=1.89 ; best=0.6347 []
+
+11/12/2026 13:39:32/:epoque 1 / 49 ; i : 16760 / 16778 ; lr=0.0034167620 perte train=0.8014 val=0.6191 perplexite val=1.86 ; best=0.6191 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:35/:epoque 1 / 49 ; i : 16778 / 16778 ; lr=0.0034167478 perte train=0.5988 val=0.6182 perplexite val=1.86 ; best=0.6182 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:35/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de la Rhéurinest Seniranar
+
+
+11/12/2026 13:39:38/:epoque 2 / 49 ; i : 838 / 16778 ; lr=0.0034160784 perte train=0.5619 val=0.6220 perplexite val=1.86 ; best=0.6182 []
+
+11/12/2026 13:39:42/:epoque 2 / 49 ; i : 1676 / 16778 ; lr=0.0034153927 perte train=0.6598 val=0.6132 perplexite val=1.85 ; best=0.6132 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:46/:epoque 2 / 49 ; i : 2514 / 16778 ; lr=0.0034146907 perte train=0.5474 val=0.6015 perplexite val=1.82 ; best=0.6015 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:50/:epoque 2 / 49 ; i : 3352 / 16778 ; lr=0.0034139722 perte train=0.5583 val=0.5897 perplexite val=1.80 ; best=0.5897 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:54/:epoque 2 / 49 ; i : 4190 / 16778 ; lr=0.0034132374 perte train=0.5753 val=0.5766 perplexite val=1.78 ; best=0.5766 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:39:58/:epoque 2 / 49 ; i : 5028 / 16778 ; lr=0.0034124863 perte train=0.6104 val=0.5631 perplexite val=1.76 ; best=0.5631 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:02/:epoque 2 / 49 ; i : 5866 / 16778 ; lr=0.0034117184 perte train=0.6155 val=0.5674 perplexite val=1.76 ; best=0.5631 []
+
+11/12/2026 13:40:06/:epoque 2 / 49 ; i : 6704 / 16778 ; lr=0.0034109347 perte train=0.6358 val=0.5498 perplexite val=1.73 ; best=0.5498 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:09/:epoque 2 / 49 ; i : 7542 / 16778 ; lr=0.0034101342 perte train=0.6743 val=0.5533 perplexite val=1.74 ; best=0.5498 []
+
+11/12/2026 13:40:13/:epoque 2 / 49 ; i : 8380 / 16778 ; lr=0.0034093175 perte train=0.6805 val=0.5660 perplexite val=1.76 ; best=0.5498 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:40:17/:epoque 2 / 49 ; i : 9218 / 16778 ; lr=0.0024843181 perte train=0.5744 val=0.5447 perplexite val=1.72 ; best=0.5447 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:21/:epoque 2 / 49 ; i : 10056 / 16778 ; lr=0.0024836990 perte train=0.6778 val=0.5291 perplexite val=1.70 ; best=0.5291 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:25/:epoque 2 / 49 ; i : 10894 / 16778 ; lr=0.0024830680 perte train=0.5479 val=0.5215 perplexite val=1.68 ; best=0.5215 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:29/:epoque 2 / 49 ; i : 11732 / 16778 ; lr=0.0024824252 perte train=0.6418 val=0.5142 perplexite val=1.67 ; best=0.5142 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:33/:epoque 2 / 49 ; i : 12570 / 16778 ; lr=0.0024817702 perte train=0.6104 val=0.5063 perplexite val=1.66 ; best=0.5063 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:37/:epoque 2 / 49 ; i : 13408 / 16778 ; lr=0.0024811036 perte train=0.5811 val=0.5041 perplexite val=1.66 ; best=0.5041 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:40/:epoque 2 / 49 ; i : 14246 / 16778 ; lr=0.0024804249 perte train=0.6308 val=0.5082 perplexite val=1.66 ; best=0.5041 []
+
+11/12/2026 13:40:44/:epoque 2 / 49 ; i : 15084 / 16778 ; lr=0.0024797346 perte train=0.6382 val=0.5089 perplexite val=1.66 ; best=0.5041 []
+
+11/12/2026 13:40:48/:epoque 2 / 49 ; i : 15922 / 16778 ; lr=0.0024790321 perte train=0.6062 val=0.4869 perplexite val=1.63 ; best=0.4869 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:52/:epoque 2 / 49 ; i : 16760 / 16778 ; lr=0.0024783181 perte train=0.6098 val=0.4810 perplexite val=1.62 ; best=0.4810 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:40:54/:epoque 2 / 49 ; i : 16778 / 16778 ; lr=0.0024783027 perte train=0.2724 val=0.4814 perplexite val=1.62 ; best=0.4810 []
+
+11/12/2026 13:40:54/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de la Ratini est Baouia
+
+
+11/12/2026 13:40:58/:epoque 3 / 49 ; i : 838 / 16778 ; lr=0.0024775765 perte train=0.4787 val=0.4774 perplexite val=1.61 ; best=0.4774 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:02/:epoque 3 / 49 ; i : 1676 / 16778 ; lr=0.0024768384 perte train=0.5229 val=0.4742 perplexite val=1.61 ; best=0.4742 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:06/:epoque 3 / 49 ; i : 2514 / 16778 ; lr=0.0024760882 perte train=0.5066 val=0.4603 perplexite val=1.58 ; best=0.4603 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:09/:epoque 3 / 49 ; i : 3352 / 16778 ; lr=0.0024753266 perte train=0.4212 val=0.4625 perplexite val=1.59 ; best=0.4603 []
+
+11/12/2026 13:41:13/:epoque 3 / 49 ; i : 4190 / 16778 ; lr=0.0024745530 perte train=0.5106 val=0.4600 perplexite val=1.58 ; best=0.4600 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:17/:epoque 3 / 49 ; i : 5028 / 16778 ; lr=0.0024737676 perte train=0.4531 val=0.4563 perplexite val=1.58 ; best=0.4563 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:21/:epoque 3 / 49 ; i : 5866 / 16778 ; lr=0.0024729704 perte train=0.5211 val=0.4543 perplexite val=1.58 ; best=0.4543 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:25/:epoque 3 / 49 ; i : 6704 / 16778 ; lr=0.0024721613 perte train=0.4471 val=0.4483 perplexite val=1.57 ; best=0.4483 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:29/:epoque 3 / 49 ; i : 7542 / 16778 ; lr=0.0024713406 perte train=0.5141 val=0.4389 perplexite val=1.55 ; best=0.4389 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:33/:epoque 3 / 49 ; i : 8380 / 16778 ; lr=0.0024705078 perte train=0.4773 val=0.4370 perplexite val=1.55 ; best=0.4370 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:37/:epoque 3 / 49 ; i : 9218 / 16778 ; lr=0.0024696635 perte train=0.4483 val=0.4416 perplexite val=1.56 ; best=0.4370 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:41:41/:epoque 3 / 49 ; i : 10056 / 16778 ; lr=0.0024688074 perte train=0.4662 val=0.4327 perplexite val=1.54 ; best=0.4327 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:44/:epoque 3 / 49 ; i : 10894 / 16778 ; lr=0.0024679396 perte train=0.4778 val=0.4366 perplexite val=1.55 ; best=0.4327 []
+
+11/12/2026 13:41:48/:epoque 3 / 49 ; i : 11732 / 16778 ; lr=0.0024670600 perte train=0.4818 val=0.4287 perplexite val=1.54 ; best=0.4287 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:52/:epoque 3 / 49 ; i : 12570 / 16778 ; lr=0.0024661687 perte train=0.5301 val=0.4206 perplexite val=1.52 ; best=0.4206 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:41:56/:epoque 3 / 49 ; i : 13408 / 16778 ; lr=0.0024652656 perte train=0.4905 val=0.4097 perplexite val=1.51 ; best=0.4097 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:00/:epoque 3 / 49 ; i : 14246 / 16778 ; lr=0.0024643508 perte train=0.5081 val=0.4019 perplexite val=1.49 ; best=0.4019 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:04/:epoque 3 / 49 ; i : 15084 / 16778 ; lr=0.0024634241 perte train=0.4792 val=0.4104 perplexite val=1.51 ; best=0.4019 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:42:08/:epoque 3 / 49 ; i : 15922 / 16778 ; lr=0.0024624860 perte train=0.4755 val=0.3942 perplexite val=1.48 ; best=0.3942 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:12/:epoque 3 / 49 ; i : 16760 / 16778 ; lr=0.0024615361 perte train=0.4965 val=0.3838 perplexite val=1.47 ; best=0.3838 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:14/:epoque 3 / 49 ; i : 16778 / 16778 ; lr=0.0024615154 perte train=0.4854 val=0.3831 perplexite val=1.47 ; best=0.3831 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:14/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de la Satiniston est Babikb
+
+
+11/12/2026 13:42:18/:epoque 4 / 49 ; i : 838 / 16778 ; lr=0.0024605535 perte train=0.3987 val=0.3855 perplexite val=1.47 ; best=0.3831 []
+
+11/12/2026 13:42:22/:epoque 4 / 49 ; i : 1676 / 16778 ; lr=0.0024595801 perte train=0.3299 val=0.3816 perplexite val=1.46 ; best=0.3816 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:26/:epoque 4 / 49 ; i : 2514 / 16778 ; lr=0.0024585947 perte train=0.3805 val=0.3780 perplexite val=1.46 ; best=0.3780 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:30/:epoque 4 / 49 ; i : 3352 / 16778 ; lr=0.0024575980 perte train=0.3111 val=0.3704 perplexite val=1.45 ; best=0.3704 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:34/:epoque 4 / 49 ; i : 4190 / 16778 ; lr=0.0024565894 perte train=0.3590 val=0.3677 perplexite val=1.44 ; best=0.3677 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:37/:epoque 4 / 49 ; i : 5028 / 16778 ; lr=0.0024555693 perte train=0.4077 val=0.3731 perplexite val=1.45 ; best=0.3677 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:42:41/:epoque 4 / 49 ; i : 5866 / 16778 ; lr=0.0024545374 perte train=0.3575 val=0.3671 perplexite val=1.44 ; best=0.3671 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:45/:epoque 4 / 49 ; i : 6704 / 16778 ; lr=0.0024534941 perte train=0.4030 val=0.3640 perplexite val=1.44 ; best=0.3640 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:49/:epoque 4 / 49 ; i : 7542 / 16778 ; lr=0.0024524392 perte train=0.3941 val=0.3588 perplexite val=1.43 ; best=0.3588 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:53/:epoque 4 / 49 ; i : 8380 / 16778 ; lr=0.0024513726 perte train=0.3989 val=0.3568 perplexite val=1.43 ; best=0.3568 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:42:57/:epoque 4 / 49 ; i : 9218 / 16778 ; lr=0.0024502943 perte train=0.3937 val=0.3516 perplexite val=1.42 ; best=0.3516 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:01/:epoque 4 / 49 ; i : 10056 / 16778 ; lr=0.0024492047 perte train=0.4359 val=0.3421 perplexite val=1.41 ; best=0.3421 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:05/:epoque 4 / 49 ; i : 10894 / 16778 ; lr=0.0024481032 perte train=0.3774 val=0.3379 perplexite val=1.40 ; best=0.3379 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:09/:epoque 4 / 49 ; i : 11732 / 16778 ; lr=0.0024469902 perte train=0.3912 val=0.3390 perplexite val=1.40 ; best=0.3379 []
+
+11/12/2026 13:43:13/:epoque 4 / 49 ; i : 12570 / 16778 ; lr=0.0024458659 perte train=0.4206 val=0.3312 perplexite val=1.39 ; best=0.3312 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:16/:epoque 4 / 49 ; i : 13408 / 16778 ; lr=0.0024447301 perte train=0.4263 val=0.3445 perplexite val=1.41 ; best=0.3312 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:43:20/:epoque 4 / 49 ; i : 14246 / 16778 ; lr=0.0024435825 perte train=0.4329 val=0.3267 perplexite val=1.39 ; best=0.3267 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:24/:epoque 4 / 49 ; i : 15084 / 16778 ; lr=0.0024424237 perte train=0.4618 val=0.3072 perplexite val=1.36 ; best=0.3072 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:28/:epoque 4 / 49 ; i : 15922 / 16778 ; lr=0.0024412530 perte train=0.4287 val=0.3176 perplexite val=1.37 ; best=0.3072 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:43:31/:epoque 4 / 49 ; i : 16760 / 16778 ; lr=0.0024400710 perte train=0.4023 val=0.3162 perplexite val=1.37 ; best=0.3072 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:43:34/:epoque 4 / 49 ; i : 16778 / 16778 ; lr=0.0024400456 perte train=0.5292 val=0.3066 perplexite val=1.36 ; best=0.3066 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:34/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de la Siririe
+R: Quelle est là capitale de la Gicorie
+R: Là capitale de la Lorieve est Maindo
+
+
+11/12/2026 13:43:38/:epoque 5 / 49 ; i : 838 / 16778 ; lr=0.0024388519 perte train=0.2772 val=0.3031 perplexite val=1.35 ; best=0.3031 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:42/:epoque 5 / 49 ; i : 1676 / 16778 ; lr=0.0024376467 perte train=0.3247 val=0.2995 perplexite val=1.35 ; best=0.2995 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:46/:epoque 5 / 49 ; i : 2514 / 16778 ; lr=0.0024364302 perte train=0.2908 val=0.2937 perplexite val=1.34 ; best=0.2937 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:43:50/:epoque 5 / 49 ; i : 3352 / 16778 ; lr=0.0024352022 perte train=0.2993 val=0.3031 perplexite val=1.35 ; best=0.2937 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:43:53/:epoque 5 / 49 ; i : 4190 / 16778 ; lr=0.0024339627 perte train=0.2696 val=0.2986 perplexite val=1.35 ; best=0.2937 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:43:57/:epoque 5 / 49 ; i : 5028 / 16778 ; lr=0.0024327119 perte train=0.3154 val=0.2991 perplexite val=1.35 ; best=0.2937 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:01/:epoque 5 / 49 ; i : 5866 / 16778 ; lr=0.0024314495 perte train=0.3338 val=0.2914 perplexite val=1.34 ; best=0.2914 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:44:05/:epoque 5 / 49 ; i : 6704 / 16778 ; lr=0.0024301759 perte train=0.3369 val=0.2909 perplexite val=1.34 ; best=0.2909 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:44:09/:epoque 5 / 49 ; i : 7542 / 16778 ; lr=0.0024288909 perte train=0.3563 val=0.2880 perplexite val=1.33 ; best=0.2880 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:44:13/:epoque 5 / 49 ; i : 8380 / 16778 ; lr=0.0024275945 perte train=0.3277 val=0.2778 perplexite val=1.32 ; best=0.2778 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:44:17/:epoque 5 / 49 ; i : 9218 / 16778 ; lr=0.0024262867 perte train=0.3577 val=0.2824 perplexite val=1.33 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:20/:epoque 5 / 49 ; i : 10056 / 16778 ; lr=0.0024249675 perte train=0.3608 val=0.2831 perplexite val=1.33 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:24/:epoque 5 / 49 ; i : 10894 / 16778 ; lr=0.0024236371 perte train=0.2727 val=0.2896 perplexite val=1.34 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:27/:epoque 5 / 49 ; i : 11732 / 16778 ; lr=0.0024222955 perte train=0.3058 val=0.2797 perplexite val=1.32 ; best=0.2778 []
+
+11/12/2026 13:44:30/:epoque 5 / 49 ; i : 12570 / 16778 ; lr=0.0024209425 perte train=0.3176 val=0.2860 perplexite val=1.33 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:34/:epoque 5 / 49 ; i : 13408 / 16778 ; lr=0.0024195781 perte train=0.3458 val=0.2861 perplexite val=1.33 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:37/:epoque 5 / 49 ; i : 14246 / 16778 ; lr=0.0024182023 perte train=0.3102 val=0.2857 perplexite val=1.33 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:41/:epoque 5 / 49 ; i : 15084 / 16778 ; lr=0.0024168156 perte train=0.2969 val=0.2828 perplexite val=1.33 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:45/:epoque 5 / 49 ; i : 15922 / 16778 ; lr=0.0024154175 perte train=0.3180 val=0.2807 perplexite val=1.32 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:48/:epoque 5 / 49 ; i : 16760 / 16778 ; lr=0.0024140081 perte train=0.3106 val=0.2839 perplexite val=1.33 ; best=0.2778 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:44:50/:epoque 5 / 49 ; i : 16778 / 16778 ; lr=0.0024139779 perte train=0.5672 val=0.2785 perplexite val=1.32 ; best=0.2778 []
+
+11/12/2026 13:44:50/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Babakd
+
+
+11/12/2026 13:44:53/:epoque 6 / 49 ; i : 838 / 16778 ; lr=0.0024125569 perte train=0.2743 val=0.2786 perplexite val=1.32 ; best=0.2778 []
+
+11/12/2026 13:44:57/:epoque 6 / 49 ; i : 1676 / 16778 ; lr=0.0024111250 perte train=0.3016 val=0.2775 perplexite val=1.32 ; best=0.2775 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:45:01/:epoque 6 / 49 ; i : 2514 / 16778 ; lr=0.0024096819 perte train=0.2918 val=0.2817 perplexite val=1.33 ; best=0.2775 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:45:04/:epoque 6 / 49 ; i : 3352 / 16778 ; lr=0.0024082277 perte train=0.2946 val=0.2800 perplexite val=1.32 ; best=0.2775 []
+
+11/12/2026 13:45:08/:epoque 6 / 49 ; i : 4190 / 16778 ; lr=0.0024067620 perte train=0.3442 val=0.2773 perplexite val=1.32 ; best=0.2773 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:45:12/:epoque 6 / 49 ; i : 5028 / 16778 ; lr=0.0024052854 perte train=0.2709 val=0.2717 perplexite val=1.31 ; best=0.2717 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:45:16/:epoque 6 / 49 ; i : 5866 / 16778 ; lr=0.0024037973 perte train=0.2506 val=0.2736 perplexite val=1.31 ; best=0.2717 []
+
+11/12/2026 13:45:20/:epoque 6 / 49 ; i : 6704 / 16778 ; lr=0.0024022986 perte train=0.3623 val=0.2630 perplexite val=1.30 ; best=0.2630 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:45:24/:epoque 6 / 49 ; i : 7542 / 16778 ; lr=0.0024007887 perte train=0.2744 val=0.2603 perplexite val=1.30 ; best=0.2603 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:45:28/:epoque 6 / 49 ; i : 8380 / 16778 ; lr=0.0023992674 perte train=0.3246 val=0.2579 perplexite val=1.29 ; best=0.2579 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:45:31/:epoque 6 / 49 ; i : 9218 / 16778 ; lr=0.0023977354 perte train=0.2793 val=0.2633 perplexite val=1.30 ; best=0.2579 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:45:35/:epoque 6 / 49 ; i : 10056 / 16778 ; lr=0.0023961922 perte train=0.3198 val=0.2624 perplexite val=1.30 ; best=0.2579 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:45:38/:epoque 6 / 49 ; i : 10894 / 16778 ; lr=0.0023946380 perte train=0.2778 val=0.2623 perplexite val=1.30 ; best=0.2579 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:45:43/:epoque 6 / 49 ; i : 11732 / 16778 ; lr=0.0023930727 perte train=0.2576 val=0.2547 perplexite val=1.29 ; best=0.2547 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:45:46/:epoque 6 / 49 ; i : 12570 / 16778 ; lr=0.0023914964 perte train=0.3187 val=0.2576 perplexite val=1.29 ; best=0.2547 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:45:49/:epoque 6 / 49 ; i : 13408 / 16778 ; lr=0.0023899090 perte train=0.3246 val=0.2555 perplexite val=1.29 ; best=0.2547 []
+
+11/12/2026 13:45:53/:epoque 6 / 49 ; i : 14246 / 16778 ; lr=0.0023883106 perte train=0.3108 val=0.2461 perplexite val=1.28 ; best=0.2461 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:45:57/:epoque 6 / 49 ; i : 15084 / 16778 ; lr=0.0023867015 perte train=0.2947 val=0.2496 perplexite val=1.28 ; best=0.2461 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:46:01/:epoque 6 / 49 ; i : 15922 / 16778 ; lr=0.0023850813 perte train=0.2616 val=0.2421 perplexite val=1.27 ; best=0.2421 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:05/:epoque 6 / 49 ; i : 16760 / 16778 ; lr=0.0023834503 perte train=0.2801 val=0.2397 perplexite val=1.27 ; best=0.2397 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:07/:epoque 6 / 49 ; i : 16778 / 16778 ; lr=0.0023834151 perte train=0.2213 val=0.2398 perplexite val=1.27 ; best=0.2397 []
+
+11/12/2026 13:46:07/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de la Gatanieton est Saidur
+
+
+11/12/2026 13:46:11/:epoque 7 / 49 ; i : 838 / 16778 ; lr=0.0023817727 perte train=0.2383 val=0.2347 perplexite val=1.26 ; best=0.2347 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:15/:epoque 7 / 49 ; i : 1676 / 16778 ; lr=0.0023801194 perte train=0.2363 val=0.2336 perplexite val=1.26 ; best=0.2336 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:18/:epoque 7 / 49 ; i : 2514 / 16778 ; lr=0.0023784556 perte train=0.2530 val=0.2508 perplexite val=1.29 ; best=0.2336 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:46:22/:epoque 7 / 49 ; i : 3352 / 16778 ; lr=0.0023767806 perte train=0.2268 val=0.2311 perplexite val=1.26 ; best=0.2311 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:26/:epoque 7 / 49 ; i : 4190 / 16778 ; lr=0.0023750949 perte train=0.2323 val=0.2330 perplexite val=1.26 ; best=0.2311 []
+
+11/12/2026 13:46:30/:epoque 7 / 49 ; i : 5028 / 16778 ; lr=0.0023733983 perte train=0.2518 val=0.2227 perplexite val=1.25 ; best=0.2227 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:34/:epoque 7 / 49 ; i : 5866 / 16778 ; lr=0.0023716907 perte train=0.2299 val=0.2185 perplexite val=1.24 ; best=0.2185 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:37/:epoque 7 / 49 ; i : 6704 / 16778 ; lr=0.0023699726 perte train=0.2245 val=0.2251 perplexite val=1.25 ; best=0.2185 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:46:41/:epoque 7 / 49 ; i : 7542 / 16778 ; lr=0.0023682436 perte train=0.2452 val=0.2214 perplexite val=1.25 ; best=0.2185 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:46:45/:epoque 7 / 49 ; i : 8380 / 16778 ; lr=0.0023665037 perte train=0.2191 val=0.2178 perplexite val=1.24 ; best=0.2178 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:49/:epoque 7 / 49 ; i : 9218 / 16778 ; lr=0.0023647530 perte train=0.2321 val=0.2177 perplexite val=1.24 ; best=0.2177 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:53/:epoque 7 / 49 ; i : 10056 / 16778 ; lr=0.0023629919 perte train=0.2414 val=0.2172 perplexite val=1.24 ; best=0.2172 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:46:56/:epoque 7 / 49 ; i : 10894 / 16778 ; lr=0.0023612201 perte train=0.2491 val=0.2192 perplexite val=1.25 ; best=0.2172 []
+
+11/12/2026 13:47:00/:epoque 7 / 49 ; i : 11732 / 16778 ; lr=0.0023594373 perte train=0.2604 val=0.2051 perplexite val=1.23 ; best=0.2051 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:04/:epoque 7 / 49 ; i : 12570 / 16778 ; lr=0.0023576440 perte train=0.2743 val=0.2016 perplexite val=1.22 ; best=0.2016 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:09/:epoque 7 / 49 ; i : 13408 / 16778 ; lr=0.0023558398 perte train=0.2569 val=0.1990 perplexite val=1.22 ; best=0.1990 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:13/:epoque 7 / 49 ; i : 14246 / 16778 ; lr=0.0023540251 perte train=0.2514 val=0.1966 perplexite val=1.22 ; best=0.1966 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:17/:epoque 7 / 49 ; i : 15084 / 16778 ; lr=0.0023522000 perte train=0.2075 val=0.1894 perplexite val=1.21 ; best=0.1894 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:21/:epoque 7 / 49 ; i : 15922 / 16778 ; lr=0.0023503639 perte train=0.2556 val=0.1864 perplexite val=1.20 ; best=0.1864 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:24/:epoque 7 / 49 ; i : 16760 / 16778 ; lr=0.0023485175 perte train=0.2537 val=0.1874 perplexite val=1.21 ; best=0.1864 []
+
+11/12/2026 13:47:26/:epoque 7 / 49 ; i : 16778 / 16778 ; lr=0.0023484777 perte train=0.0471 val=0.1871 perplexite val=1.21 ; best=0.1864 []
+
+11/12/2026 13:47:26/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'AMguanistan est Maboul
+
+
+11/12/2026 13:47:29/:epoque 8 / 49 ; i : 838 / 16778 ; lr=0.0023466204 perte train=0.1632 val=0.1900 perplexite val=1.21 ; best=0.1864 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:47:33/:epoque 8 / 49 ; i : 1676 / 16778 ; lr=0.0023447529 perte train=0.2049 val=0.1855 perplexite val=1.20 ; best=0.1855 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:37/:epoque 8 / 49 ; i : 2514 / 16778 ; lr=0.0023428744 perte train=0.1783 val=0.1836 perplexite val=1.20 ; best=0.1836 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:41/:epoque 8 / 49 ; i : 3352 / 16778 ; lr=0.0023409855 perte train=0.1940 val=0.1796 perplexite val=1.20 ; best=0.1796 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:45/:epoque 8 / 49 ; i : 4190 / 16778 ; lr=0.0023390860 perte train=0.1825 val=0.1807 perplexite val=1.20 ; best=0.1796 []
+
+11/12/2026 13:47:49/:epoque 8 / 49 ; i : 5028 / 16778 ; lr=0.0023371761 perte train=0.1458 val=0.1736 perplexite val=1.19 ; best=0.1736 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:53/:epoque 8 / 49 ; i : 5866 / 16778 ; lr=0.0023352557 perte train=0.2125 val=0.1733 perplexite val=1.19 ; best=0.1733 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:47:57/:epoque 8 / 49 ; i : 6704 / 16778 ; lr=0.0023333251 perte train=0.1950 val=0.1721 perplexite val=1.19 ; best=0.1721 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:01/:epoque 8 / 49 ; i : 7542 / 16778 ; lr=0.0023313838 perte train=0.2035 val=0.1740 perplexite val=1.19 ; best=0.1721 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:48:05/:epoque 8 / 49 ; i : 8380 / 16778 ; lr=0.0023294324 perte train=0.2227 val=0.1690 perplexite val=1.18 ; best=0.1690 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:09/:epoque 8 / 49 ; i : 9218 / 16778 ; lr=0.0023274703 perte train=0.1730 val=0.1642 perplexite val=1.18 ; best=0.1642 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:13/:epoque 8 / 49 ; i : 10056 / 16778 ; lr=0.0023254978 perte train=0.1855 val=0.1626 perplexite val=1.18 ; best=0.1626 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:17/:epoque 8 / 49 ; i : 10894 / 16778 ; lr=0.0023235152 perte train=0.2224 val=0.1598 perplexite val=1.17 ; best=0.1598 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:21/:epoque 8 / 49 ; i : 11732 / 16778 ; lr=0.0023215222 perte train=0.1957 val=0.1512 perplexite val=1.16 ; best=0.1512 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:24/:epoque 8 / 49 ; i : 12570 / 16778 ; lr=0.0023195189 perte train=0.2163 val=0.1540 perplexite val=1.17 ; best=0.1512 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:48:28/:epoque 8 / 49 ; i : 13408 / 16778 ; lr=0.0023175052 perte train=0.2158 val=0.1575 perplexite val=1.17 ; best=0.1512 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:48:31/:epoque 8 / 49 ; i : 14246 / 16778 ; lr=0.0023154814 perte train=0.1588 val=0.1566 perplexite val=1.17 ; best=0.1512 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:48:35/:epoque 8 / 49 ; i : 15084 / 16778 ; lr=0.0023134472 perte train=0.2004 val=0.1487 perplexite val=1.16 ; best=0.1487 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:39/:epoque 8 / 49 ; i : 15922 / 16778 ; lr=0.0023114027 perte train=0.1601 val=0.1461 perplexite val=1.16 ; best=0.1461 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:43/:epoque 8 / 49 ; i : 16760 / 16778 ; lr=0.0023093482 perte train=0.1544 val=0.1445 perplexite val=1.16 ; best=0.1445 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:46/:epoque 8 / 49 ; i : 16778 / 16778 ; lr=0.0023093042 perte train=0.1914 val=0.1437 perplexite val=1.15 ; best=0.1437 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:46/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de la Gmincie
+R: Là capitale de la Gubinee est Sucaniso
+
+
+11/12/2026 13:48:50/:epoque 9 / 49 ; i : 838 / 16778 ; lr=0.0023072392 perte train=0.1230 val=0.1435 perplexite val=1.15 ; best=0.1435 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:48:54/:epoque 9 / 49 ; i : 1676 / 16778 ; lr=0.0023051640 perte train=0.1494 val=0.1437 perplexite val=1.15 ; best=0.1435 []
+
+11/12/2026 13:48:57/:epoque 9 / 49 ; i : 2514 / 16778 ; lr=0.0023030788 perte train=0.1580 val=0.1447 perplexite val=1.16 ; best=0.1435 []
+
+11/12/2026 13:49:01/:epoque 9 / 49 ; i : 3352 / 16778 ; lr=0.0023009833 perte train=0.1281 val=0.1404 perplexite val=1.15 ; best=0.1404 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:05/:epoque 9 / 49 ; i : 4190 / 16778 ; lr=0.0022988778 perte train=0.1549 val=0.1458 perplexite val=1.16 ; best=0.1404 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:49:08/:epoque 9 / 49 ; i : 5028 / 16778 ; lr=0.0022967623 perte train=0.1394 val=0.1431 perplexite val=1.15 ; best=0.1404 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:49:12/:epoque 9 / 49 ; i : 5866 / 16778 ; lr=0.0022946366 perte train=0.1454 val=0.1414 perplexite val=1.15 ; best=0.1404 []
+
+11/12/2026 13:49:16/:epoque 9 / 49 ; i : 6704 / 16778 ; lr=0.0022925010 perte train=0.1496 val=0.1368 perplexite val=1.15 ; best=0.1368 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:20/:epoque 9 / 49 ; i : 7542 / 16778 ; lr=0.0022903553 perte train=0.1837 val=0.1334 perplexite val=1.14 ; best=0.1334 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:24/:epoque 9 / 49 ; i : 8380 / 16778 ; lr=0.0022881993 perte train=0.1508 val=0.1333 perplexite val=1.14 ; best=0.1333 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:27/:epoque 9 / 49 ; i : 9218 / 16778 ; lr=0.0022860337 perte train=0.1440 val=0.1372 perplexite val=1.15 ; best=0.1333 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:49:31/:epoque 9 / 49 ; i : 10056 / 16778 ; lr=0.0022838579 perte train=0.1645 val=0.1299 perplexite val=1.14 ; best=0.1299 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:36/:epoque 9 / 49 ; i : 10894 / 16778 ; lr=0.0022816726 perte train=0.1396 val=0.1296 perplexite val=1.14 ; best=0.1296 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:40/:epoque 9 / 49 ; i : 11732 / 16778 ; lr=0.0022794770 perte train=0.1339 val=0.1275 perplexite val=1.14 ; best=0.1275 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:44/:epoque 9 / 49 ; i : 12570 / 16778 ; lr=0.0022772716 perte train=0.1365 val=0.1270 perplexite val=1.14 ; best=0.1270 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:48/:epoque 9 / 49 ; i : 13408 / 16778 ; lr=0.0022750562 perte train=0.1318 val=0.1223 perplexite val=1.13 ; best=0.1223 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:51/:epoque 9 / 49 ; i : 14246 / 16778 ; lr=0.0022728310 perte train=0.1683 val=0.1239 perplexite val=1.13 ; best=0.1223 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:49:55/:epoque 9 / 49 ; i : 15084 / 16778 ; lr=0.0022705963 perte train=0.1519 val=0.1217 perplexite val=1.13 ; best=0.1217 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:49:59/:epoque 9 / 49 ; i : 15922 / 16778 ; lr=0.0022683516 perte train=0.1754 val=0.1186 perplexite val=1.13 ; best=0.1186 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:03/:epoque 9 / 49 ; i : 16760 / 16778 ; lr=0.0022660971 perte train=0.1690 val=0.1177 perplexite val=1.12 ; best=0.1177 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:06/:epoque 9 / 49 ; i : 16778 / 16778 ; lr=0.0022660485 perte train=0.0995 val=0.1177 perplexite val=1.12 ; best=0.1177 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:06/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Anghanistan est Vaboul
+
+
+11/12/2026 13:50:10/:epoque 10 / 49 ; i : 838 / 16778 ; lr=0.0022637842 perte train=0.1166 val=0.1171 perplexite val=1.12 ; best=0.1171 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:14/:epoque 10 / 49 ; i : 1676 / 16778 ; lr=0.0022615097 perte train=0.1376 val=0.1117 perplexite val=1.12 ; best=0.1117 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:17/:epoque 10 / 49 ; i : 2514 / 16778 ; lr=0.0022592258 perte train=0.1277 val=0.1132 perplexite val=1.12 ; best=0.1117 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:50:21/:epoque 10 / 49 ; i : 3352 / 16778 ; lr=0.0022569322 perte train=0.0998 val=0.1106 perplexite val=1.12 ; best=0.1106 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:25/:epoque 10 / 49 ; i : 4190 / 16778 ; lr=0.0022546288 perte train=0.1273 val=0.1117 perplexite val=1.12 ; best=0.1106 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:50:29/:epoque 10 / 49 ; i : 5028 / 16778 ; lr=0.0022523159 perte train=0.0977 val=0.1092 perplexite val=1.12 ; best=0.1092 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:33/:epoque 10 / 49 ; i : 5866 / 16778 ; lr=0.0022499932 perte train=0.1304 val=0.1091 perplexite val=1.12 ; best=0.1091 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:37/:epoque 10 / 49 ; i : 6704 / 16778 ; lr=0.0022476611 perte train=0.1068 val=0.1084 perplexite val=1.11 ; best=0.1084 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:41/:epoque 10 / 49 ; i : 7542 / 16778 ; lr=0.0022453191 perte train=0.1055 val=0.1049 perplexite val=1.11 ; best=0.1049 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:45/:epoque 10 / 49 ; i : 8380 / 16778 ; lr=0.0022429680 perte train=0.1201 val=0.1028 perplexite val=1.11 ; best=0.1028 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:49/:epoque 10 / 49 ; i : 9218 / 16778 ; lr=0.0022406070 perte train=0.1177 val=0.1025 perplexite val=1.11 ; best=0.1025 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:53/:epoque 10 / 49 ; i : 10056 / 16778 ; lr=0.0022382366 perte train=0.1109 val=0.1007 perplexite val=1.11 ; best=0.1007 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:50:57/:epoque 10 / 49 ; i : 10894 / 16778 ; lr=0.0022358568 perte train=0.1310 val=0.0980 perplexite val=1.10 ; best=0.0980 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:01/:epoque 10 / 49 ; i : 11732 / 16778 ; lr=0.0022334678 perte train=0.1109 val=0.0987 perplexite val=1.10 ; best=0.0980 []
+
+11/12/2026 13:51:04/:epoque 10 / 49 ; i : 12570 / 16778 ; lr=0.0022310689 perte train=0.1152 val=0.1057 perplexite val=1.11 ; best=0.0980 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:51:08/:epoque 10 / 49 ; i : 13408 / 16778 ; lr=0.0022286605 perte train=0.1073 val=0.0981 perplexite val=1.10 ; best=0.0980 []
+
+11/12/2026 13:51:12/:epoque 10 / 49 ; i : 14246 / 16778 ; lr=0.0022262430 perte train=0.0967 val=0.0973 perplexite val=1.10 ; best=0.0973 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:16/:epoque 10 / 49 ; i : 15084 / 16778 ; lr=0.0022238162 perte train=0.1085 val=0.0973 perplexite val=1.10 ; best=0.0973 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:20/:epoque 10 / 49 ; i : 15922 / 16778 ; lr=0.0022213799 perte train=0.1348 val=0.0936 perplexite val=1.10 ; best=0.0936 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:24/:epoque 10 / 49 ; i : 16760 / 16778 ; lr=0.0022189342 perte train=0.1314 val=0.0931 perplexite val=1.10 ; best=0.0931 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:27/:epoque 10 / 49 ; i : 16778 / 16778 ; lr=0.0022188814 perte train=0.1538 val=0.0925 perplexite val=1.10 ; best=0.0925 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:27/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'AHghanistan est Baboul
+
+
+11/12/2026 13:51:31/:epoque 11 / 49 ; i : 838 / 16778 ; lr=0.0022164264 perte train=0.0856 val=0.0925 perplexite val=1.10 ; best=0.0925 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:36/:epoque 11 / 49 ; i : 1676 / 16778 ; lr=0.0022139621 perte train=0.0961 val=0.0907 perplexite val=1.09 ; best=0.0907 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:40/:epoque 11 / 49 ; i : 2514 / 16778 ; lr=0.0022114886 perte train=0.0891 val=0.0898 perplexite val=1.09 ; best=0.0898 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:44/:epoque 11 / 49 ; i : 3352 / 16778 ; lr=0.0022090056 perte train=0.0845 val=0.0863 perplexite val=1.09 ; best=0.0863 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:48/:epoque 11 / 49 ; i : 4190 / 16778 ; lr=0.0022065134 perte train=0.0916 val=0.0834 perplexite val=1.09 ; best=0.0834 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:52/:epoque 11 / 49 ; i : 5028 / 16778 ; lr=0.0022040124 perte train=0.0956 val=0.0827 perplexite val=1.09 ; best=0.0827 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:51:56/:epoque 11 / 49 ; i : 5866 / 16778 ; lr=0.0022015022 perte train=0.0772 val=0.0820 perplexite val=1.09 ; best=0.0820 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:00/:epoque 11 / 49 ; i : 6704 / 16778 ; lr=0.0021989825 perte train=0.0846 val=0.0794 perplexite val=1.08 ; best=0.0794 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:04/:epoque 11 / 49 ; i : 7542 / 16778 ; lr=0.0021964540 perte train=0.0717 val=0.0784 perplexite val=1.08 ; best=0.0784 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:08/:epoque 11 / 49 ; i : 8380 / 16778 ; lr=0.0021939164 perte train=0.1024 val=0.0785 perplexite val=1.08 ; best=0.0784 []
+
+11/12/2026 13:52:11/:epoque 11 / 49 ; i : 9218 / 16778 ; lr=0.0021913697 perte train=0.1042 val=0.0801 perplexite val=1.08 ; best=0.0784 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:52:15/:epoque 11 / 49 ; i : 10056 / 16778 ; lr=0.0021888139 perte train=0.0742 val=0.0773 perplexite val=1.08 ; best=0.0773 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:19/:epoque 11 / 49 ; i : 10894 / 16778 ; lr=0.0021862492 perte train=0.1010 val=0.0806 perplexite val=1.08 ; best=0.0773 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:52:22/:epoque 11 / 49 ; i : 11732 / 16778 ; lr=0.0021836755 perte train=0.0828 val=0.0799 perplexite val=1.08 ; best=0.0773 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:52:26/:epoque 11 / 49 ; i : 12570 / 16778 ; lr=0.0021810927 perte train=0.1014 val=0.0790 perplexite val=1.08 ; best=0.0773 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:52:29/:epoque 11 / 49 ; i : 13408 / 16778 ; lr=0.0021785011 perte train=0.0855 val=0.0784 perplexite val=1.08 ; best=0.0773 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:52:33/:epoque 11 / 49 ; i : 14246 / 16778 ; lr=0.0021759006 perte train=0.0925 val=0.0757 perplexite val=1.08 ; best=0.0757 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:37/:epoque 11 / 49 ; i : 15084 / 16778 ; lr=0.0021732913 perte train=0.0911 val=0.0739 perplexite val=1.08 ; best=0.0739 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:41/:epoque 11 / 49 ; i : 15922 / 16778 ; lr=0.0021706733 perte train=0.0903 val=0.0736 perplexite val=1.08 ; best=0.0736 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:45/:epoque 11 / 49 ; i : 16760 / 16778 ; lr=0.0021680461 perte train=0.1100 val=0.0718 perplexite val=1.07 ; best=0.0718 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:48/:epoque 11 / 49 ; i : 16778 / 16778 ; lr=0.0021679895 perte train=0.0257 val=0.0717 perplexite val=1.07 ; best=0.0717 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:48/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 13:52:52/:epoque 12 / 49 ; i : 838 / 16778 ; lr=0.0021653536 perte train=0.0630 val=0.0715 perplexite val=1.07 ; best=0.0715 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:52:55/:epoque 12 / 49 ; i : 1676 / 16778 ; lr=0.0021627089 perte train=0.0688 val=0.0717 perplexite val=1.07 ; best=0.0715 []
+
+11/12/2026 13:52:59/:epoque 12 / 49 ; i : 2514 / 16778 ; lr=0.0021600553 perte train=0.0686 val=0.0723 perplexite val=1.08 ; best=0.0715 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:53:03/:epoque 12 / 49 ; i : 3352 / 16778 ; lr=0.0021573931 perte train=0.0851 val=0.0714 perplexite val=1.07 ; best=0.0714 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:53:06/:epoque 12 / 49 ; i : 4190 / 16778 ; lr=0.0021547221 perte train=0.0698 val=0.0717 perplexite val=1.07 ; best=0.0714 []
+
+11/12/2026 13:53:09/:epoque 12 / 49 ; i : 5028 / 16778 ; lr=0.0021520427 perte train=0.0673 val=0.0715 perplexite val=1.07 ; best=0.0714 []
+
+11/12/2026 13:53:13/:epoque 12 / 49 ; i : 5866 / 16778 ; lr=0.0021493544 perte train=0.0602 val=0.0698 perplexite val=1.07 ; best=0.0698 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:53:17/:epoque 12 / 49 ; i : 6704 / 16778 ; lr=0.0021466576 perte train=0.0685 val=0.0703 perplexite val=1.07 ; best=0.0698 []
+
+11/12/2026 13:53:20/:epoque 12 / 49 ; i : 7542 / 16778 ; lr=0.0021439523 perte train=0.0927 val=0.0734 perplexite val=1.08 ; best=0.0698 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:53:24/:epoque 12 / 49 ; i : 8380 / 16778 ; lr=0.0021412382 perte train=0.0652 val=0.0667 perplexite val=1.07 ; best=0.0667 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:53:28/:epoque 12 / 49 ; i : 9218 / 16778 ; lr=0.0021385157 perte train=0.0756 val=0.0681 perplexite val=1.07 ; best=0.0667 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:53:32/:epoque 12 / 49 ; i : 10056 / 16778 ; lr=0.0021357846 perte train=0.0724 val=0.0667 perplexite val=1.07 ; best=0.0667 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:53:36/:epoque 12 / 49 ; i : 10894 / 16778 ; lr=0.0021330451 perte train=0.0806 val=0.0666 perplexite val=1.07 ; best=0.0666 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:53:39/:epoque 12 / 49 ; i : 11732 / 16778 ; lr=0.0021302975 perte train=0.0630 val=0.0668 perplexite val=1.07 ; best=0.0666 []
+
+11/12/2026 13:53:42/:epoque 12 / 49 ; i : 12570 / 16778 ; lr=0.0021275410 perte train=0.0745 val=0.0687 perplexite val=1.07 ; best=0.0666 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:53:46/:epoque 12 / 49 ; i : 13408 / 16778 ; lr=0.0021247761 perte train=0.0813 val=0.0675 perplexite val=1.07 ; best=0.0666 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:53:50/:epoque 12 / 49 ; i : 14246 / 16778 ; lr=0.0021220029 perte train=0.0657 val=0.0666 perplexite val=1.07 ; best=0.0666 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:53:55/:epoque 12 / 49 ; i : 15084 / 16778 ; lr=0.0021192215 perte train=0.0835 val=0.0663 perplexite val=1.07 ; best=0.0663 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:53:59/:epoque 12 / 49 ; i : 15922 / 16778 ; lr=0.0021164317 perte train=0.0884 val=0.0643 perplexite val=1.07 ; best=0.0643 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:54:02/:epoque 12 / 49 ; i : 16760 / 16778 ; lr=0.0021136338 perte train=0.0744 val=0.0627 perplexite val=1.06 ; best=0.0627 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:54:05/:epoque 12 / 49 ; i : 16778 / 16778 ; lr=0.0021135735 perte train=0.0640 val=0.0623 perplexite val=1.06 ; best=0.0623 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:54:05/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 13:54:09/:epoque 13 / 49 ; i : 838 / 16778 ; lr=0.0021107669 perte train=0.0622 val=0.0676 perplexite val=1.07 ; best=0.0623 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:54:12/:epoque 13 / 49 ; i : 1676 / 16778 ; lr=0.0021079523 perte train=0.0699 val=0.0625 perplexite val=1.06 ; best=0.0623 []
+
+11/12/2026 13:54:15/:epoque 13 / 49 ; i : 2514 / 16778 ; lr=0.0021051294 perte train=0.0538 val=0.0634 perplexite val=1.07 ; best=0.0623 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:54:19/:epoque 13 / 49 ; i : 3352 / 16778 ; lr=0.0021022982 perte train=0.0563 val=0.0645 perplexite val=1.07 ; best=0.0623 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:54:23/:epoque 13 / 49 ; i : 4190 / 16778 ; lr=0.0020994591 perte train=0.0560 val=0.0619 perplexite val=1.06 ; best=0.0619 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:54:27/:epoque 13 / 49 ; i : 5028 / 16778 ; lr=0.0020966115 perte train=0.0658 val=0.0600 perplexite val=1.06 ; best=0.0600 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:54:30/:epoque 13 / 49 ; i : 5866 / 16778 ; lr=0.0020937561 perte train=0.0705 val=0.0603 perplexite val=1.06 ; best=0.0600 []
+
+11/12/2026 13:54:33/:epoque 13 / 49 ; i : 6704 / 16778 ; lr=0.0020908925 perte train=0.0664 val=0.0606 perplexite val=1.06 ; best=0.0600 []
+
+11/12/2026 13:54:37/:epoque 13 / 49 ; i : 7542 / 16778 ; lr=0.0020880210 perte train=0.0596 val=0.0581 perplexite val=1.06 ; best=0.0581 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:54:41/:epoque 13 / 49 ; i : 8380 / 16778 ; lr=0.0020851414 perte train=0.0591 val=0.0589 perplexite val=1.06 ; best=0.0581 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:54:45/:epoque 13 / 49 ; i : 9218 / 16778 ; lr=0.0020822538 perte train=0.0641 val=0.0571 perplexite val=1.06 ; best=0.0571 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:54:49/:epoque 13 / 49 ; i : 10056 / 16778 ; lr=0.0020793583 perte train=0.0606 val=0.0593 perplexite val=1.06 ; best=0.0571 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:54:52/:epoque 13 / 49 ; i : 10894 / 16778 ; lr=0.0020764549 perte train=0.0589 val=0.0573 perplexite val=1.06 ; best=0.0571 []
+
+11/12/2026 13:54:56/:epoque 13 / 49 ; i : 11732 / 16778 ; lr=0.0020735436 perte train=0.0719 val=0.0553 perplexite val=1.06 ; best=0.0553 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:55:00/:epoque 13 / 49 ; i : 12570 / 16778 ; lr=0.0020706244 perte train=0.0576 val=0.0588 perplexite val=1.06 ; best=0.0553 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:03/:epoque 13 / 49 ; i : 13408 / 16778 ; lr=0.0020676972 perte train=0.0610 val=0.0561 perplexite val=1.06 ; best=0.0553 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:07/:epoque 13 / 49 ; i : 14246 / 16778 ; lr=0.0020647624 perte train=0.0679 val=0.0541 perplexite val=1.06 ; best=0.0541 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:55:11/:epoque 13 / 49 ; i : 15084 / 16778 ; lr=0.0020618199 perte train=0.0658 val=0.0549 perplexite val=1.06 ; best=0.0541 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:14/:epoque 13 / 49 ; i : 15922 / 16778 ; lr=0.0020588695 perte train=0.0637 val=0.0557 perplexite val=1.06 ; best=0.0541 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:18/:epoque 13 / 49 ; i : 16760 / 16778 ; lr=0.0020559113 perte train=0.0625 val=0.0551 perplexite val=1.06 ; best=0.0541 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:19/:epoque 13 / 49 ; i : 16778 / 16778 ; lr=0.0020558478 perte train=0.0343 val=0.0541 perplexite val=1.06 ; best=0.0541 []
+
+11/12/2026 13:55:19/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Ifghanistan est Kaboul
+
+
+11/12/2026 13:55:23/:epoque 14 / 49 ; i : 838 / 16778 ; lr=0.0020528820 perte train=0.0377 val=0.0551 perplexite val=1.06 ; best=0.0541 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:26/:epoque 14 / 49 ; i : 1676 / 16778 ; lr=0.0020499083 perte train=0.0612 val=0.0557 perplexite val=1.06 ; best=0.0541 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:30/:epoque 14 / 49 ; i : 2514 / 16778 ; lr=0.0020469271 perte train=0.0579 val=0.0538 perplexite val=1.06 ; best=0.0538 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:55:34/:epoque 14 / 49 ; i : 3352 / 16778 ; lr=0.0020439383 perte train=0.0580 val=0.0562 perplexite val=1.06 ; best=0.0538 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:37/:epoque 14 / 49 ; i : 4190 / 16778 ; lr=0.0020409417 perte train=0.0612 val=0.0541 perplexite val=1.06 ; best=0.0538 []
+
+11/12/2026 13:55:41/:epoque 14 / 49 ; i : 5028 / 16778 ; lr=0.0020379380 perte train=0.0493 val=0.0532 perplexite val=1.05 ; best=0.0532 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:55:45/:epoque 14 / 49 ; i : 5866 / 16778 ; lr=0.0020349263 perte train=0.0516 val=0.0528 perplexite val=1.05 ; best=0.0528 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:55:49/:epoque 14 / 49 ; i : 6704 / 16778 ; lr=0.0020319074 perte train=0.0657 val=0.0538 perplexite val=1.06 ; best=0.0528 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:55:53/:epoque 14 / 49 ; i : 7542 / 16778 ; lr=0.0020288813 perte train=0.0495 val=0.0511 perplexite val=1.05 ; best=0.0511 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:55:56/:epoque 14 / 49 ; i : 8380 / 16778 ; lr=0.0020258473 perte train=0.0504 val=0.0523 perplexite val=1.05 ; best=0.0511 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:56:00/:epoque 14 / 49 ; i : 9218 / 16778 ; lr=0.0020228061 perte train=0.0628 val=0.0513 perplexite val=1.05 ; best=0.0511 []
+
+11/12/2026 13:56:03/:epoque 14 / 49 ; i : 10056 / 16778 ; lr=0.0020197576 perte train=0.0787 val=0.0541 perplexite val=1.06 ; best=0.0511 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:56:06/:epoque 14 / 49 ; i : 10894 / 16778 ; lr=0.0020167017 perte train=0.0555 val=0.0514 perplexite val=1.05 ; best=0.0511 []
+
+11/12/2026 13:56:10/:epoque 14 / 49 ; i : 11732 / 16778 ; lr=0.0020136384 perte train=0.0467 val=0.0526 perplexite val=1.05 ; best=0.0511 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:56:13/:epoque 14 / 49 ; i : 12570 / 16778 ; lr=0.0020105678 perte train=0.0575 val=0.0511 perplexite val=1.05 ; best=0.0511 []
+
+11/12/2026 13:56:17/:epoque 14 / 49 ; i : 13408 / 16778 ; lr=0.0020074903 perte train=0.0580 val=0.0530 perplexite val=1.05 ; best=0.0511 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:56:20/:epoque 14 / 49 ; i : 14246 / 16778 ; lr=0.0020044053 perte train=0.0477 val=0.0528 perplexite val=1.05 ; best=0.0511 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:56:24/:epoque 14 / 49 ; i : 15084 / 16778 ; lr=0.0020013130 perte train=0.0435 val=0.0512 perplexite val=1.05 ; best=0.0511 []
+
+11/12/2026 13:56:28/:epoque 14 / 49 ; i : 15922 / 16778 ; lr=0.0019982138 perte train=0.0579 val=0.0504 perplexite val=1.05 ; best=0.0504 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:56:32/:epoque 14 / 49 ; i : 16760 / 16778 ; lr=0.0019951074 perte train=0.0646 val=0.0497 perplexite val=1.05 ; best=0.0497 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:56:33/:epoque 14 / 49 ; i : 16778 / 16778 ; lr=0.0019950406 perte train=0.0074 val=0.0497 perplexite val=1.05 ; best=0.0497 []
+
+11/12/2026 13:56:33/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Aaboul
+
+
+11/12/2026 13:56:37/:epoque 15 / 49 ; i : 838 / 16778 ; lr=0.0019919269 perte train=0.0498 val=0.0517 perplexite val=1.05 ; best=0.0497 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:56:40/:epoque 15 / 49 ; i : 1676 / 16778 ; lr=0.0019888063 perte train=0.0513 val=0.0520 perplexite val=1.05 ; best=0.0497 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:56:44/:epoque 15 / 49 ; i : 2514 / 16778 ; lr=0.0019856787 perte train=0.0324 val=0.0491 perplexite val=1.05 ; best=0.0491 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:56:48/:epoque 15 / 49 ; i : 3352 / 16778 ; lr=0.0019825436 perte train=0.0440 val=0.0491 perplexite val=1.05 ; best=0.0491 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:56:52/:epoque 15 / 49 ; i : 4190 / 16778 ; lr=0.0019794020 perte train=0.0461 val=0.0493 perplexite val=1.05 ; best=0.0491 []
+
+11/12/2026 13:56:55/:epoque 15 / 49 ; i : 5028 / 16778 ; lr=0.0019762532 perte train=0.0554 val=0.0498 perplexite val=1.05 ; best=0.0491 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:56:59/:epoque 15 / 49 ; i : 5866 / 16778 ; lr=0.0019730979 perte train=0.0589 val=0.0498 perplexite val=1.05 ; best=0.0491 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:57:03/:epoque 15 / 49 ; i : 6704 / 16778 ; lr=0.0019699354 perte train=0.0514 val=0.0500 perplexite val=1.05 ; best=0.0491 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:57:07/:epoque 15 / 49 ; i : 7542 / 16778 ; lr=0.0019667661 perte train=0.0664 val=0.0487 perplexite val=1.05 ; best=0.0487 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:57:11/:epoque 15 / 49 ; i : 8380 / 16778 ; lr=0.0019635900 perte train=0.0557 val=0.0478 perplexite val=1.05 ; best=0.0478 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:57:15/:epoque 15 / 49 ; i : 9218 / 16778 ; lr=0.0019604072 perte train=0.0541 val=0.0464 perplexite val=1.05 ; best=0.0464 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:57:18/:epoque 15 / 49 ; i : 10056 / 16778 ; lr=0.0019572175 perte train=0.0516 val=0.0480 perplexite val=1.05 ; best=0.0464 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:57:22/:epoque 15 / 49 ; i : 10894 / 16778 ; lr=0.0019540212 perte train=0.0548 val=0.0527 perplexite val=1.05 ; best=0.0464 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:57:26/:epoque 15 / 49 ; i : 11732 / 16778 ; lr=0.0019508181 perte train=0.0436 val=0.0459 perplexite val=1.05 ; best=0.0459 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:57:30/:epoque 15 / 49 ; i : 12570 / 16778 ; lr=0.0019476085 perte train=0.0548 val=0.0457 perplexite val=1.05 ; best=0.0457 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:57:34/:epoque 15 / 49 ; i : 13408 / 16778 ; lr=0.0019443920 perte train=0.0580 val=0.0451 perplexite val=1.05 ; best=0.0451 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:57:37/:epoque 15 / 49 ; i : 14246 / 16778 ; lr=0.0019411691 perte train=0.0522 val=0.0452 perplexite val=1.05 ; best=0.0451 []
+
+11/12/2026 13:57:41/:epoque 15 / 49 ; i : 15084 / 16778 ; lr=0.0019379398 perte train=0.0503 val=0.0450 perplexite val=1.05 ; best=0.0450 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:57:45/:epoque 15 / 49 ; i : 15922 / 16778 ; lr=0.0019347038 perte train=0.0453 val=0.0457 perplexite val=1.05 ; best=0.0450 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:57:49/:epoque 15 / 49 ; i : 16760 / 16778 ; lr=0.0019314614 perte train=0.0536 val=0.0446 perplexite val=1.05 ; best=0.0446 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:57:51/:epoque 15 / 49 ; i : 16778 / 16778 ; lr=0.0019313917 perte train=0.0368 val=0.0446 perplexite val=1.05 ; best=0.0446 []
+
+11/12/2026 13:57:51/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Akghanistan est Aaboul
+
+
+11/12/2026 13:57:54/:epoque 16 / 49 ; i : 838 / 16778 ; lr=0.0019281426 perte train=0.0511 val=0.0448 perplexite val=1.05 ; best=0.0446 []
+
+11/12/2026 13:57:58/:epoque 16 / 49 ; i : 1676 / 16778 ; lr=0.0019248870 perte train=0.0380 val=0.0456 perplexite val=1.05 ; best=0.0446 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:01/:epoque 16 / 49 ; i : 2514 / 16778 ; lr=0.0019216251 perte train=0.0543 val=0.0452 perplexite val=1.05 ; best=0.0446 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:05/:epoque 16 / 49 ; i : 3352 / 16778 ; lr=0.0019183570 perte train=0.0400 val=0.0460 perplexite val=1.05 ; best=0.0446 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:08/:epoque 16 / 49 ; i : 4190 / 16778 ; lr=0.0019150821 perte train=0.0395 val=0.0447 perplexite val=1.05 ; best=0.0446 []
+
+11/12/2026 13:58:12/:epoque 16 / 49 ; i : 5028 / 16778 ; lr=0.0019118014 perte train=0.0401 val=0.0441 perplexite val=1.05 ; best=0.0441 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:58:16/:epoque 16 / 49 ; i : 5866 / 16778 ; lr=0.0019085141 perte train=0.0448 val=0.0447 perplexite val=1.05 ; best=0.0441 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:19/:epoque 16 / 49 ; i : 6704 / 16778 ; lr=0.0019052206 perte train=0.0517 val=0.0449 perplexite val=1.05 ; best=0.0441 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:22/:epoque 16 / 49 ; i : 7542 / 16778 ; lr=0.0019019210 perte train=0.0399 val=0.0452 perplexite val=1.05 ; best=0.0441 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:26/:epoque 16 / 49 ; i : 8380 / 16778 ; lr=0.0018986152 perte train=0.0338 val=0.0449 perplexite val=1.05 ; best=0.0441 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:30/:epoque 16 / 49 ; i : 9218 / 16778 ; lr=0.0018953031 perte train=0.0484 val=0.0509 perplexite val=1.05 ; best=0.0441 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:33/:epoque 16 / 49 ; i : 10056 / 16778 ; lr=0.0018919852 perte train=0.0519 val=0.0453 perplexite val=1.05 ; best=0.0441 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:58:36/:epoque 16 / 49 ; i : 10894 / 16778 ; lr=0.0018886609 perte train=0.0357 val=0.0442 perplexite val=1.05 ; best=0.0441 []
+
+11/12/2026 13:58:40/:epoque 16 / 49 ; i : 11732 / 16778 ; lr=0.0018853308 perte train=0.0501 val=0.0438 perplexite val=1.04 ; best=0.0438 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:58:44/:epoque 16 / 49 ; i : 12570 / 16778 ; lr=0.0018819945 perte train=0.0494 val=0.0426 perplexite val=1.04 ; best=0.0426 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:58:48/:epoque 16 / 49 ; i : 13408 / 16778 ; lr=0.0018786525 perte train=0.0413 val=0.0423 perplexite val=1.04 ; best=0.0423 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:58:52/:epoque 16 / 49 ; i : 14246 / 16778 ; lr=0.0018753044 perte train=0.0439 val=0.0420 perplexite val=1.04 ; best=0.0420 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:58:57/:epoque 16 / 49 ; i : 15084 / 16778 ; lr=0.0018719503 perte train=0.0387 val=0.0408 perplexite val=1.04 ; best=0.0408 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:59:02/:epoque 16 / 49 ; i : 15922 / 16778 ; lr=0.0018685904 perte train=0.0489 val=0.0405 perplexite val=1.04 ; best=0.0405 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:59:06/:epoque 16 / 49 ; i : 16760 / 16778 ; lr=0.0018652244 perte train=0.0504 val=0.0391 perplexite val=1.04 ; best=0.0391 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:59:08/:epoque 16 / 49 ; i : 16778 / 16778 ; lr=0.0018651523 perte train=0.0137 val=0.0391 perplexite val=1.04 ; best=0.0391 []
+
+11/12/2026 13:59:08/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de la Thhanistan est Kabour
+
+
+11/12/2026 13:59:11/:epoque 17 / 49 ; i : 838 / 16778 ; lr=0.0018617805 perte train=0.0379 val=0.0392 perplexite val=1.04 ; best=0.0391 []
+
+11/12/2026 13:59:15/:epoque 17 / 49 ; i : 1676 / 16778 ; lr=0.0018584031 perte train=0.0386 val=0.0387 perplexite val=1.04 ; best=0.0387 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:59:19/:epoque 17 / 49 ; i : 2514 / 16778 ; lr=0.0018550198 perte train=0.0348 val=0.0391 perplexite val=1.04 ; best=0.0387 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:59:22/:epoque 17 / 49 ; i : 3352 / 16778 ; lr=0.0018516307 perte train=0.0379 val=0.0389 perplexite val=1.04 ; best=0.0387 []
+
+11/12/2026 13:59:26/:epoque 17 / 49 ; i : 4190 / 16778 ; lr=0.0018482363 perte train=0.0446 val=0.0406 perplexite val=1.04 ; best=0.0387 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:59:29/:epoque 17 / 49 ; i : 5028 / 16778 ; lr=0.0018448359 perte train=0.0404 val=0.0390 perplexite val=1.04 ; best=0.0387 []
+
+11/12/2026 13:59:33/:epoque 17 / 49 ; i : 5866 / 16778 ; lr=0.0018414302 perte train=0.0356 val=0.0376 perplexite val=1.04 ; best=0.0376 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:59:37/:epoque 17 / 49 ; i : 6704 / 16778 ; lr=0.0018380187 perte train=0.0357 val=0.0377 perplexite val=1.04 ; best=0.0376 []
+
+11/12/2026 13:59:40/:epoque 17 / 49 ; i : 7542 / 16778 ; lr=0.0018346017 perte train=0.0533 val=0.0429 perplexite val=1.04 ; best=0.0376 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:59:44/:epoque 17 / 49 ; i : 8380 / 16778 ; lr=0.0018311793 perte train=0.0444 val=0.0375 perplexite val=1.04 ; best=0.0375 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:59:48/:epoque 17 / 49 ; i : 9218 / 16778 ; lr=0.0018277511 perte train=0.0492 val=0.0375 perplexite val=1.04 ; best=0.0375 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:59:52/:epoque 17 / 49 ; i : 10056 / 16778 ; lr=0.0018243178 perte train=0.0325 val=0.0371 perplexite val=1.04 ; best=0.0371 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 13:59:56/:epoque 17 / 49 ; i : 10894 / 16778 ; lr=0.0018208789 perte train=0.0344 val=0.0381 perplexite val=1.04 ; best=0.0371 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 13:59:59/:epoque 17 / 49 ; i : 11732 / 16778 ; lr=0.0018174348 perte train=0.0556 val=0.0378 perplexite val=1.04 ; best=0.0371 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:00:03/:epoque 17 / 49 ; i : 12570 / 16778 ; lr=0.0018139851 perte train=0.0453 val=0.0373 perplexite val=1.04 ; best=0.0371 []
+
+11/12/2026 14:00:07/:epoque 17 / 49 ; i : 13408 / 16778 ; lr=0.0018105304 perte train=0.0306 val=0.0360 perplexite val=1.04 ; best=0.0360 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:00:10/:epoque 17 / 49 ; i : 14246 / 16778 ; lr=0.0018070700 perte train=0.0533 val=0.0366 perplexite val=1.04 ; best=0.0360 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:00:14/:epoque 17 / 49 ; i : 15084 / 16778 ; lr=0.0018036048 perte train=0.0364 val=0.0372 perplexite val=1.04 ; best=0.0360 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:00:17/:epoque 17 / 49 ; i : 15922 / 16778 ; lr=0.0018001342 perte train=0.0430 val=0.0369 perplexite val=1.04 ; best=0.0360 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:00:21/:epoque 17 / 49 ; i : 16760 / 16778 ; lr=0.0017966585 perte train=0.0397 val=0.0356 perplexite val=1.04 ; best=0.0356 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:00:23/:epoque 17 / 49 ; i : 16778 / 16778 ; lr=0.0017965836 perte train=0.0193 val=0.0357 perplexite val=1.04 ; best=0.0356 []
+
+11/12/2026 14:00:23/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:00:27/:epoque 18 / 49 ; i : 838 / 16778 ; lr=0.0017931027 perte train=0.0267 val=0.0358 perplexite val=1.04 ; best=0.0356 []
+
+11/12/2026 14:00:30/:epoque 18 / 49 ; i : 1676 / 16778 ; lr=0.0017896167 perte train=0.0331 val=0.0366 perplexite val=1.04 ; best=0.0356 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:00:34/:epoque 18 / 49 ; i : 2514 / 16778 ; lr=0.0017861254 perte train=0.0423 val=0.0346 perplexite val=1.04 ; best=0.0346 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:00:37/:epoque 18 / 49 ; i : 3352 / 16778 ; lr=0.0017826292 perte train=0.0360 val=0.0348 perplexite val=1.04 ; best=0.0346 []
+
+11/12/2026 14:00:41/:epoque 18 / 49 ; i : 4190 / 16778 ; lr=0.0017791281 perte train=0.0281 val=0.0348 perplexite val=1.04 ; best=0.0346 []
+
+11/12/2026 14:00:44/:epoque 18 / 49 ; i : 5028 / 16778 ; lr=0.0017756218 perte train=0.0362 val=0.0354 perplexite val=1.04 ; best=0.0346 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:00:48/:epoque 18 / 49 ; i : 5866 / 16778 ; lr=0.0017721107 perte train=0.0333 val=0.0358 perplexite val=1.04 ; best=0.0346 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:00:51/:epoque 18 / 49 ; i : 6704 / 16778 ; lr=0.0017685946 perte train=0.0421 val=0.0357 perplexite val=1.04 ; best=0.0346 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:00:55/:epoque 18 / 49 ; i : 7542 / 16778 ; lr=0.0017650737 perte train=0.0346 val=0.0344 perplexite val=1.03 ; best=0.0344 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:00:59/:epoque 18 / 49 ; i : 8380 / 16778 ; lr=0.0017615482 perte train=0.0421 val=0.0367 perplexite val=1.04 ; best=0.0344 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:02/:epoque 18 / 49 ; i : 9218 / 16778 ; lr=0.0017580178 perte train=0.0301 val=0.0349 perplexite val=1.04 ; best=0.0344 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:06/:epoque 18 / 49 ; i : 10056 / 16778 ; lr=0.0017544825 perte train=0.0318 val=0.0345 perplexite val=1.04 ; best=0.0344 []
+
+11/12/2026 14:01:09/:epoque 18 / 49 ; i : 10894 / 16778 ; lr=0.0017509426 perte train=0.0366 val=0.0348 perplexite val=1.04 ; best=0.0344 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:13/:epoque 18 / 49 ; i : 11732 / 16778 ; lr=0.0017473977 perte train=0.0390 val=0.0358 perplexite val=1.04 ; best=0.0344 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:16/:epoque 18 / 49 ; i : 12570 / 16778 ; lr=0.0017438486 perte train=0.0487 val=0.0350 perplexite val=1.04 ; best=0.0344 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:20/:epoque 18 / 49 ; i : 13408 / 16778 ; lr=0.0017402946 perte train=0.0423 val=0.0399 perplexite val=1.04 ; best=0.0344 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:24/:epoque 18 / 49 ; i : 14246 / 16778 ; lr=0.0017367363 perte train=0.0300 val=0.0343 perplexite val=1.03 ; best=0.0343 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:01:27/:epoque 18 / 49 ; i : 15084 / 16778 ; lr=0.0017331733 perte train=0.0483 val=0.0346 perplexite val=1.04 ; best=0.0343 []
+
+11/12/2026 14:01:30/:epoque 18 / 49 ; i : 15922 / 16778 ; lr=0.0017296056 perte train=0.0405 val=0.0373 perplexite val=1.04 ; best=0.0343 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:35/:epoque 18 / 49 ; i : 16760 / 16778 ; lr=0.0017260336 perte train=0.0290 val=0.0340 perplexite val=1.03 ; best=0.0340 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:01:37/:epoque 18 / 49 ; i : 16778 / 16778 ; lr=0.0017259568 perte train=0.0067 val=0.0339 perplexite val=1.03 ; best=0.0339 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:01:37/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:01:40/:epoque 19 / 49 ; i : 838 / 16778 ; lr=0.0017223802 perte train=0.0383 val=0.0357 perplexite val=1.04 ; best=0.0339 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:44/:epoque 19 / 49 ; i : 1676 / 16778 ; lr=0.0017187992 perte train=0.0284 val=0.0342 perplexite val=1.03 ; best=0.0339 []
+
+11/12/2026 14:01:48/:epoque 19 / 49 ; i : 2514 / 16778 ; lr=0.0017152139 perte train=0.0414 val=0.0339 perplexite val=1.03 ; best=0.0339 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:01:52/:epoque 19 / 49 ; i : 3352 / 16778 ; lr=0.0017116242 perte train=0.0320 val=0.0337 perplexite val=1.03 ; best=0.0337 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:01:55/:epoque 19 / 49 ; i : 4190 / 16778 ; lr=0.0017080301 perte train=0.0328 val=0.0351 perplexite val=1.04 ; best=0.0337 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:01:59/:epoque 19 / 49 ; i : 5028 / 16778 ; lr=0.0017044318 perte train=0.0378 val=0.0338 perplexite val=1.03 ; best=0.0337 []
+
+11/12/2026 14:02:02/:epoque 19 / 49 ; i : 5866 / 16778 ; lr=0.0017008295 perte train=0.0352 val=0.0340 perplexite val=1.03 ; best=0.0337 []
+
+11/12/2026 14:02:05/:epoque 19 / 49 ; i : 6704 / 16778 ; lr=0.0016972228 perte train=0.0342 val=0.0337 perplexite val=1.03 ; best=0.0337 []
+
+11/12/2026 14:02:09/:epoque 19 / 49 ; i : 7542 / 16778 ; lr=0.0016936120 perte train=0.0323 val=0.0333 perplexite val=1.03 ; best=0.0333 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:02:13/:epoque 19 / 49 ; i : 8380 / 16778 ; lr=0.0016899970 perte train=0.0368 val=0.0335 perplexite val=1.03 ; best=0.0333 []
+
+11/12/2026 14:02:16/:epoque 19 / 49 ; i : 9218 / 16778 ; lr=0.0016863780 perte train=0.0391 val=0.0336 perplexite val=1.03 ; best=0.0333 []
+
+11/12/2026 14:02:19/:epoque 19 / 49 ; i : 10056 / 16778 ; lr=0.0016827548 perte train=0.0420 val=0.0335 perplexite val=1.03 ; best=0.0333 []
+
+11/12/2026 14:02:23/:epoque 19 / 49 ; i : 10894 / 16778 ; lr=0.0016791278 perte train=0.0350 val=0.0334 perplexite val=1.03 ; best=0.0333 []
+
+11/12/2026 14:02:26/:epoque 19 / 49 ; i : 11732 / 16778 ; lr=0.0016754967 perte train=0.0282 val=0.0338 perplexite val=1.03 ; best=0.0333 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:02:30/:epoque 19 / 49 ; i : 12570 / 16778 ; lr=0.0016718616 perte train=0.0434 val=0.0320 perplexite val=1.03 ; best=0.0320 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:02:34/:epoque 19 / 49 ; i : 13408 / 16778 ; lr=0.0016682228 perte train=0.0331 val=0.0316 perplexite val=1.03 ; best=0.0316 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:02:38/:epoque 19 / 49 ; i : 14246 / 16778 ; lr=0.0016645800 perte train=0.0402 val=0.0332 perplexite val=1.03 ; best=0.0316 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:02:42/:epoque 19 / 49 ; i : 15084 / 16778 ; lr=0.0016609331 perte train=0.0421 val=0.0311 perplexite val=1.03 ; best=0.0311 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:02:45/:epoque 19 / 49 ; i : 15922 / 16778 ; lr=0.0016572828 perte train=0.0453 val=0.0359 perplexite val=1.04 ; best=0.0311 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:02:49/:epoque 19 / 49 ; i : 16760 / 16778 ; lr=0.0016536287 perte train=0.0342 val=0.0326 perplexite val=1.03 ; best=0.0311 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:02:51/:epoque 19 / 49 ; i : 16778 / 16778 ; lr=0.0016535501 perte train=0.0241 val=0.0311 perplexite val=1.03 ; best=0.0311 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:02:51/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:02:55/:epoque 20 / 49 ; i : 838 / 16778 ; lr=0.0016498920 perte train=0.0349 val=0.0320 perplexite val=1.03 ; best=0.0311 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:02:59/:epoque 20 / 49 ; i : 1676 / 16778 ; lr=0.0016462303 perte train=0.0323 val=0.0310 perplexite val=1.03 ; best=0.0310 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:03:03/:epoque 20 / 49 ; i : 2514 / 16778 ; lr=0.0016425651 perte train=0.0341 val=0.0325 perplexite val=1.03 ; best=0.0310 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:03:06/:epoque 20 / 49 ; i : 3352 / 16778 ; lr=0.0016388959 perte train=0.0274 val=0.0312 perplexite val=1.03 ; best=0.0310 []
+
+11/12/2026 14:03:09/:epoque 20 / 49 ; i : 4190 / 16778 ; lr=0.0016352234 perte train=0.0293 val=0.0314 perplexite val=1.03 ; best=0.0310 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:03:14/:epoque 20 / 49 ; i : 5028 / 16778 ; lr=0.0016315473 perte train=0.0380 val=0.0306 perplexite val=1.03 ; best=0.0306 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:03:17/:epoque 20 / 49 ; i : 5866 / 16778 ; lr=0.0016278678 perte train=0.0378 val=0.0312 perplexite val=1.03 ; best=0.0306 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:03:20/:epoque 20 / 49 ; i : 6704 / 16778 ; lr=0.0016241845 perte train=0.0273 val=0.0318 perplexite val=1.03 ; best=0.0306 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:03:24/:epoque 20 / 49 ; i : 7542 / 16778 ; lr=0.0016204980 perte train=0.0337 val=0.0310 perplexite val=1.03 ; best=0.0306 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:03:28/:epoque 20 / 49 ; i : 8380 / 16778 ; lr=0.0016168080 perte train=0.0316 val=0.0311 perplexite val=1.03 ; best=0.0306 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:03:32/:epoque 20 / 49 ; i : 9218 / 16778 ; lr=0.0016131147 perte train=0.0399 val=0.0301 perplexite val=1.03 ; best=0.0301 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:03:36/:epoque 20 / 49 ; i : 10056 / 16778 ; lr=0.0016094181 perte train=0.0312 val=0.0298 perplexite val=1.03 ; best=0.0298 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:03:40/:epoque 20 / 49 ; i : 10894 / 16778 ; lr=0.0016057180 perte train=0.0307 val=0.0295 perplexite val=1.03 ; best=0.0295 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:03:44/:epoque 20 / 49 ; i : 11732 / 16778 ; lr=0.0016020150 perte train=0.0283 val=0.0290 perplexite val=1.03 ; best=0.0290 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:03:47/:epoque 20 / 49 ; i : 12570 / 16778 ; lr=0.0015983087 perte train=0.0307 val=0.0297 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:03:52/:epoque 20 / 49 ; i : 13408 / 16778 ; lr=0.0015945989 perte train=0.0356 val=0.0290 perplexite val=1.03 ; best=0.0290 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:03:56/:epoque 20 / 49 ; i : 14246 / 16778 ; lr=0.0015908863 perte train=0.0303 val=0.0298 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:00/:epoque 20 / 49 ; i : 15084 / 16778 ; lr=0.0015871703 perte train=0.0418 val=0.0323 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:04/:epoque 20 / 49 ; i : 15922 / 16778 ; lr=0.0015834514 perte train=0.0329 val=0.0295 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:07/:epoque 20 / 49 ; i : 16760 / 16778 ; lr=0.0015797293 perte train=0.0326 val=0.0293 perplexite val=1.03 ; best=0.0290 []
+
+11/12/2026 14:04:09/:epoque 20 / 49 ; i : 16778 / 16778 ; lr=0.0015796495 perte train=0.0573 val=0.0293 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:09/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est waboul
+
+
+11/12/2026 14:04:13/:epoque 21 / 49 ; i : 838 / 16778 ; lr=0.0015759245 perte train=0.0370 val=0.0298 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:17/:epoque 21 / 49 ; i : 1676 / 16778 ; lr=0.0015721965 perte train=0.0308 val=0.0341 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:20/:epoque 21 / 49 ; i : 2514 / 16778 ; lr=0.0015684654 perte train=0.0347 val=0.0298 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:24/:epoque 21 / 49 ; i : 3352 / 16778 ; lr=0.0015647316 perte train=0.0304 val=0.0299 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:27/:epoque 21 / 49 ; i : 4190 / 16778 ; lr=0.0015609950 perte train=0.0222 val=0.0291 perplexite val=1.03 ; best=0.0290 []
+
+11/12/2026 14:04:30/:epoque 21 / 49 ; i : 5028 / 16778 ; lr=0.0015572556 perte train=0.0326 val=0.0300 perplexite val=1.03 ; best=0.0290 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:34/:epoque 21 / 49 ; i : 5866 / 16778 ; lr=0.0015535132 perte train=0.0285 val=0.0288 perplexite val=1.03 ; best=0.0288 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:04:38/:epoque 21 / 49 ; i : 6704 / 16778 ; lr=0.0015497683 perte train=0.0378 val=0.0298 perplexite val=1.03 ; best=0.0288 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:04:41/:epoque 21 / 49 ; i : 7542 / 16778 ; lr=0.0015460206 perte train=0.0316 val=0.0290 perplexite val=1.03 ; best=0.0288 []
+
+11/12/2026 14:04:45/:epoque 21 / 49 ; i : 8380 / 16778 ; lr=0.0015422702 perte train=0.0325 val=0.0290 perplexite val=1.03 ; best=0.0288 []
+
+11/12/2026 14:04:49/:epoque 21 / 49 ; i : 9218 / 16778 ; lr=0.0015385172 perte train=0.0265 val=0.0286 perplexite val=1.03 ; best=0.0286 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:04:52/:epoque 21 / 49 ; i : 10056 / 16778 ; lr=0.0015347615 perte train=0.0318 val=0.0288 perplexite val=1.03 ; best=0.0286 []
+
+11/12/2026 14:04:55/:epoque 21 / 49 ; i : 10894 / 16778 ; lr=0.0015310033 perte train=0.0316 val=0.0287 perplexite val=1.03 ; best=0.0286 []
+
+11/12/2026 14:04:59/:epoque 21 / 49 ; i : 11732 / 16778 ; lr=0.0015272426 perte train=0.0279 val=0.0289 perplexite val=1.03 ; best=0.0286 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:05:02/:epoque 21 / 49 ; i : 12570 / 16778 ; lr=0.0015234795 perte train=0.0339 val=0.0290 perplexite val=1.03 ; best=0.0286 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:05:06/:epoque 21 / 49 ; i : 13408 / 16778 ; lr=0.0015197138 perte train=0.0297 val=0.0280 perplexite val=1.03 ; best=0.0280 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:05:10/:epoque 21 / 49 ; i : 14246 / 16778 ; lr=0.0015159458 perte train=0.0269 val=0.0284 perplexite val=1.03 ; best=0.0280 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:05:13/:epoque 21 / 49 ; i : 15084 / 16778 ; lr=0.0015121754 perte train=0.0295 val=0.0281 perplexite val=1.03 ; best=0.0280 []
+
+11/12/2026 14:05:17/:epoque 21 / 49 ; i : 15922 / 16778 ; lr=0.0015084028 perte train=0.0356 val=0.0280 perplexite val=1.03 ; best=0.0280 []
+
+11/12/2026 14:05:20/:epoque 21 / 49 ; i : 16760 / 16778 ; lr=0.0015046276 perte train=0.0301 val=0.0280 perplexite val=1.03 ; best=0.0280 []
+
+11/12/2026 14:05:22/:epoque 21 / 49 ; i : 16778 / 16778 ; lr=0.0015045465 perte train=0.0612 val=0.0278 perplexite val=1.03 ; best=0.0278 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:05:22/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:05:26/:epoque 22 / 49 ; i : 838 / 16778 ; lr=0.0015007692 perte train=0.0268 val=0.0280 perplexite val=1.03 ; best=0.0278 []
+
+11/12/2026 14:05:29/:epoque 22 / 49 ; i : 1676 / 16778 ; lr=0.0014969895 perte train=0.0312 val=0.0284 perplexite val=1.03 ; best=0.0278 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:05:33/:epoque 22 / 49 ; i : 2514 / 16778 ; lr=0.0014932078 perte train=0.0291 val=0.0277 perplexite val=1.03 ; best=0.0277 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:05:37/:epoque 22 / 49 ; i : 3352 / 16778 ; lr=0.0014894239 perte train=0.0305 val=0.0272 perplexite val=1.03 ; best=0.0272 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:05:41/:epoque 22 / 49 ; i : 4190 / 16778 ; lr=0.0014856380 perte train=0.0250 val=0.0270 perplexite val=1.03 ; best=0.0270 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:05:45/:epoque 22 / 49 ; i : 5028 / 16778 ; lr=0.0014818499 perte train=0.0270 val=0.0272 perplexite val=1.03 ; best=0.0270 []
+
+11/12/2026 14:05:48/:epoque 22 / 49 ; i : 5866 / 16778 ; lr=0.0014780596 perte train=0.0328 val=0.0276 perplexite val=1.03 ; best=0.0270 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:05:52/:epoque 22 / 49 ; i : 6704 / 16778 ; lr=0.0014742675 perte train=0.0273 val=0.0274 perplexite val=1.03 ; best=0.0270 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:05:55/:epoque 22 / 49 ; i : 7542 / 16778 ; lr=0.0014704735 perte train=0.0356 val=0.0271 perplexite val=1.03 ; best=0.0270 []
+
+11/12/2026 14:05:58/:epoque 22 / 49 ; i : 8380 / 16778 ; lr=0.0014666774 perte train=0.0348 val=0.0274 perplexite val=1.03 ; best=0.0270 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:02/:epoque 22 / 49 ; i : 9218 / 16778 ; lr=0.0014628795 perte train=0.0251 val=0.0274 perplexite val=1.03 ; best=0.0270 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:07/:epoque 22 / 49 ; i : 10056 / 16778 ; lr=0.0014590798 perte train=0.0247 val=0.0270 perplexite val=1.03 ; best=0.0270 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:06:11/:epoque 22 / 49 ; i : 10894 / 16778 ; lr=0.0014552783 perte train=0.0387 val=0.0294 perplexite val=1.03 ; best=0.0270 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:15/:epoque 22 / 49 ; i : 11732 / 16778 ; lr=0.0014514750 perte train=0.0292 val=0.0273 perplexite val=1.03 ; best=0.0270 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:19/:epoque 22 / 49 ; i : 12570 / 16778 ; lr=0.0014476698 perte train=0.0305 val=0.0273 perplexite val=1.03 ; best=0.0270 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:22/:epoque 22 / 49 ; i : 13408 / 16778 ; lr=0.0014438630 perte train=0.0263 val=0.0275 perplexite val=1.03 ; best=0.0270 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:27/:epoque 22 / 49 ; i : 14246 / 16778 ; lr=0.0014400546 perte train=0.0277 val=0.0267 perplexite val=1.03 ; best=0.0267 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:06:31/:epoque 22 / 49 ; i : 15084 / 16778 ; lr=0.0014362445 perte train=0.0374 val=0.0267 perplexite val=1.03 ; best=0.0267 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:06:35/:epoque 22 / 49 ; i : 15922 / 16778 ; lr=0.0014324327 perte train=0.0302 val=0.0270 perplexite val=1.03 ; best=0.0267 []
+
+11/12/2026 14:06:39/:epoque 22 / 49 ; i : 16760 / 16778 ; lr=0.0014286196 perte train=0.0263 val=0.0273 perplexite val=1.03 ; best=0.0267 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:41/:epoque 22 / 49 ; i : 16778 / 16778 ; lr=0.0014285377 perte train=0.0108 val=0.0267 perplexite val=1.03 ; best=0.0267 []
+
+11/12/2026 14:06:41/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:06:44/:epoque 23 / 49 ; i : 838 / 16778 ; lr=0.0014247230 perte train=0.0218 val=0.0268 perplexite val=1.03 ; best=0.0267 []
+
+11/12/2026 14:06:47/:epoque 23 / 49 ; i : 1676 / 16778 ; lr=0.0014209066 perte train=0.0314 val=0.0272 perplexite val=1.03 ; best=0.0267 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:51/:epoque 23 / 49 ; i : 2514 / 16778 ; lr=0.0014170889 perte train=0.0240 val=0.0265 perplexite val=1.03 ; best=0.0265 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:06:55/:epoque 23 / 49 ; i : 3352 / 16778 ; lr=0.0014132699 perte train=0.0359 val=0.0269 perplexite val=1.03 ; best=0.0265 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:06:58/:epoque 23 / 49 ; i : 4190 / 16778 ; lr=0.0014094495 perte train=0.0306 val=0.0271 perplexite val=1.03 ; best=0.0265 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:07:02/:epoque 23 / 49 ; i : 5028 / 16778 ; lr=0.0014056277 perte train=0.0272 val=0.0278 perplexite val=1.03 ; best=0.0265 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:07:05/:epoque 23 / 49 ; i : 5866 / 16778 ; lr=0.0014018049 perte train=0.0244 val=0.0267 perplexite val=1.03 ; best=0.0265 []
+
+11/12/2026 14:07:09/:epoque 23 / 49 ; i : 6704 / 16778 ; lr=0.0013979806 perte train=0.0378 val=0.0308 perplexite val=1.03 ; best=0.0265 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:07:12/:epoque 23 / 49 ; i : 7542 / 16778 ; lr=0.0013941550 perte train=0.0281 val=0.0266 perplexite val=1.03 ; best=0.0265 []
+
+11/12/2026 14:07:16/:epoque 23 / 49 ; i : 8380 / 16778 ; lr=0.0013903280 perte train=0.0286 val=0.0276 perplexite val=1.03 ; best=0.0265 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:07:19/:epoque 23 / 49 ; i : 9218 / 16778 ; lr=0.0013865004 perte train=0.0269 val=0.0266 perplexite val=1.03 ; best=0.0265 []
+
+11/12/2026 14:07:23/:epoque 23 / 49 ; i : 10056 / 16778 ; lr=0.0013826715 perte train=0.0190 val=0.0264 perplexite val=1.03 ; best=0.0264 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:07:27/:epoque 23 / 49 ; i : 10894 / 16778 ; lr=0.0013788415 perte train=0.0297 val=0.0263 perplexite val=1.03 ; best=0.0263 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:07:31/:epoque 23 / 49 ; i : 11732 / 16778 ; lr=0.0013750105 perte train=0.0261 val=0.0263 perplexite val=1.03 ; best=0.0263 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:07:35/:epoque 23 / 49 ; i : 12570 / 16778 ; lr=0.0013711785 perte train=0.0302 val=0.0270 perplexite val=1.03 ; best=0.0263 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:07:39/:epoque 23 / 49 ; i : 13408 / 16778 ; lr=0.0013673457 perte train=0.0299 val=0.0256 perplexite val=1.03 ; best=0.0256 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:07:43/:epoque 23 / 49 ; i : 14246 / 16778 ; lr=0.0013635119 perte train=0.0348 val=0.0254 perplexite val=1.03 ; best=0.0254 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:07:46/:epoque 23 / 49 ; i : 15084 / 16778 ; lr=0.0013596773 perte train=0.0249 val=0.0257 perplexite val=1.03 ; best=0.0254 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:07:49/:epoque 23 / 49 ; i : 15922 / 16778 ; lr=0.0013558415 perte train=0.0234 val=0.0256 perplexite val=1.03 ; best=0.0254 []
+
+11/12/2026 14:07:53/:epoque 23 / 49 ; i : 16760 / 16778 ; lr=0.0013520053 perte train=0.0312 val=0.0260 perplexite val=1.03 ; best=0.0254 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:07:55/:epoque 23 / 49 ; i : 16778 / 16778 ; lr=0.0013519230 perte train=0.0156 val=0.0254 perplexite val=1.03 ; best=0.0254 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:07:55/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Maboul
+
+
+11/12/2026 14:08:00/:epoque 24 / 49 ; i : 838 / 16778 ; lr=0.0013480857 perte train=0.0271 val=0.0252 perplexite val=1.03 ; best=0.0252 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:08:04/:epoque 24 / 49 ; i : 1676 / 16778 ; lr=0.0013442478 perte train=0.0289 val=0.0249 perplexite val=1.03 ; best=0.0249 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:08:07/:epoque 24 / 49 ; i : 2514 / 16778 ; lr=0.0013404094 perte train=0.0240 val=0.0251 perplexite val=1.03 ; best=0.0249 []
+
+11/12/2026 14:08:10/:epoque 24 / 49 ; i : 3352 / 16778 ; lr=0.0013365702 perte train=0.0277 val=0.0255 perplexite val=1.03 ; best=0.0249 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:08:15/:epoque 24 / 49 ; i : 4190 / 16778 ; lr=0.0013327305 perte train=0.0261 val=0.0248 perplexite val=1.03 ; best=0.0248 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:08:19/:epoque 24 / 49 ; i : 5028 / 16778 ; lr=0.0013288901 perte train=0.0254 val=0.0253 perplexite val=1.03 ; best=0.0248 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:08:22/:epoque 24 / 49 ; i : 5866 / 16778 ; lr=0.0013250493 perte train=0.0256 val=0.0250 perplexite val=1.03 ; best=0.0248 []
+
+11/12/2026 14:08:26/:epoque 24 / 49 ; i : 6704 / 16778 ; lr=0.0013212080 perte train=0.0243 val=0.0248 perplexite val=1.03 ; best=0.0248 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:08:30/:epoque 24 / 49 ; i : 7542 / 16778 ; lr=0.0013173661 perte train=0.0248 val=0.0247 perplexite val=1.03 ; best=0.0247 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:08:34/:epoque 24 / 49 ; i : 8380 / 16778 ; lr=0.0013135240 perte train=0.0231 val=0.0250 perplexite val=1.03 ; best=0.0247 []
+
+11/12/2026 14:08:37/:epoque 24 / 49 ; i : 9218 / 16778 ; lr=0.0013096813 perte train=0.0301 val=0.0251 perplexite val=1.03 ; best=0.0247 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:08:41/:epoque 24 / 49 ; i : 10056 / 16778 ; lr=0.0013058385 perte train=0.0192 val=0.0250 perplexite val=1.03 ; best=0.0247 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:08:44/:epoque 24 / 49 ; i : 10894 / 16778 ; lr=0.0013019952 perte train=0.0362 val=0.0273 perplexite val=1.03 ; best=0.0247 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:08:48/:epoque 24 / 49 ; i : 11732 / 16778 ; lr=0.0012981514 perte train=0.0265 val=0.0247 perplexite val=1.03 ; best=0.0247 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:08:52/:epoque 24 / 49 ; i : 12570 / 16778 ; lr=0.0012943079 perte train=0.0360 val=0.0248 perplexite val=1.03 ; best=0.0247 []
+
+11/12/2026 14:08:56/:epoque 24 / 49 ; i : 13408 / 16778 ; lr=0.0012904640 perte train=0.0259 val=0.0249 perplexite val=1.03 ; best=0.0247 []
+
+11/12/2026 14:08:59/:epoque 24 / 49 ; i : 14246 / 16778 ; lr=0.0012866199 perte train=0.0280 val=0.0249 perplexite val=1.03 ; best=0.0247 []
+
+11/12/2026 14:09:03/:epoque 24 / 49 ; i : 15084 / 16778 ; lr=0.0012827755 perte train=0.0312 val=0.0252 perplexite val=1.03 ; best=0.0247 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:09:06/:epoque 24 / 49 ; i : 15922 / 16778 ; lr=0.0012789313 perte train=0.0313 val=0.0256 perplexite val=1.03 ; best=0.0247 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:09:10/:epoque 24 / 49 ; i : 16760 / 16778 ; lr=0.0012750871 perte train=0.0251 val=0.0248 perplexite val=1.03 ; best=0.0247 []
+
+11/12/2026 14:09:12/:epoque 24 / 49 ; i : 16778 / 16778 ; lr=0.0012750046 perte train=0.0538 val=0.0248 perplexite val=1.03 ; best=0.0247 []
+
+11/12/2026 14:09:12/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de la Sjhanistan est Kaboul
+
+
+11/12/2026 14:09:16/:epoque 25 / 49 ; i : 838 / 16778 ; lr=0.0012711602 perte train=0.0283 val=0.0280 perplexite val=1.03 ; best=0.0247 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:09:19/:epoque 25 / 49 ; i : 1676 / 16778 ; lr=0.0012673158 perte train=0.0250 val=0.0251 perplexite val=1.03 ; best=0.0247 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:09:23/:epoque 25 / 49 ; i : 2514 / 16778 ; lr=0.0012634718 perte train=0.0228 val=0.0247 perplexite val=1.03 ; best=0.0247 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:09:27/:epoque 25 / 49 ; i : 3352 / 16778 ; lr=0.0012596278 perte train=0.0244 val=0.0245 perplexite val=1.02 ; best=0.0245 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:09:31/:epoque 25 / 49 ; i : 4190 / 16778 ; lr=0.0012557836 perte train=0.0323 val=0.0250 perplexite val=1.03 ; best=0.0245 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:09:35/:epoque 25 / 49 ; i : 5028 / 16778 ; lr=0.0012519398 perte train=0.0268 val=0.0245 perplexite val=1.02 ; best=0.0245 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:09:38/:epoque 25 / 49 ; i : 5866 / 16778 ; lr=0.0012480963 perte train=0.0277 val=0.0250 perplexite val=1.03 ; best=0.0245 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:09:42/:epoque 25 / 49 ; i : 6704 / 16778 ; lr=0.0012442531 perte train=0.0258 val=0.0247 perplexite val=1.03 ; best=0.0245 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:09:45/:epoque 25 / 49 ; i : 7542 / 16778 ; lr=0.0012404101 perte train=0.0242 val=0.0246 perplexite val=1.02 ; best=0.0245 []
+
+11/12/2026 14:09:49/:epoque 25 / 49 ; i : 8380 / 16778 ; lr=0.0012365675 perte train=0.0260 val=0.0243 perplexite val=1.02 ; best=0.0243 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:09:53/:epoque 25 / 49 ; i : 9218 / 16778 ; lr=0.0012327253 perte train=0.0275 val=0.0245 perplexite val=1.02 ; best=0.0243 []
+
+11/12/2026 14:09:56/:epoque 25 / 49 ; i : 10056 / 16778 ; lr=0.0012288835 perte train=0.0237 val=0.0244 perplexite val=1.02 ; best=0.0243 []
+
+11/12/2026 14:10:00/:epoque 25 / 49 ; i : 10894 / 16778 ; lr=0.0012250420 perte train=0.0290 val=0.0241 perplexite val=1.02 ; best=0.0241 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:10:03/:epoque 25 / 49 ; i : 11732 / 16778 ; lr=0.0012212013 perte train=0.0362 val=0.0243 perplexite val=1.02 ; best=0.0241 []
+
+11/12/2026 14:10:07/:epoque 25 / 49 ; i : 12570 / 16778 ; lr=0.0012173610 perte train=0.0286 val=0.0252 perplexite val=1.03 ; best=0.0241 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:10:11/:epoque 25 / 49 ; i : 13408 / 16778 ; lr=0.0012135212 perte train=0.0178 val=0.0238 perplexite val=1.02 ; best=0.0238 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:10:14/:epoque 25 / 49 ; i : 14246 / 16778 ; lr=0.0012096819 perte train=0.0207 val=0.0238 perplexite val=1.02 ; best=0.0238 []
+
+11/12/2026 14:10:17/:epoque 25 / 49 ; i : 15084 / 16778 ; lr=0.0012058434 perte train=0.0214 val=0.0239 perplexite val=1.02 ; best=0.0238 []
+
+11/12/2026 14:10:21/:epoque 25 / 49 ; i : 15922 / 16778 ; lr=0.0012020055 perte train=0.0227 val=0.0239 perplexite val=1.02 ; best=0.0238 []
+
+11/12/2026 14:10:24/:epoque 25 / 49 ; i : 16760 / 16778 ; lr=0.0011981685 perte train=0.0285 val=0.0251 perplexite val=1.03 ; best=0.0238 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:10:26/:epoque 25 / 49 ; i : 16778 / 16778 ; lr=0.0011980860 perte train=0.0337 val=0.0239 perplexite val=1.02 ; best=0.0238 []
+
+11/12/2026 14:10:26/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:10:30/:epoque 26 / 49 ; i : 838 / 16778 ; lr=0.0011942496 perte train=0.0215 val=0.0238 perplexite val=1.02 ; best=0.0238 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:10:34/:epoque 26 / 49 ; i : 1676 / 16778 ; lr=0.0011904142 perte train=0.0294 val=0.0240 perplexite val=1.02 ; best=0.0238 []
+
+11/12/2026 14:10:37/:epoque 26 / 49 ; i : 2514 / 16778 ; lr=0.0011865795 perte train=0.0227 val=0.0238 perplexite val=1.02 ; best=0.0238 []
+
+11/12/2026 14:10:41/:epoque 26 / 49 ; i : 3352 / 16778 ; lr=0.0011827456 perte train=0.0205 val=0.0233 perplexite val=1.02 ; best=0.0233 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:10:45/:epoque 26 / 49 ; i : 4190 / 16778 ; lr=0.0011789126 perte train=0.0190 val=0.0233 perplexite val=1.02 ; best=0.0233 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:10:49/:epoque 26 / 49 ; i : 5028 / 16778 ; lr=0.0011750807 perte train=0.0239 val=0.0235 perplexite val=1.02 ; best=0.0233 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:10:53/:epoque 26 / 49 ; i : 5866 / 16778 ; lr=0.0011712497 perte train=0.0246 val=0.0233 perplexite val=1.02 ; best=0.0233 []
+
+11/12/2026 14:10:56/:epoque 26 / 49 ; i : 6704 / 16778 ; lr=0.0011674197 perte train=0.0244 val=0.0233 perplexite val=1.02 ; best=0.0233 []
+
+11/12/2026 14:10:59/:epoque 26 / 49 ; i : 7542 / 16778 ; lr=0.0011635906 perte train=0.0265 val=0.0235 perplexite val=1.02 ; best=0.0233 []
+
+11/12/2026 14:11:03/:epoque 26 / 49 ; i : 8380 / 16778 ; lr=0.0011597627 perte train=0.0223 val=0.0236 perplexite val=1.02 ; best=0.0233 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:11:07/:epoque 26 / 49 ; i : 9218 / 16778 ; lr=0.0011559362 perte train=0.0201 val=0.0237 perplexite val=1.02 ; best=0.0233 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:11:11/:epoque 26 / 49 ; i : 10056 / 16778 ; lr=0.0011521106 perte train=0.0240 val=0.0233 perplexite val=1.02 ; best=0.0233 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:15/:epoque 26 / 49 ; i : 10894 / 16778 ; lr=0.0011482863 perte train=0.0240 val=0.0232 perplexite val=1.02 ; best=0.0232 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:19/:epoque 26 / 49 ; i : 11732 / 16778 ; lr=0.0011444632 perte train=0.0292 val=0.0231 perplexite val=1.02 ; best=0.0231 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:23/:epoque 26 / 49 ; i : 12570 / 16778 ; lr=0.0011406415 perte train=0.0219 val=0.0229 perplexite val=1.02 ; best=0.0229 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:26/:epoque 26 / 49 ; i : 13408 / 16778 ; lr=0.0011368211 perte train=0.0253 val=0.0223 perplexite val=1.02 ; best=0.0223 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:31/:epoque 26 / 49 ; i : 14246 / 16778 ; lr=0.0011330019 perte train=0.0239 val=0.0220 perplexite val=1.02 ; best=0.0220 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:34/:epoque 26 / 49 ; i : 15084 / 16778 ; lr=0.0011291842 perte train=0.0343 val=0.0222 perplexite val=1.02 ; best=0.0220 []
+
+11/12/2026 14:11:37/:epoque 26 / 49 ; i : 15922 / 16778 ; lr=0.0011253681 perte train=0.0366 val=0.0247 perplexite val=1.03 ; best=0.0220 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:11:41/:epoque 26 / 49 ; i : 16760 / 16778 ; lr=0.0011215532 perte train=0.0246 val=0.0227 perplexite val=1.02 ; best=0.0220 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:11:44/:epoque 26 / 49 ; i : 16778 / 16778 ; lr=0.0011214713 perte train=0.0052 val=0.0220 perplexite val=1.02 ; best=0.0220 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:44/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:11:47/:epoque 27 / 49 ; i : 838 / 16778 ; lr=0.0011176581 perte train=0.0202 val=0.0220 perplexite val=1.02 ; best=0.0220 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:51/:epoque 27 / 49 ; i : 1676 / 16778 ; lr=0.0011138464 perte train=0.0234 val=0.0222 perplexite val=1.02 ; best=0.0220 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:11:55/:epoque 27 / 49 ; i : 2514 / 16778 ; lr=0.0011100362 perte train=0.0207 val=0.0219 perplexite val=1.02 ; best=0.0219 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:11:59/:epoque 27 / 49 ; i : 3352 / 16778 ; lr=0.0011062276 perte train=0.0272 val=0.0224 perplexite val=1.02 ; best=0.0219 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:12:02/:epoque 27 / 49 ; i : 4190 / 16778 ; lr=0.0011024209 perte train=0.0267 val=0.0222 perplexite val=1.02 ; best=0.0219 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:12:06/:epoque 27 / 49 ; i : 5028 / 16778 ; lr=0.0010986157 perte train=0.0190 val=0.0217 perplexite val=1.02 ; best=0.0217 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:12:10/:epoque 27 / 49 ; i : 5866 / 16778 ; lr=0.0010948124 perte train=0.0260 val=0.0218 perplexite val=1.02 ; best=0.0217 []
+
+11/12/2026 14:12:13/:epoque 27 / 49 ; i : 6704 / 16778 ; lr=0.0010910108 perte train=0.0255 val=0.0219 perplexite val=1.02 ; best=0.0217 []
+
+11/12/2026 14:12:17/:epoque 27 / 49 ; i : 7542 / 16778 ; lr=0.0010872110 perte train=0.0280 val=0.0217 perplexite val=1.02 ; best=0.0217 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:12:21/:epoque 27 / 49 ; i : 8380 / 16778 ; lr=0.0010834130 perte train=0.0203 val=0.0215 perplexite val=1.02 ; best=0.0215 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:12:25/:epoque 27 / 49 ; i : 9218 / 16778 ; lr=0.0010796170 perte train=0.0250 val=0.0220 perplexite val=1.02 ; best=0.0215 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:12:28/:epoque 27 / 49 ; i : 10056 / 16778 ; lr=0.0010758227 perte train=0.0300 val=0.0231 perplexite val=1.02 ; best=0.0215 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:12:32/:epoque 27 / 49 ; i : 10894 / 16778 ; lr=0.0010720306 perte train=0.0189 val=0.0215 perplexite val=1.02 ; best=0.0215 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:12:36/:epoque 27 / 49 ; i : 11732 / 16778 ; lr=0.0010682405 perte train=0.0244 val=0.0217 perplexite val=1.02 ; best=0.0215 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:12:39/:epoque 27 / 49 ; i : 12570 / 16778 ; lr=0.0010644522 perte train=0.0233 val=0.0218 perplexite val=1.02 ; best=0.0215 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:12:43/:epoque 27 / 49 ; i : 13408 / 16778 ; lr=0.0010606662 perte train=0.0156 val=0.0212 perplexite val=1.02 ; best=0.0212 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:12:47/:epoque 27 / 49 ; i : 14246 / 16778 ; lr=0.0010568822 perte train=0.0208 val=0.0213 perplexite val=1.02 ; best=0.0212 []
+
+11/12/2026 14:12:50/:epoque 27 / 49 ; i : 15084 / 16778 ; lr=0.0010531005 perte train=0.0206 val=0.0212 perplexite val=1.02 ; best=0.0212 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:12:55/:epoque 27 / 49 ; i : 15922 / 16778 ; lr=0.0010493208 perte train=0.0230 val=0.0211 perplexite val=1.02 ; best=0.0211 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:12:58/:epoque 27 / 49 ; i : 16760 / 16778 ; lr=0.0010455434 perte train=0.0259 val=0.0214 perplexite val=1.02 ; best=0.0211 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:13:00/:epoque 27 / 49 ; i : 16778 / 16778 ; lr=0.0010454623 perte train=0.0160 val=0.0211 perplexite val=1.02 ; best=0.0211 []
+
+11/12/2026 14:13:00/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:13:04/:epoque 28 / 49 ; i : 838 / 16778 ; lr=0.0010416872 perte train=0.0195 val=0.0209 perplexite val=1.02 ; best=0.0209 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:13:07/:epoque 28 / 49 ; i : 1676 / 16778 ; lr=0.0010379145 perte train=0.0187 val=0.0212 perplexite val=1.02 ; best=0.0209 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:13:11/:epoque 28 / 49 ; i : 2514 / 16778 ; lr=0.0010341440 perte train=0.0255 val=0.0214 perplexite val=1.02 ; best=0.0209 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:13:15/:epoque 28 / 49 ; i : 3352 / 16778 ; lr=0.0010303758 perte train=0.0193 val=0.0209 perplexite val=1.02 ; best=0.0209 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:13:19/:epoque 28 / 49 ; i : 4190 / 16778 ; lr=0.0010266103 perte train=0.0194 val=0.0211 perplexite val=1.02 ; best=0.0209 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:13:22/:epoque 28 / 49 ; i : 5028 / 16778 ; lr=0.0010228470 perte train=0.0212 val=0.0209 perplexite val=1.02 ; best=0.0209 []
+
+11/12/2026 14:13:26/:epoque 28 / 49 ; i : 5866 / 16778 ; lr=0.0010190861 perte train=0.0235 val=0.0209 perplexite val=1.02 ; best=0.0209 []
+
+11/12/2026 14:13:30/:epoque 28 / 49 ; i : 6704 / 16778 ; lr=0.0010153279 perte train=0.0278 val=0.0206 perplexite val=1.02 ; best=0.0206 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:13:34/:epoque 28 / 49 ; i : 7542 / 16778 ; lr=0.0010115722 perte train=0.0244 val=0.0209 perplexite val=1.02 ; best=0.0206 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:13:37/:epoque 28 / 49 ; i : 8380 / 16778 ; lr=0.0010078192 perte train=0.0208 val=0.0207 perplexite val=1.02 ; best=0.0206 []
+
+11/12/2026 14:13:41/:epoque 28 / 49 ; i : 9218 / 16778 ; lr=0.0010040686 perte train=0.0205 val=0.0205 perplexite val=1.02 ; best=0.0205 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:13:45/:epoque 28 / 49 ; i : 10056 / 16778 ; lr=0.0010003209 perte train=0.0212 val=0.0204 perplexite val=1.02 ; best=0.0204 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:13:48/:epoque 28 / 49 ; i : 10894 / 16778 ; lr=0.0009965759 perte train=0.0259 val=0.0209 perplexite val=1.02 ; best=0.0204 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:13:53/:epoque 28 / 49 ; i : 11732 / 16778 ; lr=0.0009928336 perte train=0.0219 val=0.0202 perplexite val=1.02 ; best=0.0202 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:13:56/:epoque 28 / 49 ; i : 12570 / 16778 ; lr=0.0009890941 perte train=0.0231 val=0.0204 perplexite val=1.02 ; best=0.0202 []
+
+11/12/2026 14:14:00/:epoque 28 / 49 ; i : 13408 / 16778 ; lr=0.0009853573 perte train=0.0188 val=0.0203 perplexite val=1.02 ; best=0.0202 []
+
+11/12/2026 14:14:04/:epoque 28 / 49 ; i : 14246 / 16778 ; lr=0.0009816234 perte train=0.0190 val=0.0200 perplexite val=1.02 ; best=0.0200 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:14:09/:epoque 28 / 49 ; i : 15084 / 16778 ; lr=0.0009778924 perte train=0.0191 val=0.0200 perplexite val=1.02 ; best=0.0200 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:14:12/:epoque 28 / 49 ; i : 15922 / 16778 ; lr=0.0009741645 perte train=0.0286 val=0.0217 perplexite val=1.02 ; best=0.0200 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:14:16/:epoque 28 / 49 ; i : 16760 / 16778 ; lr=0.0009704392 perte train=0.0221 val=0.0201 perplexite val=1.02 ; best=0.0200 []
+
+11/12/2026 14:14:17/:epoque 28 / 49 ; i : 16778 / 16778 ; lr=0.0009703592 perte train=0.0243 val=0.0201 perplexite val=1.02 ; best=0.0200 []
+
+11/12/2026 14:14:17/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:14:21/:epoque 29 / 49 ; i : 838 / 16778 ; lr=0.0009666372 perte train=0.0312 val=0.0219 perplexite val=1.02 ; best=0.0200 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:14:25/:epoque 29 / 49 ; i : 1676 / 16778 ; lr=0.0009629181 perte train=0.0153 val=0.0200 perplexite val=1.02 ; best=0.0200 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:14:30/:epoque 29 / 49 ; i : 2514 / 16778 ; lr=0.0009592022 perte train=0.0166 val=0.0198 perplexite val=1.02 ; best=0.0198 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:14:33/:epoque 29 / 49 ; i : 3352 / 16778 ; lr=0.0009554894 perte train=0.0210 val=0.0198 perplexite val=1.02 ; best=0.0198 []
+
+11/12/2026 14:14:36/:epoque 29 / 49 ; i : 4190 / 16778 ; lr=0.0009517798 perte train=0.0173 val=0.0199 perplexite val=1.02 ; best=0.0198 []
+
+11/12/2026 14:14:39/:epoque 29 / 49 ; i : 5028 / 16778 ; lr=0.0009480733 perte train=0.0192 val=0.0200 perplexite val=1.02 ; best=0.0198 []
+
+11/12/2026 14:14:43/:epoque 29 / 49 ; i : 5866 / 16778 ; lr=0.0009443700 perte train=0.0230 val=0.0199 perplexite val=1.02 ; best=0.0198 []
+
+11/12/2026 14:14:46/:epoque 29 / 49 ; i : 6704 / 16778 ; lr=0.0009406700 perte train=0.0200 val=0.0200 perplexite val=1.02 ; best=0.0198 []
+
+11/12/2026 14:14:50/:epoque 29 / 49 ; i : 7542 / 16778 ; lr=0.0009369734 perte train=0.0238 val=0.0197 perplexite val=1.02 ; best=0.0197 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:14:53/:epoque 29 / 49 ; i : 8380 / 16778 ; lr=0.0009332800 perte train=0.0240 val=0.0199 perplexite val=1.02 ; best=0.0197 []
+
+11/12/2026 14:14:57/:epoque 29 / 49 ; i : 9218 / 16778 ; lr=0.0009295897 perte train=0.0202 val=0.0198 perplexite val=1.02 ; best=0.0197 []
+
+11/12/2026 14:15:00/:epoque 29 / 49 ; i : 10056 / 16778 ; lr=0.0009259032 perte train=0.0204 val=0.0198 perplexite val=1.02 ; best=0.0197 []
+
+11/12/2026 14:15:04/:epoque 29 / 49 ; i : 10894 / 16778 ; lr=0.0009222199 perte train=0.0234 val=0.0197 perplexite val=1.02 ; best=0.0197 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:08/:epoque 29 / 49 ; i : 11732 / 16778 ; lr=0.0009185403 perte train=0.0232 val=0.0197 perplexite val=1.02 ; best=0.0197 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:12/:epoque 29 / 49 ; i : 12570 / 16778 ; lr=0.0009148640 perte train=0.0225 val=0.0193 perplexite val=1.02 ; best=0.0193 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:16/:epoque 29 / 49 ; i : 13408 / 16778 ; lr=0.0009111914 perte train=0.0198 val=0.0194 perplexite val=1.02 ; best=0.0193 []
+
+11/12/2026 14:15:19/:epoque 29 / 49 ; i : 14246 / 16778 ; lr=0.0009075223 perte train=0.0163 val=0.0195 perplexite val=1.02 ; best=0.0193 []
+
+11/12/2026 14:15:22/:epoque 29 / 49 ; i : 15084 / 16778 ; lr=0.0009038569 perte train=0.0216 val=0.0197 perplexite val=1.02 ; best=0.0193 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:15:26/:epoque 29 / 49 ; i : 15922 / 16778 ; lr=0.0009001951 perte train=0.0188 val=0.0193 perplexite val=1.02 ; best=0.0193 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:30/:epoque 29 / 49 ; i : 16760 / 16778 ; lr=0.0008965370 perte train=0.0203 val=0.0191 perplexite val=1.02 ; best=0.0191 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:33/:epoque 29 / 49 ; i : 16778 / 16778 ; lr=0.0008964585 perte train=0.0060 val=0.0191 perplexite val=1.02 ; best=0.0191 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:33/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:15:37/:epoque 30 / 49 ; i : 838 / 16778 ; lr=0.0008928042 perte train=0.0150 val=0.0190 perplexite val=1.02 ; best=0.0190 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:41/:epoque 30 / 49 ; i : 1676 / 16778 ; lr=0.0008891535 perte train=0.0171 val=0.0189 perplexite val=1.02 ; best=0.0189 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:45/:epoque 30 / 49 ; i : 2514 / 16778 ; lr=0.0008855069 perte train=0.0189 val=0.0189 perplexite val=1.02 ; best=0.0189 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:49/:epoque 30 / 49 ; i : 3352 / 16778 ; lr=0.0008818640 perte train=0.0203 val=0.0189 perplexite val=1.02 ; best=0.0189 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:53/:epoque 30 / 49 ; i : 4190 / 16778 ; lr=0.0008782250 perte train=0.0210 val=0.0188 perplexite val=1.02 ; best=0.0188 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:15:57/:epoque 30 / 49 ; i : 5028 / 16778 ; lr=0.0008745897 perte train=0.0199 val=0.0189 perplexite val=1.02 ; best=0.0188 []
+
+11/12/2026 14:16:00/:epoque 30 / 49 ; i : 5866 / 16778 ; lr=0.0008709586 perte train=0.0167 val=0.0190 perplexite val=1.02 ; best=0.0188 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:16:04/:epoque 30 / 49 ; i : 6704 / 16778 ; lr=0.0008673315 perte train=0.0178 val=0.0189 perplexite val=1.02 ; best=0.0188 []
+
+11/12/2026 14:16:07/:epoque 30 / 49 ; i : 7542 / 16778 ; lr=0.0008637083 perte train=0.0201 val=0.0189 perplexite val=1.02 ; best=0.0188 []
+
+11/12/2026 14:16:10/:epoque 30 / 49 ; i : 8380 / 16778 ; lr=0.0008600890 perte train=0.0253 val=0.0195 perplexite val=1.02 ; best=0.0188 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:16:14/:epoque 30 / 49 ; i : 9218 / 16778 ; lr=0.0008564740 perte train=0.0224 val=0.0189 perplexite val=1.02 ; best=0.0188 []
+
+11/12/2026 14:16:18/:epoque 30 / 49 ; i : 10056 / 16778 ; lr=0.0008528632 perte train=0.0175 val=0.0186 perplexite val=1.02 ; best=0.0186 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:16:21/:epoque 30 / 49 ; i : 10894 / 16778 ; lr=0.0008492565 perte train=0.0189 val=0.0187 perplexite val=1.02 ; best=0.0186 []
+
+11/12/2026 14:16:25/:epoque 30 / 49 ; i : 11732 / 16778 ; lr=0.0008456536 perte train=0.0158 val=0.0186 perplexite val=1.02 ; best=0.0186 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:16:29/:epoque 30 / 49 ; i : 12570 / 16778 ; lr=0.0008420554 perte train=0.0183 val=0.0187 perplexite val=1.02 ; best=0.0186 []
+
+11/12/2026 14:16:32/:epoque 30 / 49 ; i : 13408 / 16778 ; lr=0.0008384613 perte train=0.0217 val=0.0189 perplexite val=1.02 ; best=0.0186 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:16:36/:epoque 30 / 49 ; i : 14246 / 16778 ; lr=0.0008348715 perte train=0.0237 val=0.0184 perplexite val=1.02 ; best=0.0184 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:16:39/:epoque 30 / 49 ; i : 15084 / 16778 ; lr=0.0008312861 perte train=0.0189 val=0.0184 perplexite val=1.02 ; best=0.0184 []
+
+11/12/2026 14:16:43/:epoque 30 / 49 ; i : 15922 / 16778 ; lr=0.0008277050 perte train=0.0198 val=0.0184 perplexite val=1.02 ; best=0.0184 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:16:47/:epoque 30 / 49 ; i : 16760 / 16778 ; lr=0.0008241284 perte train=0.0199 val=0.0183 perplexite val=1.02 ; best=0.0183 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:16:49/:epoque 30 / 49 ; i : 16778 / 16778 ; lr=0.0008240516 perte train=0.0394 val=0.0183 perplexite val=1.02 ; best=0.0183 []
+
+11/12/2026 14:16:49/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:16:53/:epoque 31 / 49 ; i : 838 / 16778 ; lr=0.0008204794 perte train=0.0206 val=0.0183 perplexite val=1.02 ; best=0.0183 []
+
+11/12/2026 14:16:56/:epoque 31 / 49 ; i : 1676 / 16778 ; lr=0.0008169118 perte train=0.0135 val=0.0183 perplexite val=1.02 ; best=0.0183 []
+
+11/12/2026 14:16:59/:epoque 31 / 49 ; i : 2514 / 16778 ; lr=0.0008133487 perte train=0.0157 val=0.0183 perplexite val=1.02 ; best=0.0183 []
+
+11/12/2026 14:17:03/:epoque 31 / 49 ; i : 3352 / 16778 ; lr=0.0008097901 perte train=0.0182 val=0.0183 perplexite val=1.02 ; best=0.0183 []
+
+11/12/2026 14:17:06/:epoque 31 / 49 ; i : 4190 / 16778 ; lr=0.0008062359 perte train=0.0207 val=0.0184 perplexite val=1.02 ; best=0.0183 []
+
+11/12/2026 14:17:10/:epoque 31 / 49 ; i : 5028 / 16778 ; lr=0.0008026865 perte train=0.0219 val=0.0191 perplexite val=1.02 ; best=0.0183 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:17:14/:epoque 31 / 49 ; i : 5866 / 16778 ; lr=0.0007991418 perte train=0.0153 val=0.0181 perplexite val=1.02 ; best=0.0181 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:17:17/:epoque 31 / 49 ; i : 6704 / 16778 ; lr=0.0007956018 perte train=0.0138 val=0.0182 perplexite val=1.02 ; best=0.0181 []
+
+11/12/2026 14:17:20/:epoque 31 / 49 ; i : 7542 / 16778 ; lr=0.0007920665 perte train=0.0131 val=0.0183 perplexite val=1.02 ; best=0.0181 []
+
+11/12/2026 14:17:24/:epoque 31 / 49 ; i : 8380 / 16778 ; lr=0.0007885357 perte train=0.0164 val=0.0182 perplexite val=1.02 ; best=0.0181 []
+
+11/12/2026 14:17:27/:epoque 31 / 49 ; i : 9218 / 16778 ; lr=0.0007850100 perte train=0.0165 val=0.0182 perplexite val=1.02 ; best=0.0181 []
+
+11/12/2026 14:17:31/:epoque 31 / 49 ; i : 10056 / 16778 ; lr=0.0007814891 perte train=0.0188 val=0.0182 perplexite val=1.02 ; best=0.0181 []
+
+11/12/2026 14:17:35/:epoque 31 / 49 ; i : 10894 / 16778 ; lr=0.0007779730 perte train=0.0185 val=0.0181 perplexite val=1.02 ; best=0.0181 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:17:40/:epoque 31 / 49 ; i : 11732 / 16778 ; lr=0.0007744617 perte train=0.0180 val=0.0181 perplexite val=1.02 ; best=0.0181 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:17:44/:epoque 31 / 49 ; i : 12570 / 16778 ; lr=0.0007709555 perte train=0.0241 val=0.0190 perplexite val=1.02 ; best=0.0181 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:17:48/:epoque 31 / 49 ; i : 13408 / 16778 ; lr=0.0007674542 perte train=0.0182 val=0.0180 perplexite val=1.02 ; best=0.0180 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:17:52/:epoque 31 / 49 ; i : 14246 / 16778 ; lr=0.0007639579 perte train=0.0242 val=0.0180 perplexite val=1.02 ; best=0.0180 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:17:57/:epoque 31 / 49 ; i : 15084 / 16778 ; lr=0.0007604664 perte train=0.0236 val=0.0178 perplexite val=1.02 ; best=0.0178 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:18:02/:epoque 31 / 49 ; i : 15922 / 16778 ; lr=0.0007569802 perte train=0.0141 val=0.0176 perplexite val=1.02 ; best=0.0176 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:18:06/:epoque 31 / 49 ; i : 16760 / 16778 ; lr=0.0007534993 perte train=0.0229 val=0.0176 perplexite val=1.02 ; best=0.0176 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:18:09/:epoque 31 / 49 ; i : 16778 / 16778 ; lr=0.0007534244 perte train=0.0163 val=0.0176 perplexite val=1.02 ; best=0.0176 []
+
+11/12/2026 14:18:09/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:18:13/:epoque 32 / 49 ; i : 838 / 16778 ; lr=0.0007499484 perte train=0.0161 val=0.0177 perplexite val=1.02 ; best=0.0176 []
+
+11/12/2026 14:18:17/:epoque 32 / 49 ; i : 1676 / 16778 ; lr=0.0007464780 perte train=0.0209 val=0.0177 perplexite val=1.02 ; best=0.0176 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:18:22/:epoque 32 / 49 ; i : 2514 / 16778 ; lr=0.0007430124 perte train=0.0181 val=0.0175 perplexite val=1.02 ; best=0.0175 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:18:26/:epoque 32 / 49 ; i : 3352 / 16778 ; lr=0.0007395522 perte train=0.0172 val=0.0175 perplexite val=1.02 ; best=0.0175 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:18:30/:epoque 32 / 49 ; i : 4190 / 16778 ; lr=0.0007360969 perte train=0.0256 val=0.0181 perplexite val=1.02 ; best=0.0175 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:18:35/:epoque 32 / 49 ; i : 5028 / 16778 ; lr=0.0007326474 perte train=0.0148 val=0.0174 perplexite val=1.02 ; best=0.0174 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:18:39/:epoque 32 / 49 ; i : 5866 / 16778 ; lr=0.0007292029 perte train=0.0175 val=0.0175 perplexite val=1.02 ; best=0.0174 []
+
+11/12/2026 14:18:43/:epoque 32 / 49 ; i : 6704 / 16778 ; lr=0.0007257641 perte train=0.0135 val=0.0175 perplexite val=1.02 ; best=0.0174 []
+
+11/12/2026 14:18:46/:epoque 32 / 49 ; i : 7542 / 16778 ; lr=0.0007223305 perte train=0.0218 val=0.0175 perplexite val=1.02 ; best=0.0174 []
+
+11/12/2026 14:18:50/:epoque 32 / 49 ; i : 8380 / 16778 ; lr=0.0007189023 perte train=0.0174 val=0.0174 perplexite val=1.02 ; best=0.0174 []
+
+11/12/2026 14:18:54/:epoque 32 / 49 ; i : 9218 / 16778 ; lr=0.0007154798 perte train=0.0192 val=0.0177 perplexite val=1.02 ; best=0.0174 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:18:59/:epoque 32 / 49 ; i : 10056 / 16778 ; lr=0.0007120626 perte train=0.0202 val=0.0172 perplexite val=1.02 ; best=0.0172 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:19:02/:epoque 32 / 49 ; i : 10894 / 16778 ; lr=0.0007086509 perte train=0.0136 val=0.0172 perplexite val=1.02 ; best=0.0172 []
+
+11/12/2026 14:19:07/:epoque 32 / 49 ; i : 11732 / 16778 ; lr=0.0007052451 perte train=0.0153 val=0.0172 perplexite val=1.02 ; best=0.0172 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:19:11/:epoque 32 / 49 ; i : 12570 / 16778 ; lr=0.0007018447 perte train=0.0182 val=0.0173 perplexite val=1.02 ; best=0.0172 []
+
+11/12/2026 14:19:15/:epoque 32 / 49 ; i : 13408 / 16778 ; lr=0.0006984500 perte train=0.0149 val=0.0174 perplexite val=1.02 ; best=0.0172 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:19:20/:epoque 32 / 49 ; i : 14246 / 16778 ; lr=0.0006950606 perte train=0.0188 val=0.0171 perplexite val=1.02 ; best=0.0171 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:19:24/:epoque 32 / 49 ; i : 15084 / 16778 ; lr=0.0006916774 perte train=0.0188 val=0.0170 perplexite val=1.02 ; best=0.0170 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:19:29/:epoque 32 / 49 ; i : 15922 / 16778 ; lr=0.0006882998 perte train=0.0187 val=0.0170 perplexite val=1.02 ; best=0.0170 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:19:33/:epoque 32 / 49 ; i : 16760 / 16778 ; lr=0.0006849280 perte train=0.0151 val=0.0171 perplexite val=1.02 ; best=0.0170 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:19:35/:epoque 32 / 49 ; i : 16778 / 16778 ; lr=0.0006848556 perte train=0.0100 val=0.0170 perplexite val=1.02 ; best=0.0170 []
+
+11/12/2026 14:19:35/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:19:39/:epoque 33 / 49 ; i : 838 / 16778 ; lr=0.0006814897 perte train=0.0227 val=0.0175 perplexite val=1.02 ; best=0.0170 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:19:43/:epoque 33 / 49 ; i : 1676 / 16778 ; lr=0.0006781298 perte train=0.0199 val=0.0169 perplexite val=1.02 ; best=0.0169 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:19:47/:epoque 33 / 49 ; i : 2514 / 16778 ; lr=0.0006747755 perte train=0.0118 val=0.0169 perplexite val=1.02 ; best=0.0169 []
+
+11/12/2026 14:19:51/:epoque 33 / 49 ; i : 3352 / 16778 ; lr=0.0006714272 perte train=0.0176 val=0.0169 perplexite val=1.02 ; best=0.0169 []
+
+11/12/2026 14:19:56/:epoque 33 / 49 ; i : 4190 / 16778 ; lr=0.0006680850 perte train=0.0153 val=0.0169 perplexite val=1.02 ; best=0.0169 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:19:59/:epoque 33 / 49 ; i : 5028 / 16778 ; lr=0.0006647485 perte train=0.0240 val=0.0170 perplexite val=1.02 ; best=0.0169 []
+
+11/12/2026 14:20:03/:epoque 33 / 49 ; i : 5866 / 16778 ; lr=0.0006614184 perte train=0.0167 val=0.0169 perplexite val=1.02 ; best=0.0169 []
+
+11/12/2026 14:20:08/:epoque 33 / 49 ; i : 6704 / 16778 ; lr=0.0006580938 perte train=0.0162 val=0.0169 perplexite val=1.02 ; best=0.0169 []
+
+11/12/2026 14:20:12/:epoque 33 / 49 ; i : 7542 / 16778 ; lr=0.0006547757 perte train=0.0164 val=0.0169 perplexite val=1.02 ; best=0.0169 []
+
+11/12/2026 14:20:15/:epoque 33 / 49 ; i : 8380 / 16778 ; lr=0.0006514636 perte train=0.0186 val=0.0170 perplexite val=1.02 ; best=0.0169 []
+
+11/12/2026 14:20:19/:epoque 33 / 49 ; i : 9218 / 16778 ; lr=0.0006481577 perte train=0.0148 val=0.0170 perplexite val=1.02 ; best=0.0169 []
+
+11/12/2026 14:20:23/:epoque 33 / 49 ; i : 10056 / 16778 ; lr=0.0006448578 perte train=0.0137 val=0.0171 perplexite val=1.02 ; best=0.0169 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:20:27/:epoque 33 / 49 ; i : 10894 / 16778 ; lr=0.0006415642 perte train=0.0221 val=0.0171 perplexite val=1.02 ; best=0.0169 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:20:32/:epoque 33 / 49 ; i : 11732 / 16778 ; lr=0.0006382770 perte train=0.0155 val=0.0168 perplexite val=1.02 ; best=0.0168 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:20:35/:epoque 33 / 49 ; i : 12570 / 16778 ; lr=0.0006349958 perte train=0.0161 val=0.0168 perplexite val=1.02 ; best=0.0168 []
+
+11/12/2026 14:20:39/:epoque 33 / 49 ; i : 13408 / 16778 ; lr=0.0006317212 perte train=0.0148 val=0.0169 perplexite val=1.02 ; best=0.0168 []
+
+11/12/2026 14:20:44/:epoque 33 / 49 ; i : 14246 / 16778 ; lr=0.0006284526 perte train=0.0187 val=0.0167 perplexite val=1.02 ; best=0.0167 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:20:48/:epoque 33 / 49 ; i : 15084 / 16778 ; lr=0.0006251906 perte train=0.0186 val=0.0170 perplexite val=1.02 ; best=0.0167 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:20:52/:epoque 33 / 49 ; i : 15922 / 16778 ; lr=0.0006219351 perte train=0.0181 val=0.0167 perplexite val=1.02 ; best=0.0167 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:20:57/:epoque 33 / 49 ; i : 16760 / 16778 ; lr=0.0006186857 perte train=0.0160 val=0.0166 perplexite val=1.02 ; best=0.0166 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:20:59/:epoque 33 / 49 ; i : 16778 / 16778 ; lr=0.0006186159 perte train=0.0067 val=0.0166 perplexite val=1.02 ; best=0.0166 []
+
+11/12/2026 14:20:59/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:21:03/:epoque 34 / 49 ; i : 838 / 16778 ; lr=0.0006153733 perte train=0.0180 val=0.0166 perplexite val=1.02 ; best=0.0166 []
+
+11/12/2026 14:21:06/:epoque 34 / 49 ; i : 1676 / 16778 ; lr=0.0006121373 perte train=0.0160 val=0.0167 perplexite val=1.02 ; best=0.0166 []
+
+11/12/2026 14:21:10/:epoque 34 / 49 ; i : 2514 / 16778 ; lr=0.0006089075 perte train=0.0179 val=0.0167 perplexite val=1.02 ; best=0.0166 []
+
+11/12/2026 14:21:14/:epoque 34 / 49 ; i : 3352 / 16778 ; lr=0.0006056844 perte train=0.0170 val=0.0166 perplexite val=1.02 ; best=0.0166 []
+
+11/12/2026 14:21:18/:epoque 34 / 49 ; i : 4190 / 16778 ; lr=0.0006024681 perte train=0.0173 val=0.0165 perplexite val=1.02 ; best=0.0165 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:21:22/:epoque 34 / 49 ; i : 5028 / 16778 ; lr=0.0005992582 perte train=0.0164 val=0.0166 perplexite val=1.02 ; best=0.0165 []
+
+11/12/2026 14:21:27/:epoque 34 / 49 ; i : 5866 / 16778 ; lr=0.0005960551 perte train=0.0115 val=0.0164 perplexite val=1.02 ; best=0.0164 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:21:30/:epoque 34 / 49 ; i : 6704 / 16778 ; lr=0.0005928585 perte train=0.0209 val=0.0165 perplexite val=1.02 ; best=0.0164 []
+
+11/12/2026 14:21:35/:epoque 34 / 49 ; i : 7542 / 16778 ; lr=0.0005896686 perte train=0.0151 val=0.0164 perplexite val=1.02 ; best=0.0164 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:21:39/:epoque 34 / 49 ; i : 8380 / 16778 ; lr=0.0005864858 perte train=0.0171 val=0.0163 perplexite val=1.02 ; best=0.0163 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:21:43/:epoque 34 / 49 ; i : 9218 / 16778 ; lr=0.0005833094 perte train=0.0154 val=0.0164 perplexite val=1.02 ; best=0.0163 []
+
+11/12/2026 14:21:47/:epoque 34 / 49 ; i : 10056 / 16778 ; lr=0.0005801400 perte train=0.0154 val=0.0163 perplexite val=1.02 ; best=0.0163 []
+
+11/12/2026 14:21:51/:epoque 34 / 49 ; i : 10894 / 16778 ; lr=0.0005769773 perte train=0.0159 val=0.0162 perplexite val=1.02 ; best=0.0162 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:21:56/:epoque 34 / 49 ; i : 11732 / 16778 ; lr=0.0005738217 perte train=0.0203 val=0.0162 perplexite val=1.02 ; best=0.0162 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:22:00/:epoque 34 / 49 ; i : 12570 / 16778 ; lr=0.0005706728 perte train=0.0155 val=0.0162 perplexite val=1.02 ; best=0.0162 []
+
+11/12/2026 14:22:03/:epoque 34 / 49 ; i : 13408 / 16778 ; lr=0.0005675308 perte train=0.0144 val=0.0163 perplexite val=1.02 ; best=0.0162 []
+
+11/12/2026 14:22:07/:epoque 34 / 49 ; i : 14246 / 16778 ; lr=0.0005643961 perte train=0.0138 val=0.0163 perplexite val=1.02 ; best=0.0162 []
+
+11/12/2026 14:22:11/:epoque 34 / 49 ; i : 15084 / 16778 ; lr=0.0005612682 perte train=0.0255 val=0.0165 perplexite val=1.02 ; best=0.0162 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:22:15/:epoque 34 / 49 ; i : 15922 / 16778 ; lr=0.0005581474 perte train=0.0185 val=0.0163 perplexite val=1.02 ; best=0.0162 []
+
+11/12/2026 14:22:19/:epoque 34 / 49 ; i : 16760 / 16778 ; lr=0.0005550335 perte train=0.0201 val=0.0165 perplexite val=1.02 ; best=0.0162 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:22:22/:epoque 34 / 49 ; i : 16778 / 16778 ; lr=0.0005549666 perte train=0.0166 val=0.0162 perplexite val=1.02 ; best=0.0162 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:22:22/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Baboul
+
+
+11/12/2026 14:22:26/:epoque 35 / 49 ; i : 838 / 16778 ; lr=0.0005518603 perte train=0.0147 val=0.0161 perplexite val=1.02 ; best=0.0161 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:22:30/:epoque 35 / 49 ; i : 1676 / 16778 ; lr=0.0005487606 perte train=0.0129 val=0.0162 perplexite val=1.02 ; best=0.0161 []
+
+11/12/2026 14:22:34/:epoque 35 / 49 ; i : 2514 / 16778 ; lr=0.0005456683 perte train=0.0162 val=0.0163 perplexite val=1.02 ; best=0.0161 []
+
+11/12/2026 14:22:37/:epoque 35 / 49 ; i : 3352 / 16778 ; lr=0.0005425833 perte train=0.0144 val=0.0161 perplexite val=1.02 ; best=0.0161 []
+
+11/12/2026 14:22:41/:epoque 35 / 49 ; i : 4190 / 16778 ; lr=0.0005395053 perte train=0.0131 val=0.0161 perplexite val=1.02 ; best=0.0161 []
+
+11/12/2026 14:22:45/:epoque 35 / 49 ; i : 5028 / 16778 ; lr=0.0005364346 perte train=0.0162 val=0.0161 perplexite val=1.02 ; best=0.0161 []
+
+11/12/2026 14:22:49/:epoque 35 / 49 ; i : 5866 / 16778 ; lr=0.0005333711 perte train=0.0179 val=0.0161 perplexite val=1.02 ; best=0.0161 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:22:54/:epoque 35 / 49 ; i : 6704 / 16778 ; lr=0.0005303152 perte train=0.0153 val=0.0160 perplexite val=1.02 ; best=0.0160 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:22:58/:epoque 35 / 49 ; i : 7542 / 16778 ; lr=0.0005272664 perte train=0.0166 val=0.0159 perplexite val=1.02 ; best=0.0159 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:23:02/:epoque 35 / 49 ; i : 8380 / 16778 ; lr=0.0005242251 perte train=0.0168 val=0.0160 perplexite val=1.02 ; best=0.0159 []
+
+11/12/2026 14:23:06/:epoque 35 / 49 ; i : 9218 / 16778 ; lr=0.0005211910 perte train=0.0165 val=0.0161 perplexite val=1.02 ; best=0.0159 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:23:11/:epoque 35 / 49 ; i : 10056 / 16778 ; lr=0.0005181643 perte train=0.0181 val=0.0159 perplexite val=1.02 ; best=0.0159 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:23:15/:epoque 35 / 49 ; i : 10894 / 16778 ; lr=0.0005151454 perte train=0.0154 val=0.0159 perplexite val=1.02 ; best=0.0159 []
+
+11/12/2026 14:23:19/:epoque 35 / 49 ; i : 11732 / 16778 ; lr=0.0005121337 perte train=0.0142 val=0.0158 perplexite val=1.02 ; best=0.0158 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:23:24/:epoque 35 / 49 ; i : 12570 / 16778 ; lr=0.0005091297 perte train=0.0134 val=0.0157 perplexite val=1.02 ; best=0.0157 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:23:28/:epoque 35 / 49 ; i : 13408 / 16778 ; lr=0.0005061331 perte train=0.0165 val=0.0157 perplexite val=1.02 ; best=0.0157 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:23:32/:epoque 35 / 49 ; i : 14246 / 16778 ; lr=0.0005031439 perte train=0.0213 val=0.0160 perplexite val=1.02 ; best=0.0157 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:23:36/:epoque 35 / 49 ; i : 15084 / 16778 ; lr=0.0005001625 perte train=0.0162 val=0.0158 perplexite val=1.02 ; best=0.0157 []
+
+11/12/2026 14:23:40/:epoque 35 / 49 ; i : 15922 / 16778 ; lr=0.0004971888 perte train=0.0254 val=0.0159 perplexite val=1.02 ; best=0.0157 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:23:44/:epoque 35 / 49 ; i : 16760 / 16778 ; lr=0.0004942226 perte train=0.0190 val=0.0158 perplexite val=1.02 ; best=0.0157 []
+
+11/12/2026 14:23:46/:epoque 35 / 49 ; i : 16778 / 16778 ; lr=0.0004941590 perte train=0.0287 val=0.0158 perplexite val=1.02 ; best=0.0157 []
+
+11/12/2026 14:23:46/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:23:49/:epoque 36 / 49 ; i : 838 / 16778 ; lr=0.0004912008 perte train=0.0120 val=0.0158 perplexite val=1.02 ; best=0.0157 []
+
+11/12/2026 14:23:53/:epoque 36 / 49 ; i : 1676 / 16778 ; lr=0.0004882503 perte train=0.0158 val=0.0158 perplexite val=1.02 ; best=0.0157 []
+
+11/12/2026 14:23:58/:epoque 36 / 49 ; i : 2514 / 16778 ; lr=0.0004853073 perte train=0.0221 val=0.0157 perplexite val=1.02 ; best=0.0157 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:24:02/:epoque 36 / 49 ; i : 3352 / 16778 ; lr=0.0004823725 perte train=0.0142 val=0.0156 perplexite val=1.02 ; best=0.0156 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:24:07/:epoque 36 / 49 ; i : 4190 / 16778 ; lr=0.0004794452 perte train=0.0122 val=0.0156 perplexite val=1.02 ; best=0.0156 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:24:11/:epoque 36 / 49 ; i : 5028 / 16778 ; lr=0.0004765260 perte train=0.0147 val=0.0156 perplexite val=1.02 ; best=0.0156 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:24:15/:epoque 36 / 49 ; i : 5866 / 16778 ; lr=0.0004736144 perte train=0.0129 val=0.0156 perplexite val=1.02 ; best=0.0156 []
+
+11/12/2026 14:24:19/:epoque 36 / 49 ; i : 6704 / 16778 ; lr=0.0004707108 perte train=0.0130 val=0.0156 perplexite val=1.02 ; best=0.0156 []
+
+11/12/2026 14:24:23/:epoque 36 / 49 ; i : 7542 / 16778 ; lr=0.0004678152 perte train=0.0306 val=0.0158 perplexite val=1.02 ; best=0.0156 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:24:26/:epoque 36 / 49 ; i : 8380 / 16778 ; lr=0.0004649273 perte train=0.0174 val=0.0156 perplexite val=1.02 ; best=0.0156 []
+
+11/12/2026 14:24:31/:epoque 36 / 49 ; i : 9218 / 16778 ; lr=0.0004620475 perte train=0.0121 val=0.0155 perplexite val=1.02 ; best=0.0155 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:24:35/:epoque 36 / 49 ; i : 10056 / 16778 ; lr=0.0004591756 perte train=0.0132 val=0.0156 perplexite val=1.02 ; best=0.0155 []
+
+11/12/2026 14:24:38/:epoque 36 / 49 ; i : 10894 / 16778 ; lr=0.0004563121 perte train=0.0131 val=0.0156 perplexite val=1.02 ; best=0.0155 []
+
+11/12/2026 14:24:42/:epoque 36 / 49 ; i : 11732 / 16778 ; lr=0.0004534563 perte train=0.0152 val=0.0158 perplexite val=1.02 ; best=0.0155 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:24:46/:epoque 36 / 49 ; i : 12570 / 16778 ; lr=0.0004506086 perte train=0.0160 val=0.0156 perplexite val=1.02 ; best=0.0155 []
+
+11/12/2026 14:24:50/:epoque 36 / 49 ; i : 13408 / 16778 ; lr=0.0004477694 perte train=0.0164 val=0.0157 perplexite val=1.02 ; best=0.0155 []
+
+11/12/2026 14:24:54/:epoque 36 / 49 ; i : 14246 / 16778 ; lr=0.0004449379 perte train=0.0209 val=0.0157 perplexite val=1.02 ; best=0.0155 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:24:58/:epoque 36 / 49 ; i : 15084 / 16778 ; lr=0.0004421150 perte train=0.0164 val=0.0154 perplexite val=1.02 ; best=0.0154 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:25:03/:epoque 36 / 49 ; i : 15922 / 16778 ; lr=0.0004392999 perte train=0.0132 val=0.0154 perplexite val=1.02 ; best=0.0154 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:25:07/:epoque 36 / 49 ; i : 16760 / 16778 ; lr=0.0004364931 perte train=0.0168 val=0.0154 perplexite val=1.02 ; best=0.0154 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:25:09/:epoque 36 / 49 ; i : 16778 / 16778 ; lr=0.0004364332 perte train=0.0182 val=0.0154 perplexite val=1.02 ; best=0.0154 []
+
+11/12/2026 14:25:09/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:25:13/:epoque 37 / 49 ; i : 838 / 16778 ; lr=0.0004336348 perte train=0.0165 val=0.0154 perplexite val=1.02 ; best=0.0154 []
+
+11/12/2026 14:25:18/:epoque 37 / 49 ; i : 1676 / 16778 ; lr=0.0004308447 perte train=0.0188 val=0.0155 perplexite val=1.02 ; best=0.0154 []
+
+11/12/2026 14:25:25/:epoque 37 / 49 ; i : 2514 / 16778 ; lr=0.0004280630 perte train=0.0142 val=0.0154 perplexite val=1.02 ; best=0.0154 []
+
+11/12/2026 14:25:30/:epoque 37 / 49 ; i : 3352 / 16778 ; lr=0.0004252899 perte train=0.0143 val=0.0153 perplexite val=1.02 ; best=0.0153 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:25:34/:epoque 37 / 49 ; i : 4190 / 16778 ; lr=0.0004225248 perte train=0.0137 val=0.0153 perplexite val=1.02 ; best=0.0153 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:25:38/:epoque 37 / 49 ; i : 5028 / 16778 ; lr=0.0004197682 perte train=0.0173 val=0.0153 perplexite val=1.02 ; best=0.0153 []
+
+11/12/2026 14:25:41/:epoque 37 / 49 ; i : 5866 / 16778 ; lr=0.0004170202 perte train=0.0170 val=0.0153 perplexite val=1.02 ; best=0.0153 []
+
+11/12/2026 14:25:45/:epoque 37 / 49 ; i : 6704 / 16778 ; lr=0.0004142804 perte train=0.0121 val=0.0153 perplexite val=1.02 ; best=0.0153 []
+
+11/12/2026 14:25:49/:epoque 37 / 49 ; i : 7542 / 16778 ; lr=0.0004115494 perte train=0.0182 val=0.0155 perplexite val=1.02 ; best=0.0153 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:25:53/:epoque 37 / 49 ; i : 8380 / 16778 ; lr=0.0004088266 perte train=0.0230 val=0.0155 perplexite val=1.02 ; best=0.0153 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:25:57/:epoque 37 / 49 ; i : 9218 / 16778 ; lr=0.0004061123 perte train=0.0135 val=0.0153 perplexite val=1.02 ; best=0.0153 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:26:01/:epoque 37 / 49 ; i : 10056 / 16778 ; lr=0.0004034068 perte train=0.0131 val=0.0153 perplexite val=1.02 ; best=0.0153 []
+
+11/12/2026 14:26:05/:epoque 37 / 49 ; i : 10894 / 16778 ; lr=0.0004007097 perte train=0.0110 val=0.0153 perplexite val=1.02 ; best=0.0153 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:26:09/:epoque 37 / 49 ; i : 11732 / 16778 ; lr=0.0003980212 perte train=0.0151 val=0.0152 perplexite val=1.02 ; best=0.0152 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:26:13/:epoque 37 / 49 ; i : 12570 / 16778 ; lr=0.0003953414 perte train=0.0179 val=0.0153 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:16/:epoque 37 / 49 ; i : 13408 / 16778 ; lr=0.0003926704 perte train=0.0196 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:20/:epoque 37 / 49 ; i : 14246 / 16778 ; lr=0.0003900079 perte train=0.0131 val=0.0152 perplexite val=1.02 ; best=0.0152 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:26:23/:epoque 37 / 49 ; i : 15084 / 16778 ; lr=0.0003873543 perte train=0.0163 val=0.0153 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:26/:epoque 37 / 49 ; i : 15922 / 16778 ; lr=0.0003847092 perte train=0.0142 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:30/:epoque 37 / 49 ; i : 16760 / 16778 ; lr=0.0003820730 perte train=0.0142 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:32/:epoque 37 / 49 ; i : 16778 / 16778 ; lr=0.0003820165 perte train=0.0420 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:32/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:26:35/:epoque 38 / 49 ; i : 838 / 16778 ; lr=0.0003793893 perte train=0.0131 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:38/:epoque 38 / 49 ; i : 1676 / 16778 ; lr=0.0003767708 perte train=0.0162 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:42/:epoque 38 / 49 ; i : 2514 / 16778 ; lr=0.0003741614 perte train=0.0125 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:45/:epoque 38 / 49 ; i : 3352 / 16778 ; lr=0.0003715606 perte train=0.0134 val=0.0153 perplexite val=1.02 ; best=0.0152 [plateau -> lr reduit]
+
+11/12/2026 14:26:49/:epoque 38 / 49 ; i : 4190 / 16778 ; lr=0.0003689688 perte train=0.0107 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:52/:epoque 38 / 49 ; i : 5028 / 16778 ; lr=0.0003663859 perte train=0.0168 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:55/:epoque 38 / 49 ; i : 5866 / 16778 ; lr=0.0003638121 perte train=0.0127 val=0.0152 perplexite val=1.02 ; best=0.0152 []
+
+11/12/2026 14:26:59/:epoque 38 / 49 ; i : 6704 / 16778 ; lr=0.0003612470 perte train=0.0147 val=0.0151 perplexite val=1.02 ; best=0.0151 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:27:02/:epoque 38 / 49 ; i : 7542 / 16778 ; lr=0.0003586911 perte train=0.0155 val=0.0151 perplexite val=1.02 ; best=0.0151 []
+
+11/12/2026 14:27:06/:epoque 38 / 49 ; i : 8380 / 16778 ; lr=0.0003561442 perte train=0.0143 val=0.0151 perplexite val=1.02 ; best=0.0151 []
+
+11/12/2026 14:27:09/:epoque 38 / 49 ; i : 9218 / 16778 ; lr=0.0003536063 perte train=0.0158 val=0.0151 perplexite val=1.02 ; best=0.0151 []
+
+11/12/2026 14:27:13/:epoque 38 / 49 ; i : 10056 / 16778 ; lr=0.0003510776 perte train=0.0161 val=0.0151 perplexite val=1.02 ; best=0.0151 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:27:17/:epoque 38 / 49 ; i : 10894 / 16778 ; lr=0.0003485578 perte train=0.0166 val=0.0150 perplexite val=1.02 ; best=0.0150 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:27:21/:epoque 38 / 49 ; i : 11732 / 16778 ; lr=0.0003460472 perte train=0.0138 val=0.0150 perplexite val=1.02 ; best=0.0150 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:27:25/:epoque 38 / 49 ; i : 12570 / 16778 ; lr=0.0003435459 perte train=0.0148 val=0.0149 perplexite val=1.02 ; best=0.0149 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:27:28/:epoque 38 / 49 ; i : 13408 / 16778 ; lr=0.0003410535 perte train=0.0149 val=0.0149 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:27:31/:epoque 38 / 49 ; i : 14246 / 16778 ; lr=0.0003385706 perte train=0.0226 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:27:35/:epoque 38 / 49 ; i : 15084 / 16778 ; lr=0.0003360965 perte train=0.0143 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:27:38/:epoque 38 / 49 ; i : 15922 / 16778 ; lr=0.0003336320 perte train=0.0224 val=0.0152 perplexite val=1.02 ; best=0.0149 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:27:41/:epoque 38 / 49 ; i : 16760 / 16778 ; lr=0.0003311766 perte train=0.0159 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:27:43/:epoque 38 / 49 ; i : 16778 / 16778 ; lr=0.0003311241 perte train=0.0161 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:27:43/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:27:46/:epoque 39 / 49 ; i : 838 / 16778 ; lr=0.0003286783 perte train=0.0127 val=0.0151 perplexite val=1.02 ; best=0.0149 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:27:51/:epoque 39 / 49 ; i : 1676 / 16778 ; lr=0.0003262418 perte train=0.0159 val=0.0149 perplexite val=1.02 ; best=0.0149 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:27:55/:epoque 39 / 49 ; i : 2514 / 16778 ; lr=0.0003238147 perte train=0.0114 val=0.0149 perplexite val=1.01 ; best=0.0149 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:27:58/:epoque 39 / 49 ; i : 3352 / 16778 ; lr=0.0003213969 perte train=0.0124 val=0.0149 perplexite val=1.01 ; best=0.0149 []
+
+11/12/2026 14:28:01/:epoque 39 / 49 ; i : 4190 / 16778 ; lr=0.0003189883 perte train=0.0208 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:05/:epoque 39 / 49 ; i : 5028 / 16778 ; lr=0.0003165895 perte train=0.0150 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:08/:epoque 39 / 49 ; i : 5866 / 16778 ; lr=0.0003141999 perte train=0.0111 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:11/:epoque 39 / 49 ; i : 6704 / 16778 ; lr=0.0003118199 perte train=0.0151 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:15/:epoque 39 / 49 ; i : 7542 / 16778 ; lr=0.0003094491 perte train=0.0138 val=0.0149 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:18/:epoque 39 / 49 ; i : 8380 / 16778 ; lr=0.0003070881 perte train=0.0207 val=0.0150 perplexite val=1.02 ; best=0.0149 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:28:21/:epoque 39 / 49 ; i : 9218 / 16778 ; lr=0.0003047365 perte train=0.0145 val=0.0149 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:25/:epoque 39 / 49 ; i : 10056 / 16778 ; lr=0.0003023946 perte train=0.0128 val=0.0149 perplexite val=1.01 ; best=0.0149 []
+
+11/12/2026 14:28:29/:epoque 39 / 49 ; i : 10894 / 16778 ; lr=0.0003000622 perte train=0.0118 val=0.0149 perplexite val=1.01 ; best=0.0149 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:28:32/:epoque 39 / 49 ; i : 11732 / 16778 ; lr=0.0002977393 perte train=0.0145 val=0.0149 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:35/:epoque 39 / 49 ; i : 12570 / 16778 ; lr=0.0002954262 perte train=0.0167 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:39/:epoque 39 / 49 ; i : 13408 / 16778 ; lr=0.0002931225 perte train=0.0175 val=0.0150 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:42/:epoque 39 / 49 ; i : 14246 / 16778 ; lr=0.0002908289 perte train=0.0164 val=0.0149 perplexite val=1.02 ; best=0.0149 []
+
+11/12/2026 14:28:45/:epoque 39 / 49 ; i : 15084 / 16778 ; lr=0.0002885445 perte train=0.0168 val=0.0149 perplexite val=1.01 ; best=0.0149 []
+
+11/12/2026 14:28:49/:epoque 39 / 49 ; i : 15922 / 16778 ; lr=0.0002862698 perte train=0.0155 val=0.0148 perplexite val=1.01 ; best=0.0148 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:28:53/:epoque 39 / 49 ; i : 16760 / 16778 ; lr=0.0002840054 perte train=0.0137 val=0.0148 perplexite val=1.01 ; best=0.0148 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:28:55/:epoque 39 / 49 ; i : 16778 / 16778 ; lr=0.0002839568 perte train=0.0045 val=0.0148 perplexite val=1.01 ; best=0.0148 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:28:55/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:28:59/:epoque 40 / 49 ; i : 838 / 16778 ; lr=0.0002817021 perte train=0.0115 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:03/:epoque 40 / 49 ; i : 1676 / 16778 ; lr=0.0002794570 perte train=0.0146 val=0.0148 perplexite val=1.01 ; best=0.0148 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:29:07/:epoque 40 / 49 ; i : 2514 / 16778 ; lr=0.0002772219 perte train=0.0138 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:10/:epoque 40 / 49 ; i : 3352 / 16778 ; lr=0.0002749964 perte train=0.0169 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:13/:epoque 40 / 49 ; i : 4190 / 16778 ; lr=0.0002727811 perte train=0.0152 val=0.0149 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:16/:epoque 40 / 49 ; i : 5028 / 16778 ; lr=0.0002705753 perte train=0.0149 val=0.0149 perplexite val=1.02 ; best=0.0148 []
+
+11/12/2026 14:29:20/:epoque 40 / 49 ; i : 5866 / 16778 ; lr=0.0002683796 perte train=0.0135 val=0.0149 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:23/:epoque 40 / 49 ; i : 6704 / 16778 ; lr=0.0002661940 perte train=0.0151 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:26/:epoque 40 / 49 ; i : 7542 / 16778 ; lr=0.0002640180 perte train=0.0137 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:29/:epoque 40 / 49 ; i : 8380 / 16778 ; lr=0.0002618520 perte train=0.0127 val=0.0148 perplexite val=1.01 ; best=0.0148 [plateau -> lr reduit]
+
+11/12/2026 14:29:32/:epoque 40 / 49 ; i : 9218 / 16778 ; lr=0.0002596961 perte train=0.0132 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:35/:epoque 40 / 49 ; i : 10056 / 16778 ; lr=0.0002575501 perte train=0.0146 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:29:38/:epoque 40 / 49 ; i : 10894 / 16778 ; lr=0.0002554143 perte train=0.0206 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:31:24/:epoque 40 / 49 ; i : 11732 / 16778 ; lr=0.0002532882 perte train=0.0111 val=0.0148 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:31:27/:epoque 40 / 49 ; i : 12570 / 16778 ; lr=0.0002511723 perte train=0.0156 val=0.0149 perplexite val=1.01 ; best=0.0148 []
+
+11/12/2026 14:31:31/:epoque 40 / 49 ; i : 13408 / 16778 ; lr=0.0002490667 perte train=0.0184 val=0.0149 perplexite val=1.02 ; best=0.0148 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+11/12/2026 14:31:35/:epoque 40 / 49 ; i : 14246 / 16778 ; lr=0.0002469709 perte train=0.0151 val=0.0147 perplexite val=1.01 ; best=0.0147 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:31:38/:epoque 40 / 49 ; i : 15084 / 16778 ; lr=0.0002448855 perte train=0.0143 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:31:42/:epoque 40 / 49 ; i : 15922 / 16778 ; lr=0.0002428101 perte train=0.0178 val=0.0147 perplexite val=1.01 ; best=0.0147 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:31:46/:epoque 40 / 49 ; i : 16760 / 16778 ; lr=0.0002407448 perte train=0.0139 val=0.0147 perplexite val=1.01 ; best=0.0147 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:31:48/:epoque 40 / 49 ; i : 16778 / 16778 ; lr=0.0002407007 perte train=0.0049 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:31:48/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:31:52/:epoque 41 / 49 ; i : 838 / 16778 ; lr=0.0002386458 perte train=0.0144 val=0.0147 perplexite val=1.01 ; best=0.0147 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:31:55/:epoque 41 / 49 ; i : 1676 / 16778 ; lr=0.0002366013 perte train=0.0152 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:31:59/:epoque 41 / 49 ; i : 2514 / 16778 ; lr=0.0002345669 perte train=0.0174 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:02/:epoque 41 / 49 ; i : 3352 / 16778 ; lr=0.0002325429 perte train=0.0162 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:05/:epoque 41 / 49 ; i : 4190 / 16778 ; lr=0.0002305290 perte train=0.0163 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:08/:epoque 41 / 49 ; i : 5028 / 16778 ; lr=0.0002285252 perte train=0.0114 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:12/:epoque 41 / 49 ; i : 5866 / 16778 ; lr=0.0002265320 perte train=0.0129 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:15/:epoque 41 / 49 ; i : 6704 / 16778 ; lr=0.0002245490 perte train=0.0149 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:19/:epoque 41 / 49 ; i : 7542 / 16778 ; lr=0.0002225765 perte train=0.0115 val=0.0147 perplexite val=1.01 ; best=0.0147 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:32:22/:epoque 41 / 49 ; i : 8380 / 16778 ; lr=0.0002206142 perte train=0.0228 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:26/:epoque 41 / 49 ; i : 9218 / 16778 ; lr=0.0002186623 perte train=0.0110 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:29/:epoque 41 / 49 ; i : 10056 / 16778 ; lr=0.0002167210 perte train=0.0146 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:32/:epoque 41 / 49 ; i : 10894 / 16778 ; lr=0.0002147900 perte train=0.0134 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:35/:epoque 41 / 49 ; i : 11732 / 16778 ; lr=0.0002128693 perte train=0.0205 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:39/:epoque 41 / 49 ; i : 12570 / 16778 ; lr=0.0002109592 perte train=0.0167 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:45/:epoque 41 / 49 ; i : 13408 / 16778 ; lr=0.0002090596 perte train=0.0152 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:48/:epoque 41 / 49 ; i : 14246 / 16778 ; lr=0.0002071705 perte train=0.0121 val=0.0147 perplexite val=1.01 ; best=0.0147 [plateau -> lr reduit]
+
+11/12/2026 14:32:52/:epoque 41 / 49 ; i : 15084 / 16778 ; lr=0.0002052918 perte train=0.0130 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:32:55/:epoque 41 / 49 ; i : 15922 / 16778 ; lr=0.0002034237 perte train=0.0142 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:00/:epoque 41 / 49 ; i : 16760 / 16778 ; lr=0.0002015663 perte train=0.0120 val=0.0147 perplexite val=1.01 ; best=0.0147 [NOUVEAU MEILLEUR -> best.txt]
+
+11/12/2026 14:33:01/:epoque 41 / 49 ; i : 16778 / 16778 ; lr=0.0002015266 perte train=0.0063 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:01/:Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+
+11/12/2026 14:33:05/:epoque 42 / 49 ; i : 838 / 16778 ; lr=0.0001996796 perte train=0.0144 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:08/:epoque 42 / 49 ; i : 1676 / 16778 ; lr=0.0001978435 perte train=0.0152 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:12/:epoque 42 / 49 ; i : 2514 / 16778 ; lr=0.0001960181 perte train=0.0121 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:16/:epoque 42 / 49 ; i : 3352 / 16778 ; lr=0.0001942030 perte train=0.0140 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:19/:epoque 42 / 49 ; i : 4190 / 16778 ; lr=0.0001923987 perte train=0.0138 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:23/:epoque 42 / 49 ; i : 5028 / 16778 ; lr=0.0001906052 perte train=0.0127 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:26/:epoque 42 / 49 ; i : 5866 / 16778 ; lr=0.0001888223 perte train=0.0119 val=0.0147 perplexite val=1.01 ; best=0.0147 [plateau -> lr reduit]
+
+11/12/2026 14:33:29/:epoque 42 / 49 ; i : 6704 / 16778 ; lr=0.0001870501 perte train=0.0135 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:33/:epoque 42 / 49 ; i : 7542 / 16778 ; lr=0.0001852886 perte train=0.0172 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:36/:epoque 42 / 49 ; i : 8380 / 16778 ; lr=0.0001835377 perte train=0.0230 val=0.0148 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:40/:epoque 42 / 49 ; i : 9218 / 16778 ; lr=0.0001817977 perte train=0.0147 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+
+11/12/2026 14:33:46/:epoque 42 / 49 ; i : 10056 / 16778 ; lr=0.0001800684 perte train=0.0130 val=0.0147 perplexite val=1.01 ; best=0.0147 []
+

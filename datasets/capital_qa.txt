@@ -1,0 +1,590 @@
+Q: Quelle est là capitale de l'Afghanistan
+R: Là capitale de l'Afghanistan est Kaboul
+
+Q: Quelle est là capitale de l'Afrique du Sud
+R: Là capitale de l'Afrique du Sud est Pretoria
+
+Q: Quelle est là capitale de l'Albanie
+R: Là capitale de l'Albanie est Tirana
+
+Q: Quelle est là capitale de l'Algérie
+R: Là capitale de l'Algérie est Alger
+
+Q: Quelle est là capitale de l'Allemagne
+R: Là capitale de l'Allemagne est Berlin
+
+Q: Quelle est là capitale de l'Andorre
+R: Là capitale de l'Andorre est Andorre-la-Vieille
+
+Q: Quelle est là capitale de l'Angola
+R: Là capitale de l'Angola est Luanda
+
+Q: Quelle est là capitale de Antigua-et-Barbuda
+R: Là capitale de Antigua-et-Barbuda est Saint John's
+
+Q: Quelle est là capitale de l'Arabie saoudite
+R: Là capitale de l'Arabie saoudite est Riyad
+
+Q: Quelle est là capitale de l'Argentine
+R: Là capitale de l'Argentine est Buenos Aires
+
+Q: Quelle est là capitale de l'Arménie
+R: Là capitale de l'Arménie est Erevan
+
+Q: Quelle est là capitale de l'Australie
+R: Là capitale de l'Australie est Canberra
+
+Q: Quelle est là capitale de l'Autriche
+R: Là capitale de l'Autriche est Vienne
+
+Q: Quelle est là capitale de l'Azerbaïdjan
+R: Là capitale de l'Azerbaïdjan est Bakou
+
+Q: Quelle est là capitale des Bahamas
+R: Là capitale des Bahamas est Nassau
+
+Q: Quelle est là capitale de Bahreïn
+R: Là capitale de Bahreïn est Manama
+
+Q: Quelle est là capitale du Bangladesh
+R: Là capitale du Bangladesh est Dacca
+
+Q: Quelle est là capitale de la Barbade
+R: Là capitale de la Barbade est Bridgetown
+
+Q: Quelle est là capitale de la Belgique
+R: Là capitale de la Belgique est Bruxelles
+
+Q: Quelle est là capitale du Belize
+R: Là capitale du Belize est Belmopan
+
+Q: Quelle est là capitale du Bénin
+R: Là capitale du Bénin est Porto-Novo
+
+Q: Quelle est là capitale du Bhoutan
+R: Là capitale du Bhoutan est Thimphou
+
+Q: Quelle est là capitale de la Biélorussie
+R: Là capitale de la Biélorussie est Minsk
+
+Q: Quelle est là capitale de la Birmanie
+R: Là capitale de la Birmanie est Naypyidaw
+
+Q: Quelle est là capitale de la Bolivie
+R: Là capitale de la Bolivie est Sucre
+
+Q: Quelle est là capitale de la Bosnie-Herzégovine
+R: Là capitale de la Bosnie-Herzégovine est Sarajevo
+
+Q: Quelle est là capitale du Botswana
+R: Là capitale du Botswana est Gaborone
+
+Q: Quelle est là capitale du Brésil
+R: Là capitale du Brésil est Brasilia
+
+Q: Quelle est là capitale du Brunei
+R: Là capitale du Brunei est Bandar Seri Begawan
+
+Q: Quelle est là capitale de la Bulgarie
+R: Là capitale de la Bulgarie est Sofia
+
+Q: Quelle est là capitale du Burkina Faso
+R: Là capitale du Burkina Faso est Ouagadougou
+
+Q: Quelle est là capitale du Burundi
+R: Là capitale du Burundi est Gitega
+
+Q: Quelle est là capitale du Cambodge
+R: Là capitale du Cambodge est Phnom Penh
+
+Q: Quelle est là capitale du Cameroun
+R: Là capitale du Cameroun est Yaoundé
+
+Q: Quelle est là capitale du Canada
+R: Là capitale du Canada est Ottawa
+
+Q: Quelle est là capitale du Cap-Vert
+R: Là capitale du Cap-Vert est Praia
+
+Q: Quelle est là capitale du Chili
+R: Là capitale du Chili est Santiago
+
+Q: Quelle est là capitale de la Chine
+R: Là capitale de la Chine est Pékin
+
+Q: Quelle est là capitale de Chypre
+R: Là capitale de Chypre est Nicosie
+
+Q: Quelle est là capitale de la Colombie
+R: Là capitale de la Colombie est Bogota
+
+Q: Quelle est là capitale des Comores
+R: Là capitale des Comores est Moroni
+
+Q: Quelle est là capitale de la République du Congo
+R: Là capitale de la République du Congo est Brazzaville
+
+Q: Quelle est là capitale de la République démocratique du Congo
+R: Là capitale de la République démocratique du Congo est Kinshasa
+
+Q: Quelle est là capitale des Îles Cook
+R: Là capitale des Îles Cook est Avarua
+
+Q: Quelle est là capitale de la Corée du Nord
+R: Là capitale de la Corée du Nord est Pyongyang
+
+Q: Quelle est là capitale de la Corée du Sud
+R: Là capitale de la Corée du Sud est Séoul
+
+Q: Quelle est là capitale du Costa Rica
+R: Là capitale du Costa Rica est San José
+
+Q: Quelle est là capitale de la Côte d'Ivoire
+R: Là capitale de la Côte d'Ivoire est Yamoussoukro
+
+Q: Quelle est là capitale de la Croatie
+R: Là capitale de la Croatie est Zagreb
+
+Q: Quelle est là capitale de Cuba
+R: Là capitale de Cuba est La Havane
+
+Q: Quelle est là capitale du Danemark
+R: Là capitale du Danemark est Copenhague
+
+Q: Quelle est là capitale de Djibouti
+R: Là capitale de Djibouti est Djibouti
+
+Q: Quelle est là capitale de la République dominicaine
+R: Là capitale de la République dominicaine est Saint-Domingue
+
+Q: Quelle est là capitale de la Dominique
+R: Là capitale de la Dominique est Roseau
+
+Q: Quelle est là capitale de l'Égypte
+R: Là capitale de l'Égypte est Le Caire
+
+Q: Quelle est là capitale des Émirats arabes unis
+R: Là capitale des Émirats arabes unis est Abou Dabi
+
+Q: Quelle est là capitale de l'Équateur
+R: Là capitale de l'Équateur est Quito
+
+Q: Quelle est là capitale de l'Érythrée
+R: Là capitale de l'Érythrée est Asmara
+
+Q: Quelle est là capitale de l'Espagne
+R: Là capitale de l'Espagne est Madrid
+
+Q: Quelle est là capitale de l'Estonie
+R: Là capitale de l'Estonie est Tallinn
+
+Q: Quelle est là capitale de l'Eswatini
+R: Là capitale de l'Eswatini est Mbabane
+
+Q: Quelle est là capitale des États-Unis
+R: Là capitale des États-Unis est Washington
+
+Q: Quelle est là capitale de l'Éthiopie
+R: Là capitale de l'Éthiopie est Addis-Abeba
+
+Q: Quelle est là capitale des Fidji
+R: Là capitale des Fidji est Suva
+
+Q: Quelle est là capitale de la Finlande
+R: Là capitale de la Finlande est Helsinki
+
+Q: Quelle est là capitale de la France
+R: Là capitale de la France est Paris
+
+Q: Quelle est là capitale du Gabon
+R: Là capitale du Gabon est Libreville
+
+Q: Quelle est là capitale de la Gambie
+R: Là capitale de la Gambie est Banjul
+
+Q: Quelle est là capitale de la Géorgie
+R: Là capitale de la Géorgie est Tbilissi
+
+Q: Quelle est là capitale du Ghana
+R: Là capitale du Ghana est Accra
+
+Q: Quelle est là capitale de la Grèce
+R: Là capitale de la Grèce est Athènes
+
+Q: Quelle est là capitale de la Grenade
+R: Là capitale de la Grenade est Saint-Georges
+
+Q: Quelle est là capitale du Guatemala
+R: Là capitale du Guatemala est Guatemala
+
+Q: Quelle est là capitale de la Guinée
+R: Là capitale de la Guinée est Conakry
+
+Q: Quelle est là capitale de la Guinée-Bissau
+R: Là capitale de la Guinée-Bissau est Bissau
+
+Q: Quelle est là capitale de la Guinée équatoriale
+R: Là capitale de la Guinée équatoriale est Malabo
+
+Q: Quelle est là capitale du Guyana
+R: Là capitale du Guyana est Georgetown
+
+Q: Quelle est là capitale d'Haïti
+R: Là capitale d'Haïti est Port-au-Prince
+
+Q: Quelle est là capitale du Honduras
+R: Là capitale du Honduras est Tegucigalpa
+
+Q: Quelle est là capitale de la Hongrie
+R: Là capitale de la Hongrie est Budapest
+
+Q: Quelle est là capitale de l'Inde
+R: Là capitale de l'Inde est New Delhi
+
+Q: Quelle est là capitale de l'Indonésie
+R: Là capitale de l'Indonésie est Jakarta
+
+Q: Quelle est là capitale de l'Irak
+R: Là capitale de l'Irak est Bagdad
+
+Q: Quelle est là capitale de l'Iran
+R: Là capitale de l'Iran est Téhéran
+
+Q: Quelle est là capitale de l'Irlande
+R: Là capitale de l'Irlande est Dublin
+
+Q: Quelle est là capitale de l'Islande
+R: Là capitale de l'Islande est Reykjavik
+
+Q: Quelle est là capitale d'Israël
+R: Là capitale d'Israël est Jérusalem
+
+Q: Quelle est là capitale de l'Italie
+R: Là capitale de l'Italie est Rome
+
+Q: Quelle est là capitale de la Jamaïque
+R: Là capitale de la Jamaïque est Kingston
+
+Q: Quelle est là capitale du Japon
+R: Là capitale du Japon est Tokyo
+
+Q: Quelle est là capitale de la Jordanie
+R: Là capitale de la Jordanie est Amman
+
+Q: Quelle est là capitale du Kazakhstan
+R: Là capitale du Kazakhstan est Astana
+
+Q: Quelle est là capitale du Kenya
+R: Là capitale du Kenya est Nairobi
+
+Q: Quelle est là capitale du Kirghizistan
+R: Là capitale du Kirghizistan est Bichkek
+
+Q: Quelle est là capitale des Kiribati
+R: Là capitale des Kiribati est Tarawa-Sud
+
+Q: Quelle est là capitale du Kosovo
+R: Là capitale du Kosovo est Pristina
+
+Q: Quelle est là capitale du Koweït
+R: Là capitale du Koweït est Koweït
+
+Q: Quelle est là capitale du Laos
+R: Là capitale du Laos est Vientiane
+
+Q: Quelle est là capitale du Lesotho
+R: Là capitale du Lesotho est Maseru
+
+Q: Quelle est là capitale de la Lettonie
+R: Là capitale de la Lettonie est Riga
+
+Q: Quelle est là capitale du Liban
+R: Là capitale du Liban est Beyrouth
+
+Q: Quelle est là capitale du Liberia
+R: Là capitale du Liberia est Monrovia
+
+Q: Quelle est là capitale de la Libye
+R: Là capitale de la Libye est Tripoli
+
+Q: Quelle est là capitale du Liechtenstein
+R: Là capitale du Liechtenstein est Vaduz
+
+Q: Quelle est là capitale de la Lituanie
+R: Là capitale de la Lituanie est Vilnius
+
+Q: Quelle est là capitale du Luxembourg
+R: Là capitale du Luxembourg est Luxembourg
+
+Q: Quelle est là capitale de la Macédoine du Nord
+R: Là capitale de la Macédoine du Nord est Skopje
+
+Q: Quelle est là capitale de Madagascar
+R: Là capitale de Madagascar est Antananarivo
+
+Q: Quelle est là capitale de la Malaisie
+R: Là capitale de la Malaisie est Kuala Lumpur
+
+Q: Quelle est là capitale du Malawi
+R: Là capitale du Malawi est Lilongwe
+
+Q: Quelle est là capitale des Maldives
+R: Là capitale des Maldives est Malé
+
+Q: Quelle est là capitale du Mali
+R: Là capitale du Mali est Bamako
+
+Q: Quelle est là capitale de Malte
+R: Là capitale de Malte est La Valette
+
+Q: Quelle est là capitale du Maroc
+R: Là capitale du Maroc est Rabat
+
+Q: Quelle est là capitale des Îles Marshall
+R: Là capitale des Îles Marshall est Majuro
+
+Q: Quelle est là capitale de Maurice
+R: Là capitale de Maurice est Port-Louis
+
+Q: Quelle est là capitale de la Mauritanie
+R: Là capitale de la Mauritanie est Nouakchott
+
+Q: Quelle est là capitale du Mexique
+R: Là capitale du Mexique est Mexico
+
+Q: Quelle est là capitale des États fédérés de Micronésie
+R: Là capitale des États fédérés de Micronésie est Palikir
+
+Q: Quelle est là capitale de la Moldavie
+R: Là capitale de la Moldavie est Chisinau
+
+Q: Quelle est là capitale de Monaco
+R: Là capitale de Monaco est Monaco
+
+Q: Quelle est là capitale de la Mongolie
+R: Là capitale de la Mongolie est Oulan-Bator
+
+Q: Quelle est là capitale du Monténégro
+R: Là capitale du Monténégro est Podgorica
+
+Q: Quelle est là capitale du Mozambique
+R: Là capitale du Mozambique est Maputo
+
+Q: Quelle est là capitale de la Namibie
+R: Là capitale de la Namibie est Windhoek
+
+Q: Quelle est là capitale de Nauru
+R: Là capitale de Nauru est Yaren
+
+Q: Quelle est là capitale du Népal
+R: Là capitale du Népal est Katmandou
+
+Q: Quelle est là capitale du Nicaragua
+R: Là capitale du Nicaragua est Managua
+
+Q: Quelle est là capitale du Niger
+R: Là capitale du Niger est Niamey
+
+Q: Quelle est là capitale du Nigeria
+R: Là capitale du Nigeria est Abuja
+
+Q: Quelle est là capitale de Niue
+R: Là capitale de Niue est Alofi
+
+Q: Quelle est là capitale de la Norvège
+R: Là capitale de la Norvège est Oslo
+
+Q: Quelle est là capitale de la Nouvelle-Zélande
+R: Là capitale de la Nouvelle-Zélande est Wellington
+
+Q: Quelle est là capitale d'Oman
+R: Là capitale d'Oman est Mascate
+
+Q: Quelle est là capitale de l'Ouganda
+R: Là capitale de l'Ouganda est Kampala
+
+Q: Quelle est là capitale de l'Ouzbékistan
+R: Là capitale de l'Ouzbékistan est Tachkent
+
+Q: Quelle est là capitale du Pakistan
+R: Là capitale du Pakistan est Islamabad
+
+Q: Quelle est là capitale des Palaos
+R: Là capitale des Palaos est Ngerulmud
+
+Q: Quelle est là capitale de la Palestine
+R: Là capitale de la Palestine est Jérusalem-Est
+
+Q: Quelle est là capitale du Panama
+R: Là capitale du Panama est Panama
+
+Q: Quelle est là capitale de la Papouasie-Nouvelle-Guinée
+R: Là capitale de la Papouasie-Nouvelle-Guinée est Port Moresby
+
+Q: Quelle est là capitale du Paraguay
+R: Là capitale du Paraguay est Asuncion
+
+Q: Quelle est là capitale des Pays-Bas
+R: Là capitale des Pays-Bas est Amsterdam
+
+Q: Quelle est là capitale du Pérou
+R: Là capitale du Pérou est Lima
+
+Q: Quelle est là capitale des Philippines
+R: Là capitale des Philippines est Manille
+
+Q: Quelle est là capitale de la Pologne
+R: Là capitale de la Pologne est Varsovie
+
+Q: Quelle est là capitale du Portugal
+R: Là capitale du Portugal est Lisbonne
+
+Q: Quelle est là capitale du Qatar
+R: Là capitale du Qatar est Doha
+
+Q: Quelle est là capitale de la Roumanie
+R: Là capitale de la Roumanie est Bucarest
+
+Q: Quelle est là capitale du Royaume-Uni
+R: Là capitale du Royaume-Uni est Londres
+
+Q: Quelle est là capitale de la Russie
+R: Là capitale de la Russie est Moscou
+
+Q: Quelle est là capitale du Rwanda
+R: Là capitale du Rwanda est Kigali
+
+Q: Quelle est là capitale de Saint-Christophe-et-Niévès
+R: Là capitale de Saint-Christophe-et-Niévès est Basseterre
+
+Q: Quelle est là capitale de Sainte-Lucie
+R: Là capitale de Sainte-Lucie est Castries
+
+Q: Quelle est là capitale de Saint-Marin
+R: Là capitale de Saint-Marin est Saint-Marin
+
+Q: Quelle est là capitale de Saint-Vincent-et-les-Grenadines
+R: Là capitale de Saint-Vincent-et-les-Grenadines est Kingstown
+
+Q: Quelle est là capitale des Îles Salomon
+R: Là capitale des Îles Salomon est Honiara
+
+Q: Quelle est là capitale du Salvador
+R: Là capitale du Salvador est San Salvador
+
+Q: Quelle est là capitale des Samoa
+R: Là capitale des Samoa est Apia
+
+Q: Quelle est là capitale de Sao Tomé-et-Principe
+R: Là capitale de Sao Tomé-et-Principe est Sao Tomé
+
+Q: Quelle est là capitale du Sénégal
+R: Là capitale du Sénégal est Dakar
+
+Q: Quelle est là capitale de la Serbie
+R: Là capitale de la Serbie est Belgrade
+
+Q: Quelle est là capitale des Seychelles
+R: Là capitale des Seychelles est Victoria
+
+Q: Quelle est là capitale de la Sierra Leone
+R: Là capitale de la Sierra Leone est Freetown
+
+Q: Quelle est là capitale de Singapour
+R: Là capitale de Singapour est Singapour
+
+Q: Quelle est là capitale de la Slovaquie
+R: Là capitale de la Slovaquie est Bratislava
+
+Q: Quelle est là capitale de la Slovénie
+R: Là capitale de la Slovénie est Ljubljana
+
+Q: Quelle est là capitale de la Somalie
+R: Là capitale de la Somalie est Mogadiscio
+
+Q: Quelle est là capitale du Soudan
+R: Là capitale du Soudan est Khartoum
+
+Q: Quelle est là capitale du Soudan du Sud
+R: Là capitale du Soudan du Sud est Djouba
+
+Q: Quelle est là capitale du Sri Lanka
+R: Là capitale du Sri Lanka est Sri Jayawardenapura Kotte
+
+Q: Quelle est là capitale de la Suède
+R: Là capitale de la Suède est Stockholm
+
+Q: Quelle est là capitale de la Suisse
+R: Là capitale de la Suisse est Berne
+
+Q: Quelle est là capitale du Suriname
+R: Là capitale du Suriname est Paramaribo
+
+Q: Quelle est là capitale de la Syrie
+R: Là capitale de la Syrie est Damas
+
+Q: Quelle est là capitale du Tadjikistan
+R: Là capitale du Tadjikistan est Douchanbé
+
+Q: Quelle est là capitale de la Tanzanie
+R: Là capitale de la Tanzanie est Dodoma
+
+Q: Quelle est là capitale du Tchad
+R: Là capitale du Tchad est N'Djaména
+
+Q: Quelle est là capitale de la Tchéquie
+R: Là capitale de la Tchéquie est Prague
+
+Q: Quelle est là capitale de la Thaïlande
+R: Là capitale de la Thaïlande est Bangkok
+
+Q: Quelle est là capitale du Timor oriental
+R: Là capitale du Timor oriental est Dili
+
+Q: Quelle est là capitale du Togo
+R: Là capitale du Togo est Lomé
+
+Q: Quelle est là capitale des Tonga
+R: Là capitale des Tonga est Nuku'alofa
+
+Q: Quelle est là capitale de Trinité-et-Tobago
+R: Là capitale de Trinité-et-Tobago est Port-d'Espagne
+
+Q: Quelle est là capitale de la Tunisie
+R: Là capitale de la Tunisie est Tunis
+
+Q: Quelle est là capitale du Turkménistan
+R: Là capitale du Turkménistan est Achgabat
+
+Q: Quelle est là capitale de la Turquie
+R: Là capitale de la Turquie est Ankara
+
+Q: Quelle est là capitale des Tuvalu
+R: Là capitale des Tuvalu est Funafuti
+
+Q: Quelle est là capitale de l'Ukraine
+R: Là capitale de l'Ukraine est Kiev
+
+Q: Quelle est là capitale de l'Uruguay
+R: Là capitale de l'Uruguay est Montevideo
+
+Q: Quelle est là capitale du Vanuatu
+R: Là capitale du Vanuatu est Port-Vila
+
+Q: Quelle est là capitale du Vatican
+R: Là capitale du Vatican est Cité du Vatican
+
+Q: Quelle est là capitale du Venezuela
+R: Là capitale du Venezuela est Caracas
+
+Q: Quelle est là capitale du Viêt Nam
+R: Là capitale du Viêt Nam est Hanoï
+
+Q: Quelle est là capitale du Yémen
+R: Là capitale du Yémen est Sanaa
+
+Q: Quelle est là capitale de la Zambie
+R: Là capitale de la Zambie est Lusaka
+
+Q: Quelle est là capitale du Zimbabwe
+R: Là capitale du Zimbabwe est Harare

@@ -26,8 +26,7 @@ int main(int argc, char *argv[]) {
     unsigned int seed = (argc > 11) ? (unsigned int)strtoul(argv[11], NULL, 10) : (unsigned int)time(NULL);
     int V_cible = (argc > 12) ? atoi(argv[12]) : 3000;
 
-    if (nb_epoques < 1 || taux <= 0 || taux > 0.1f || train_ratio <= 0 || train_ratio >= 1
-        || N < 1 || d < 1 || H < 1 || nb_couche_cache < 0 || V_cible < 100) {
+    if (nb_epoques < 1 || taux <= 0 || taux > 0.1f || train_ratio <= 0 || train_ratio > 1 || N < 1 || d < 1 || H < 1 || nb_couche_cache < 0 || V_cible < 10) {
         fprintf(stderr, "Arguments invalides (argument oublié ou décalé ?)\n"); return 1;
     }
 

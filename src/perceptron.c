@@ -430,10 +430,10 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
                 sauver_modele(m, last_path);
 
                 writelog(log_file, m->name);
-                fprintf(log_file, "epoque %d / %d ; i : %d / %d ; lr=%.5f perte train=%.4f val=%.4f perplexite val=%.2f ; best=%.4f [%s]\n\n",
+                fprintf(log_file, "epoque %d / %d ; i : %d / %d ; lr=%.10f perte train=%.4f val=%.4f perplexite val=%.2f ; best=%.4f [%s]\n\n",
                         e, maxEpoques - 1, i + 1, ni, lr, perte_train, perte_val, expf(perte_val), meilleure, evt);
                 fflush(log_file);
-                printf("e=%d %d/%d lr=%.5f val=%.4f best=%.4f %s\n", e, i + 1, ni, lr, perte_val, meilleure, evt);
+                printf("e=%d %d/%d lr=%.10f val=%.4f best=%.4f %s\n", e, i + 1, ni, lr, perte_val, meilleure, evt);
                 fflush(stdout);
             }
         }

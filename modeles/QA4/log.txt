@@ -458,3 +458,31 @@ R: Internet des sites web - Grix Manheica, Reddographe #Automie League : Un exam
 
 10/12/2026 11:14:32/:epoque 8 / 8 ; i : 1926720 / 2408409 ; lr=0.00000 perte train=2.7802 val=3.1543 perplexite val=23.44 ; best=3.1541 []
 
+10/12/2026 11:25:10/:epoque 6 / 6 ; i : 120420 / 2408409 ; lr=0.00000 perte train=2.7964 val=3.1540 perplexite val=23.43 ; best=3.1540 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:26:11/:epoque 6 / 6 ; i : 240840 / 2408409 ; lr=0.00000 perte train=2.8035 val=3.1539 perplexite val=23.43 ; best=3.1539 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:27:24/:epoque 6 / 6 ; i : 361260 / 2408409 ; lr=0.00000 perte train=2.7941 val=3.1538 perplexite val=23.43 ; best=3.1538 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:29:06/:epoque 6 / 6 ; i : 120420 / 2408409 ; lr=0.0000019879 perte train=2.7952 val=3.1538 perplexite val=23.43 ; best=3.1538 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:30:00/:epoque 6 / 6 ; i : 240840 / 2408409 ; lr=0.0000019520 perte train=2.8023 val=3.1538 perplexite val=23.42 ; best=3.1538 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:30:59/:epoque 6 / 6 ; i : 361260 / 2408409 ; lr=0.0000018932 perte train=2.7930 val=3.1537 perplexite val=23.42 ; best=3.1537 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:31:54/:epoque 6 / 6 ; i : 481680 / 2408409 ; lr=0.0000018128 perte train=2.7839 val=3.1537 perplexite val=23.42 ; best=3.1537 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:32:52/:epoque 6 / 6 ; i : 602100 / 2408409 ; lr=0.0000017130 perte train=2.7851 val=3.1537 perplexite val=23.42 ; best=3.1537 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:33:48/:epoque 6 / 6 ; i : 722520 / 2408409 ; lr=0.0000015960 perte train=2.7829 val=3.1537 perplexite val=23.42 ; best=3.1537 []
+
+10/12/2026 11:34:47/:epoque 6 / 6 ; i : 842940 / 2408409 ; lr=0.0000014649 perte train=2.7670 val=3.1537 perplexite val=23.42 ; best=3.1537 []
+
+10/12/2026 11:35:42/:epoque 6 / 6 ; i : 963360 / 2408409 ; lr=0.0000013228 perte train=2.7713 val=3.1537 perplexite val=23.42 ; best=3.1537 []
+
+10/12/2026 11:36:36/:epoque 6 / 6 ; i : 1083780 / 2408409 ; lr=0.0000011733 perte train=2.7932 val=3.1538 perplexite val=23.42 ; best=3.1537 []
+
+10/12/2026 11:37:31/:epoque 6 / 6 ; i : 1204200 / 2408409 ; lr=0.0000010200 perte train=2.7800 val=3.1537 perplexite val=23.42 ; best=3.1537 []
+
+10/12/2026 11:38:49/:epoque 6 / 6 ; i : 1324620 / 2408409 ; lr=0.0000008667 perte train=2.7885 val=3.1537 perplexite val=23.42 ; best=3.1537 []
+

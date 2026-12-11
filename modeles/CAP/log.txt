@@ -1,0 +1,228 @@
+10/12/2026 11:46:41/:epoque 0 / 4 ; i : 799 / 15983 ; lr=0.0099975886 perte train=2.9699 val=1.9975 perplexite val=7.37 ; best=1.9975 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 1598 / 15983 ; lr=0.0099903466 perte train=1.7887 val=1.3176 perplexite val=3.73 ; best=1.3176 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 2397 / 15983 ; lr=0.0099782795 perte train=1.4896 val=1.1439 perplexite val=3.14 ; best=1.1439 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 3196 / 15983 ; lr=0.0099614002 perte train=1.2827 val=0.9795 perplexite val=2.66 ; best=0.9795 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 3995 / 15983 ; lr=0.0099397255 perte train=1.2383 val=0.9793 perplexite val=2.66 ; best=0.9793 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 4794 / 15983 ; lr=0.0099132759 perte train=1.3206 val=0.8444 perplexite val=2.33 ; best=0.8444 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 5593 / 15983 ; lr=0.0098820776 perte train=1.2537 val=0.8848 perplexite val=2.42 ; best=0.8444 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 6392 / 15983 ; lr=0.0068923137 perte train=1.1652 val=0.8610 perplexite val=2.37 ; best=0.8444 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 7191 / 15983 ; lr=0.0048047267 perte train=1.2050 val=0.8514 perplexite val=2.34 ; best=0.8444 []
+
+10/12/2026 11:46:42/:epoque 0 / 4 ; i : 7990 / 15983 ; lr=0.0047825594 perte train=1.0959 val=0.8140 perplexite val=2.26 ; best=0.8140 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 8789 / 15983 ; lr=0.0047581387 perte train=1.0376 val=0.8888 perplexite val=2.43 ; best=0.8140 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 9588 / 15983 ; lr=0.0033120431 perte train=1.1277 val=0.8109 perplexite val=2.25 ; best=0.8109 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 10387 / 15983 ; lr=0.0032918472 perte train=1.1690 val=0.8301 perplexite val=2.29 ; best=0.8109 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 11186 / 15983 ; lr=0.0023834766 perte train=1.1173 val=0.8693 perplexite val=2.39 ; best=0.8109 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 11985 / 15983 ; lr=0.0023665540 perte train=1.0544 val=0.8070 perplexite val=2.24 ; best=0.8070 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 12784 / 15983 ; lr=0.0023485543 perte train=1.1600 val=0.8146 perplexite val=2.26 ; best=0.8070 []
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 13583 / 15983 ; lr=0.0023294957 perte train=1.0806 val=0.8044 perplexite val=2.24 ; best=0.8044 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 14382 / 15983 ; lr=0.0023093971 perte train=1.1116 val=0.8039 perplexite val=2.23 ; best=0.8039 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 15181 / 15983 ; lr=0.0022882780 perte train=1.0573 val=0.8165 perplexite val=2.26 ; best=0.8039 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:43/:epoque 0 / 4 ; i : 15980 / 15983 ; lr=0.0022661590 perte train=1.0656 val=0.8067 perplexite val=2.24 ; best=0.8039 []
+
+10/12/2026 11:46:44/:epoque 0 / 4 ; i : 15983 / 15983 ; lr=0.0022660741 perte train=0.1403 val=0.8118 perplexite val=2.25 ; best=0.8039 []
+
+10/12/2026 11:46:44/:à capitale de la Saniiele des Gayda est Banre
+
+
+10/12/2026 11:46:44/:epoque 1 / 4 ; i : 799 / 15983 ; lr=0.0022429738 perte train=1.1236 val=0.8395 perplexite val=2.32 ; best=0.8039 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:44/:epoque 1 / 4 ; i : 1598 / 15983 ; lr=0.0022189186 perte train=0.9914 val=0.8119 perplexite val=2.25 ; best=0.8039 []
+
+10/12/2026 11:46:44/:epoque 1 / 4 ; i : 2397 / 15983 ; lr=0.0021939322 perte train=1.0953 val=0.8586 perplexite val=2.36 ; best=0.8039 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:44/:epoque 1 / 4 ; i : 3196 / 15983 ; lr=0.0021680393 perte train=0.9500 val=0.7999 perplexite val=2.23 ; best=0.7999 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:44/:epoque 1 / 4 ; i : 3995 / 15983 ; lr=0.0021412652 perte train=0.9828 val=0.8077 perplexite val=2.24 ; best=0.7999 []
+
+10/12/2026 11:46:44/:epoque 1 / 4 ; i : 4794 / 15983 ; lr=0.0021136368 perte train=1.0226 val=0.7892 perplexite val=2.20 ; best=0.7892 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:44/:epoque 1 / 4 ; i : 5593 / 15983 ; lr=0.0020851810 perte train=0.9849 val=0.7794 perplexite val=2.18 ; best=0.7794 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:44/:epoque 1 / 4 ; i : 6392 / 15983 ; lr=0.0020559260 perte train=0.9897 val=0.7775 perplexite val=2.18 ; best=0.7775 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:45/:epoque 1 / 4 ; i : 7191 / 15983 ; lr=0.0020259004 perte train=0.9005 val=0.7651 perplexite val=2.15 ; best=0.7651 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:45/:epoque 1 / 4 ; i : 7990 / 15983 ; lr=0.0019951344 perte train=0.9274 val=0.7735 perplexite val=2.17 ; best=0.7651 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:45/:epoque 1 / 4 ; i : 8789 / 15983 ; lr=0.0019636576 perte train=0.9741 val=0.7689 perplexite val=2.16 ; best=0.7651 []
+
+10/12/2026 11:46:45/:epoque 1 / 4 ; i : 9588 / 15983 ; lr=0.0019315016 perte train=1.0859 val=0.7873 perplexite val=2.20 ; best=0.7651 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:45/:epoque 1 / 4 ; i : 10387 / 15983 ; lr=0.0018986979 perte train=1.0446 val=0.7843 perplexite val=2.19 ; best=0.7651 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:45/:epoque 1 / 4 ; i : 11186 / 15983 ; lr=0.0018652790 perte train=0.9442 val=0.7608 perplexite val=2.14 ; best=0.7608 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:45/:epoque 1 / 4 ; i : 11985 / 15983 ; lr=0.0018312777 perte train=1.0619 val=0.7822 perplexite val=2.19 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:45/:epoque 1 / 4 ; i : 12784 / 15983 ; lr=0.0017967278 perte train=0.9155 val=0.7908 perplexite val=2.21 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:46/:epoque 1 / 4 ; i : 13583 / 15983 ; lr=0.0017616629 perte train=0.9919 val=0.7743 perplexite val=2.17 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:46/:epoque 1 / 4 ; i : 14382 / 15983 ; lr=0.0017261181 perte train=1.0706 val=0.8087 perplexite val=2.24 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:46/:epoque 1 / 4 ; i : 15181 / 15983 ; lr=0.0016901282 perte train=1.0089 val=0.7772 perplexite val=2.18 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:46/:epoque 1 / 4 ; i : 15980 / 15983 ; lr=0.0016537289 perte train=1.0085 val=0.7694 perplexite val=2.16 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:46/:epoque 1 / 4 ; i : 15983 / 15983 ; lr=0.0016535914 perte train=1.0853 val=0.7621 perplexite val=2.14 ; best=0.7608 []
+
+10/12/2026 11:46:46/:à capitale de la Gihaihe est Toca-iigie
+R: Là capitale du Ma emdo
+R: Là capitale du Kuàoua e
+R: Là capitale de laEdcali est Duiran
+
+
+10/12/2026 11:46:46/:epoque 2 / 4 ; i : 799 / 15983 ; lr=0.0016168171 perte train=0.9723 val=0.7639 perplexite val=2.15 ; best=0.7608 []
+
+10/12/2026 11:46:46/:epoque 2 / 4 ; i : 1598 / 15983 ; lr=0.0015797057 perte train=0.9034 val=0.7939 perplexite val=2.21 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:46/:epoque 2 / 4 ; i : 2397 / 15983 ; lr=0.0015422936 perte train=0.9811 val=0.7652 perplexite val=2.15 ; best=0.7608 []
+
+10/12/2026 11:46:46/:epoque 2 / 4 ; i : 3196 / 15983 ; lr=0.0015046177 perte train=0.9901 val=0.7758 perplexite val=2.17 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:47/:epoque 2 / 4 ; i : 3995 / 15983 ; lr=0.0014667155 perte train=1.0317 val=0.7831 perplexite val=2.19 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:47/:epoque 2 / 4 ; i : 4794 / 15983 ; lr=0.0014286239 perte train=0.9991 val=0.7933 perplexite val=2.21 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:47/:epoque 2 / 4 ; i : 5593 / 15983 ; lr=0.0013903808 perte train=0.9441 val=0.7959 perplexite val=2.22 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:47/:epoque 2 / 4 ; i : 6392 / 15983 ; lr=0.0013520240 perte train=1.0206 val=0.7689 perplexite val=2.16 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:47/:epoque 2 / 4 ; i : 7191 / 15983 ; lr=0.0013135913 perte train=0.9465 val=0.7865 perplexite val=2.20 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:47/:epoque 2 / 4 ; i : 7990 / 15983 ; lr=0.0012751202 perte train=1.0842 val=0.7763 perplexite val=2.17 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:47/:epoque 2 / 4 ; i : 8789 / 15983 ; lr=0.0012366492 perte train=0.9700 val=0.7965 perplexite val=2.22 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:47/:epoque 2 / 4 ; i : 9588 / 15983 ; lr=0.0011982160 perte train=1.0288 val=0.7705 perplexite val=2.16 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 10387 / 15983 ; lr=0.0011598587 perte train=0.9875 val=0.7687 perplexite val=2.16 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 11186 / 15983 ; lr=0.0011216147 perte train=0.9194 val=0.8020 perplexite val=2.23 ; best=0.7608 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 11985 / 15983 ; lr=0.0010835222 perte train=0.9858 val=0.7539 perplexite val=2.13 ; best=0.7539 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 12784 / 15983 ; lr=0.0010456184 perte train=0.9529 val=0.7829 perplexite val=2.19 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 13583 / 15983 ; lr=0.0010079412 perte train=1.0080 val=0.7689 perplexite val=2.16 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 14382 / 15983 ; lr=0.0009705272 perte train=0.9918 val=0.7731 perplexite val=2.17 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 15181 / 15983 ; lr=0.0009334138 perte train=0.9243 val=0.7635 perplexite val=2.15 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 15980 / 15983 ; lr=0.0008966374 perte train=0.9142 val=0.7655 perplexite val=2.15 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:48/:epoque 2 / 4 ; i : 15983 / 15983 ; lr=0.0008964997 perte train=1.1986 val=0.7548 perplexite val=2.13 ; best=0.7539 []
+
+10/12/2026 11:46:48/:à capitale de la Nianae est Sanoo
+
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 799 / 15983 ; lr=0.0008600980 perte train=0.9788 val=0.7681 perplexite val=2.16 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 1598 / 15983 ; lr=0.0008241054 perte train=0.9447 val=0.7687 perplexite val=2.16 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 2397 / 15983 ; lr=0.0007885578 perte train=0.9675 val=0.7606 perplexite val=2.14 ; best=0.7539 []
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 3196 / 15983 ; lr=0.0007534900 perte train=0.9508 val=0.7607 perplexite val=2.14 ; best=0.7539 []
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 3995 / 15983 ; lr=0.0007189366 perte train=0.9421 val=0.7763 perplexite val=2.17 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 4794 / 15983 ; lr=0.0006849317 perte train=0.9938 val=0.7800 perplexite val=2.18 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 5593 / 15983 ; lr=0.0006515090 perte train=0.9895 val=0.7675 perplexite val=2.15 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 6392 / 15983 ; lr=0.0006187015 perte train=0.9698 val=0.7647 perplexite val=2.15 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:49/:epoque 3 / 4 ; i : 7191 / 15983 ; lr=0.0005865414 perte train=1.1253 val=0.7661 perplexite val=2.15 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 7990 / 15983 ; lr=0.0005550602 perte train=0.9714 val=0.7617 perplexite val=2.14 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 8789 / 15983 ; lr=0.0005242895 perte train=0.9256 val=0.7651 perplexite val=2.15 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 9588 / 15983 ; lr=0.0004942593 perte train=1.0109 val=0.7605 perplexite val=2.14 ; best=0.7539 []
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 10387 / 15983 ; lr=0.0004649994 perte train=1.0097 val=0.7654 perplexite val=2.15 ; best=0.7539 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 11186 / 15983 ; lr=0.0004365386 perte train=0.9098 val=0.7521 perplexite val=2.12 ; best=0.7521 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 11985 / 15983 ; lr=0.0004089046 perte train=0.9906 val=0.7604 perplexite val=2.14 ; best=0.7521 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 12784 / 15983 ; lr=0.0003821255 perte train=0.9616 val=0.7660 perplexite val=2.15 ; best=0.7521 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 13583 / 15983 ; lr=0.0003562268 perte train=0.9773 val=0.7588 perplexite val=2.14 ; best=0.7521 []
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 14382 / 15983 ; lr=0.0003312348 perte train=0.9665 val=0.7673 perplexite val=2.15 ; best=0.7521 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:50/:epoque 3 / 4 ; i : 15181 / 15983 ; lr=0.0003071737 perte train=0.9296 val=0.7579 perplexite val=2.13 ; best=0.7521 []
+
+10/12/2026 11:46:51/:epoque 3 / 4 ; i : 15980 / 15983 ; lr=0.0002840674 perte train=0.9627 val=0.7665 perplexite val=2.15 ; best=0.7521 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:51/:epoque 3 / 4 ; i : 15983 / 15983 ; lr=0.0002839822 perte train=0.0155 val=0.7521 perplexite val=2.12 ; best=0.7521 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:51/:à capitale de la Cilas est Bananago
+
+
+10/12/2026 11:46:51/:epoque 4 / 4 ; i : 799 / 15983 ; lr=0.0002618573 perte train=0.9878 val=0.7588 perplexite val=2.14 ; best=0.7521 []
+
+10/12/2026 11:46:51/:epoque 4 / 4 ; i : 1598 / 15983 ; lr=0.0002407317 perte train=0.9889 val=0.7615 perplexite val=2.14 ; best=0.7521 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:51/:epoque 4 / 4 ; i : 2397 / 15983 ; lr=0.0002206264 perte train=0.9277 val=0.7510 perplexite val=2.12 ; best=0.7510 [NOUVEAU MEILLEUR -> best.txt]
+
+10/12/2026 11:46:51/:epoque 4 / 4 ; i : 3196 / 15983 ; lr=0.0002015612 perte train=0.9656 val=0.7596 perplexite val=2.14 ; best=0.7510 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:51/:epoque 4 / 4 ; i : 3995 / 15983 ; lr=0.0001835552 perte train=1.0649 val=0.7547 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:51/:epoque 4 / 4 ; i : 4794 / 15983 ; lr=0.0001666257 perte train=0.9423 val=0.7581 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:51/:epoque 4 / 4 ; i : 5593 / 15983 ; lr=0.0001507896 perte train=0.9098 val=0.7583 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 6392 / 15983 ; lr=0.0001360627 perte train=0.9659 val=0.7657 perplexite val=2.15 ; best=0.7510 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 7191 / 15983 ; lr=0.0001224593 perte train=0.9946 val=0.7535 perplexite val=2.12 ; best=0.7510 []
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 7990 / 15983 ; lr=0.0001099929 perte train=0.9587 val=0.7567 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 8789 / 15983 ; lr=0.0000986757 perte train=0.9898 val=0.7582 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 9588 / 15983 ; lr=0.0000885191 perte train=0.9612 val=0.7594 perplexite val=2.14 ; best=0.7510 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 10387 / 15983 ; lr=0.0000795329 perte train=0.9817 val=0.7523 perplexite val=2.12 ; best=0.7510 []
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 11186 / 15983 ; lr=0.0000717261 perte train=0.9933 val=0.7531 perplexite val=2.12 ; best=0.7510 []
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 11985 / 15983 ; lr=0.0000651061 perte train=0.9801 val=0.7539 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 12784 / 15983 ; lr=0.0000596800 perte train=0.9954 val=0.7533 perplexite val=2.12 ; best=0.7510 []
+
+10/12/2026 11:46:52/:epoque 4 / 4 ; i : 13583 / 15983 ; lr=0.0000554526 perte train=0.9616 val=0.7549 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:53/:epoque 4 / 4 ; i : 14382 / 15983 ; lr=0.0000524284 perte train=0.8992 val=0.7565 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:53/:epoque 4 / 4 ; i : 15181 / 15983 ; lr=0.0000506102 perte train=0.9804 val=0.7575 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:53/:epoque 4 / 4 ; i : 15980 / 15983 ; lr=0.0000500000 perte train=0.9563 val=0.7582 perplexite val=2.13 ; best=0.7510 [plateau -> lr reduit]
+
+10/12/2026 11:46:53/:epoque 4 / 4 ; i : 15983 / 15983 ; lr=0.0000500000 perte train=1.7572 val=0.7582 perplexite val=2.13 ; best=0.7510 []
+
+10/12/2026 11:46:53/:à capitale de la Cuostane est Pa-aan
+
+

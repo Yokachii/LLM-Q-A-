@@ -13,7 +13,7 @@ int writelog(FILE *log_path, char *name);
 
 long getFileSize(FILE* fp);
 
-int cree_dossier(char *dir);
+int creer_dossier(const char *dir);
 
 int sauver_modele(const Modele *m, char *chemin);
 
