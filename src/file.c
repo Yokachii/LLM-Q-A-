@@ -105,7 +105,7 @@ int sauver_modele(const Modele *m, char *chemin){
         else fprintf(file,",{");
         
         for(int j = 0; j<voc->d; j++){
-            float value = voc->emb[i][j];
+            double value = voc->emb[i][j];
             if(j==0) fprintf(file,"%.8g",value);
             else fprintf(file,",%.8g",value);
         }
@@ -169,7 +169,7 @@ Modele *charger_modele(const char *chemin){
 
     char *p = buffer;
     int N = 0, nbEpoque = 0, nbTraining = 0, nb_layer = 0, V = 0, d = 0;
-    float version = 0.0f;
+    double version = 0.0f;
 
     char *tag = strstr(p, "N : ");
     if (tag == NULL || sscanf(tag + 4, "%d", &N) != 1) {
@@ -299,7 +299,7 @@ Modele *charger_modele(const char *chemin){
         }
         after++;
 
-        float taux = strtof(after, &after);
+        double taux = strtof(after, &after);
         if (*after != ';') {
             free_network(net);
             free(buffer);
@@ -326,8 +326,8 @@ Modele *charger_modele(const char *chemin){
         c->dim = (int)dim;
         c->taux = taux;
         c->nb_neuronnes = (int)nb_neuronnes;
-        c->b = malloc(sizeof(float) * (size_t)c->nb_neuronnes);
-        c->poids = malloc(sizeof(float *) * (size_t)c->nb_neuronnes);
+        c->b = malloc(sizeof(double) * (size_t)c->nb_neuronnes);
+        c->poids = malloc(sizeof(double *) * (size_t)c->nb_neuronnes);
         if (c->b == NULL || c->poids == NULL) {
             free(c->b);
             free(c->poids);
@@ -396,7 +396,7 @@ Modele *charger_modele(const char *chemin){
         after++;
 
         for (int j = 0; j < c->nb_neuronnes; j++) {
-            c->poids[j] = malloc(sizeof(float) * (size_t)c->dim);
+            c->poids[j] = malloc(sizeof(double) * (size_t)c->dim);
             if (c->poids[j] == NULL) {
                 for (int k = 0; k < j; k++) free(c->poids[k]);
                 free(c->b);
@@ -535,7 +535,7 @@ Modele *charger_modele(const char *chemin){
     voc->tk = NULL;
     voc->V = V;
     voc->d = d;
-    voc->emb = calloc((size_t)V, sizeof(float *));
+    voc->emb = calloc((size_t)V, sizeof(double *));
     if (voc->emb == NULL) {
         free(voc->emb);
         free(voc);
@@ -561,7 +561,7 @@ Modele *charger_modele(const char *chemin){
             return NULL;
         }
         p++;
-        voc->emb[i] = malloc(sizeof(float) * (size_t)d);
+        voc->emb[i] = malloc(sizeof(double) * (size_t)d);
         if (voc->emb[i] == NULL) {
             free_vocab(voc);
             free_network(net);
@@ -679,10 +679,10 @@ Modele *charger_modele(const char *chemin){
     m->nbTraining = nbTraining;
     m->version = version;
 
-    m->x = malloc(sizeof(float) * (size_t)N * (size_t)voc->d);
-    m->dx = malloc(sizeof(float) * (size_t)N * (size_t)voc->d);
-    m->a = malloc(sizeof(float *) * (size_t)net->nb_layer);
-    m->delta = malloc(sizeof(float *) * (size_t)net->nb_layer);
+    m->x = malloc(sizeof(double) * (size_t)N * (size_t)voc->d);
+    m->dx = malloc(sizeof(double) * (size_t)N * (size_t)voc->d);
+    m->a = malloc(sizeof(double *) * (size_t)net->nb_layer);
+    m->delta = malloc(sizeof(double *) * (size_t)net->nb_layer);
     if (m->x == NULL || m->dx == NULL || m->a == NULL || m->delta == NULL) {
         free_modele(m);
         free_vocab(voc);
@@ -691,8 +691,8 @@ Modele *charger_modele(const char *chemin){
     }
 
     for (int i = 0; i < net->nb_layer; i++) {
-        m->a[i] = malloc(sizeof(float) * (size_t)net->Layers[i]->nb_neuronnes);
-        m->delta[i] = malloc(sizeof(float) * (size_t)net->Layers[i]->nb_neuronnes);
+        m->a[i] = malloc(sizeof(double) * (size_t)net->Layers[i]->nb_neuronnes);
+        m->delta[i] = malloc(sizeof(double) * (size_t)net->Layers[i]->nb_neuronnes);
         if (m->a[i] == NULL || m->delta[i] == NULL) {
             for (int j = 0; j < i; j++) {
                 free(m->a[j]);

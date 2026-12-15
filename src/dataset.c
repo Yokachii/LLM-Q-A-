@@ -32,10 +32,10 @@ Vocab *new_vocab(Tokenizer *tk, int d){
     v->tk = tk;
     v->V = tk->V;
     v->d = d;
-    v->emb = calloc((size_t)v->V, sizeof(float *));
+    v->emb = calloc((size_t)v->V, sizeof(double *));
     for (int i = 0; i < v->V; i++) {
-        v->emb[i] = malloc(d * sizeof(float));
-        for (int j = 0; j < d; j++) v->emb[i][j] = (float)rand() / RAND_MAX - 0.5f;
+        v->emb[i] = malloc(d * sizeof(double));
+        for (int j = 0; j < d; j++) v->emb[i][j] = (double)rand() / RAND_MAX - 0.5f;
     }
     return v;
 }
@@ -120,12 +120,12 @@ Texte *load_texte(char *path, Vocab **v, int d, int V_cible){
     return encoder_texte(path, *v);
 }
 
-float sigmoide(float z){
+double sigmoide(double z){
     return (1 / (1 + exp(-z)));
 }
 
 
-void split_texte(Texte *t, Texte **train, Texte **test, float ratio){
+void split_texte(Texte *t, Texte **train, Texte **test, double ratio){
     if (train == NULL || test == NULL) {
         fprintf(stderr, "Erreur : sorties invalides pour split_texte\n");
         return;

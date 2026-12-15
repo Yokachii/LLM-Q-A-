@@ -8,11 +8,11 @@
 #include <sys/stat.h>
 
 
-void softmax(float *z, int n){
-    float m = z[0];
+void softmax(double *z, int n){
+    double m = z[0];
     for (int i = 1; i < n; i++) if (z[i] > m) m = z[i];     // plus grand logit
 
-    float somme = 0.0f;
+    double somme = 0.0f;
     for (int i = 0; i < n; i++) {
         z[i] = expf(z[i] - m);                               // stable : exposant <= 0
         somme += z[i];
@@ -32,11 +32,11 @@ Modele *new_modele(int n, Vocab *voc, Reseau *net){
     m->N=n;
     m->voc=voc;
     m->net=net;
-    m->x=malloc(sizeof(float)*n*voc->d);
+    m->x=malloc(sizeof(double)*n*voc->d);
     m->name=malloc(sizeof(char)*1024);
-    m->dx=malloc(sizeof(float)*n*voc->d);
-    m->a=malloc(sizeof(float*)*net->nb_layer);
-    m->delta=malloc(sizeof(float*)*net->nb_layer);
+    m->dx=malloc(sizeof(double)*n*voc->d);
+    m->a=malloc(sizeof(double*)*net->nb_layer);
+    m->delta=malloc(sizeof(double*)*net->nb_layer);
 
     m->nbEpoque=0;
     m->nbTraining=0;
@@ -44,8 +44,8 @@ Modele *new_modele(int n, Vocab *voc, Reseau *net){
 
     for(int i = 0; i<net->nb_layer;i++){
         Couche *l = net->Layers[i];
-        m->a[i]=malloc(sizeof(float)*l->nb_neuronnes);
-        m->delta[i]=malloc(sizeof(float)*l->nb_neuronnes);
+        m->a[i]=malloc(sizeof(double)*l->nb_neuronnes);
+        m->delta[i]=malloc(sizeof(double)*l->nb_neuronnes);
     }
 
     return m;
@@ -65,7 +65,7 @@ void free_modele(Modele *m){
     free(m);          // ne libère ni voc ni net
 }
 
-Reseau *new_network(int nb_couche_cache, int nb_neuronnes_ch, float taux, int dimE, int dimO){
+Reseau *new_network(int nb_couche_cache, int nb_neuronnes_ch, double taux, int dimE, int dimO){
     Reseau *res = malloc(sizeof(Reseau));
 
     res->nb_layer=2+nb_couche_cache;
@@ -118,7 +118,7 @@ void free_network(Reseau *n){
     free(n);
 }
 
-Couche *new_layer(int dim, float taux, int nb_neuronnes, int act){
+Couche *new_layer(int dim, double taux, int nb_neuronnes, int act){
     Couche *n_perceptron = malloc(sizeof(Couche));
 
     n_perceptron->b = 0;
@@ -126,7 +126,7 @@ Couche *new_layer(int dim, float taux, int nb_neuronnes, int act){
     n_perceptron->taux = taux;
     n_perceptron->nb_neuronnes = nb_neuronnes;
 
-    float *biais = malloc(sizeof(float)*nb_neuronnes);
+    double *biais = malloc(sizeof(double)*nb_neuronnes);
 
     for(int i = 0; i<nb_neuronnes; i++){
         biais[i]=0;
@@ -135,14 +135,14 @@ Couche *new_layer(int dim, float taux, int nb_neuronnes, int act){
     n_perceptron->b=biais;
 
 
-    float **poids = malloc(sizeof(float*)*nb_neuronnes);
+    double **poids = malloc(sizeof(double*)*nb_neuronnes);
 
     for(int i = 0; i<nb_neuronnes; i++){
-        float *p = malloc(sizeof(float)*dim);
+        double *p = malloc(sizeof(double)*dim);
 
-        float scale = (act == ACT_SOFTMAX) ? sqrtf(1.0f / dim) : sqrtf(3.0f / dim);
+        double scale = (act == ACT_SOFTMAX) ? sqrtf(1.0f / dim) : sqrtf(3.0f / dim);
         for(int j = 0; j<dim; j++){
-            p[j] = ((float)rand() / RAND_MAX * 2.0f - 1.0f) * scale;
+            p[j] = ((double)rand() / RAND_MAX * 2.0f - 1.0f) * scale;
         }
 
         poids[i]=p;
@@ -170,7 +170,7 @@ void free_layer(Couche *p){
 void display_perceptron(Couche p){
     printf("Dim : %d\n",p.dim);
     for(int j = 0; j<p.nb_neuronnes;j++){
-        float b = p.b[j];
+        double b = p.b[j];
         int dim = p.dim;
         printf("Perceptron N°%d\nBiais : %.2f\n[\n    ",j+1,b);
         for(int i = 0; i<dim; i++){
@@ -180,11 +180,11 @@ void display_perceptron(Couche p){
     }
 };
 
-float* prediction(Modele *m, int indice_couche, float* inputs) {
+double* prediction(Modele *m, int indice_couche, double* inputs) {
     Couche *c = m->net->Layers[indice_couche];
 
     for (int j = 0; j < c->nb_neuronnes; j++) {
-        float z = c->b[j]; // Biais
+        double z = c->b[j]; // Biais
         for (int i = 0; i < c->dim; i++) z += c->poids[j][i] * inputs[i];
         m->a[indice_couche][j] = z;
     }
@@ -196,7 +196,7 @@ float* prediction(Modele *m, int indice_couche, float* inputs) {
     return m->a[indice_couche];
 }
 
-float *forward_modele(Modele *m, int *ctx){
+double *forward_modele(Modele *m, int *ctx){
     int d = m->voc->d;
 
     for (int k = 0; k < m->N; k++)
@@ -204,7 +204,7 @@ float *forward_modele(Modele *m, int *ctx){
             m->x[k*d + j] = m->voc->emb[ctx[k]][j];
 
     Reseau *net = m->net;
-    float *inputs = m->x;
+    double *inputs = m->x;
     for(int i = 0; i<net->nb_layer;i++){
         prediction(m,i,inputs);
         inputs = m->a[i];
@@ -213,28 +213,28 @@ float *forward_modele(Modele *m, int *ctx){
     return m->a[net->nb_layer - 1];
 }
 
-int argmax_proba(const float *p, int V){
+int argmax_proba(const double *p, int V){
     int best = 0;
     for (int k = 1; k < V; k++) if (p[k] > p[best]) best = k;
     return best;
 }
 
-float calc_perte(Modele *m, const Texte *t, int pas){   // pas = 1 <=> tous les exemples
+double calc_perte(Modele *m, const Texte *t, int pas){   // pas = 1 <=> tous les exemples
     double L = 0;
     int c = 0;
     for (int pos = m->N; pos < t->n; pos += pas) {
         int *ctx = t->tok + pos - m->N;
-        float *p = forward_modele(m, ctx);   // contexte = N indices avant pos
-        float q = p[t->tok[pos]];            // probabilité du vrai caractère
+        double *p = forward_modele(m, ctx);   // contexte = N indices avant pos
+        double q = p[t->tok[pos]];            // probabilité du vrai caractère
 
         if (q < 1e-12f) q = 1e-12f;                          // évite ln(0)
         L -= log(q);
         c++;
     }
-    return (float)(L / c);
+    return (double)(L / c);
 }
 
-void generer_f(Modele *m, int longueur, float temperature, const int *amorce, FILE *o){
+void generer_f(Modele *m, int longueur, double temperature, const int *amorce, FILE *o){
     int N = m->N, V = m->voc->V;
     const Tokenizer *tk = m->voc->tk;
     int nl = tk->base_id['\n'], consec = 0;
@@ -243,7 +243,7 @@ void generer_f(Modele *m, int longueur, float temperature, const int *amorce, FI
     for (int i = 0; i < N; i++) ctx[i] = amorce[i];
 
     for (int s = 0; s < longueur; s++) {
-        float *p = forward_modele(m, ctx);
+        double *p = forward_modele(m, ctx);
         double somme = 0;
         for (int k = 0; k < V; k++) { q[k] = pow(p[k], 1.0 / temperature); somme += q[k]; }
         double r = ((double)rand() / RAND_MAX) * somme, cumul = 0;
@@ -261,17 +261,17 @@ void generer_f(Modele *m, int longueur, float temperature, const int *amorce, FI
     free(ctx); free(q);
 }
 
-void generer(Modele *m, int longueur, float temperature, const int *amorce){
+void generer(Modele *m, int longueur, double temperature, const int *amorce){
     generer_f(m, longueur, temperature, amorce, stdout);
 }
 
-float update_modele(Modele *m, int *ctx, int cible) {
+double update_modele(Modele *m, int *ctx, int cible) {
     Reseau *net = m->net;
     int L = net->nb_layer, N = m->N, d = m->voc->d;
 
 
-    float *p = forward_modele(m, ctx);
-    float perte = -logf(fmaxf(p[cible], 1e-12f));
+    double *p = forward_modele(m, ctx);
+    double perte = -logf(fmaxf(p[cible], 1e-12f));
 
     // delta de sortie
     int V = net->Layers[L-1]->nb_neuronnes;
@@ -280,15 +280,15 @@ float update_modele(Modele *m, int *ctx, int cible) {
     // deltas des couches cachées (les poids n'ont pas encore changé)
     for (int l = L-2; l >= 0; l--) {
         Couche *cur = net->Layers[l], *next = net->Layers[l+1];
-        float *dl = m->delta[l];
+        double *dl = m->delta[l];
         for (int j = 0; j < cur->nb_neuronnes; j++) dl[j] = 0.0f;
         for (int k = 0; k < next->nb_neuronnes; k++) {
-            const float dk = m->delta[l+1][k];
-            const float *w = next->poids[k];
+            const double dk = m->delta[l+1][k];
+            const double *w = next->poids[k];
             for (int j = 0; j < cur->nb_neuronnes; j++) dl[j] += w[j] * dk;
         }
         for (int j = 0; j < cur->nb_neuronnes; j++) {
-            float a = m->a[l][j];
+            double a = m->a[l][j];
             dl[j] *= 1.0f - a * a;
         }
     }
@@ -296,24 +296,24 @@ float update_modele(Modele *m, int *ctx, int cible) {
     Couche *c0 = net->Layers[0];
     for (int i = 0; i < c0->dim; i++) m->dx[i] = 0.0f;
     for (int j = 0; j < c0->nb_neuronnes; j++) {
-        const float dj = m->delta[0][j];
-        const float *w = c0->poids[j];
+        const double dj = m->delta[0][j];
+        const double *w = c0->poids[j];
         for (int i = 0; i < c0->dim; i++) m->dx[i] += w[i] * dj;
     }
 
     // poids et biais de toutes les couches
     for (int l = 0; l < L; l++) {
         Couche *c = net->Layers[l];
-        const float *in = (l == 0) ? m->x : m->a[l-1];
+        const double *in = (l == 0) ? m->x : m->a[l-1];
         for (int j = 0; j < c->nb_neuronnes; j++) {
-            float dl = c->taux * m->delta[l][j];
+            double dl = c->taux * m->delta[l][j];
             for (int i = 0; i < c->dim; i++) c->poids[j][i] -= dl * in[i];
             c->b[j] -= dl;
         }
     }
 
     // embeddings : chaque position k modifie la ligne de son caractère
-    float lr = c0->taux;
+    double lr = c0->taux;
     for (int k = 0; k < N; k++)
         for (int j = 0; j < d; j++)
             m->voc->emb[ctx[k]][j] -= lr * m->dx[k*d + j];
@@ -322,10 +322,10 @@ float update_modele(Modele *m, int *ctx, int cible) {
 }
 
 void displayPerfs(Modele *m, const Texte *t){
-    float Lt = calc_perte(m, t, 1);
+    double Lt = calc_perte(m, t, 1);
     printf("perte train=%.4f perplexite val=%.2f\n",Lt, expf(Lt));
 }
-void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, float taux0, char *savepath, int NbDisplayPerEpoque){
+void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, double taux0, char *savepath, int NbDisplayPerEpoque){
 
     char best_path[512], last_path[512], log_path[512];
     snprintf(best_path, sizeof best_path, "%s/best.txt", savepath);
@@ -337,11 +337,11 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
     // Réglages
     const int   VSTRIDE        = 10;     // sous-échantillon fixe de val pour toutes les décisions
-    const float TOL_ROLLBACK   = 0.01f;  // retour au meilleur si val > best * (1 + tol)
-    const float DECAY_ROLLBACK = 0.7f;   // lr *= 0.7 après un retour
+    const double TOL_ROLLBACK   = 0.01f;  // retour au meilleur si val > best * (1 + tol)
+    const double DECAY_ROLLBACK = 0.7f;   // lr *= 0.7 après un retour
     const int   PATIENCE       = 8;      // le cosinus décroit déjà : le plateau n'est qu'un filet
-    const float DECAY_PLATEAU  = 0.7f;
-    const float LR_SCALE_MIN   = 0.25f;  // le lr ne tombe jamais sous 25 % du cosinus
+    const double DECAY_PLATEAU  = 0.7f;
+    const double LR_SCALE_MIN   = 0.25f;  // le lr ne tombe jamais sous 25 % du cosinus
 
     double somme_train = 0; long n_train = 0;
 
@@ -361,9 +361,9 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
     // État de la run declare hors boucl
     long total = (long)epoques * ni, step = 0;
-    float lr = taux0, lr_scale = 1.0f;
+    double lr = taux0, lr_scale = 1.0f;
     int sans_amelio = 0;
-    float meilleure = calc_perte(m, val, VSTRIDE);
+    double meilleure = calc_perte(m, val, VSTRIDE);
     sauver_modele(m, best_path);     // best.txt = modèle de départ, cohérent avec 'meilleure'
 
     printf("%d epoques, perte val de depart (stride %d) = %.4f\n", epoques, VSTRIDE, meilleure);
@@ -376,7 +376,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
         }
 
         for (int i = 0; i < ni; i++, step++) {
-            lr = lr_scale * taux0 * (0.02f + 0.98f * 0.5f * (1.0f + cosf(3.14159265f * (float)step / (float)total)));
+            lr = lr_scale * taux0 * (0.02f + 0.98f * 0.5f * (1.0f + cosf(3.14159265f * (double)step / (double)total)));
             for (int l = 0; l < m->net->nb_layer; l++) m->net->Layers[l]->taux = lr;
 
             int t = pos[i];
@@ -386,10 +386,10 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
             if ((i + 1) % modDisplayNi == 0 || i == ni - 1) {
                 if (i == ni - 1) m->nbEpoque = m->nbEpoque + 1;
 
-                float perte_train = somme_train / n_train;
+                double perte_train = somme_train / n_train;
                 somme_train = 0;
                 n_train = 0;
-                float perte_val   = calc_perte(m, val, VSTRIDE);
+                double perte_val   = calc_perte(m, val, VSTRIDE);
                 const char *evt = "";
 
                 if (perte_val < meilleure) {
@@ -404,12 +404,12 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
                         for (int l = 0; l < m->net->nb_layer; l++) {
                             Couche *c = m->net->Layers[l], *cb = b->net->Layers[l];
                             for (int j = 0; j < c->nb_neuronnes; j++) {
-                                memcpy(c->poids[j], cb->poids[j], c->dim * sizeof(float));
+                                memcpy(c->poids[j], cb->poids[j], c->dim * sizeof(double));
                                 c->b[j] = cb->b[j];
                             }
                         }
                         for (int k = 0; k < m->voc->V; k++)
-                            memcpy(m->voc->emb[k], b->voc->emb[k], m->voc->d * sizeof(float));
+                            memcpy(m->voc->emb[k], b->voc->emb[k], m->voc->d * sizeof(double));
 
                         Reseau *bn = b->net; Vocab *bv = b->voc;
                         free_modele(b); free_network(bn); free_vocab(bv);

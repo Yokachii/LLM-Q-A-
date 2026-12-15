@@ -16,8 +16,8 @@ int main(int argc, char *argv[]) {
     char *savepath = argv[2];
 
     int nb_epoques = (argc > 3) ? atoi(argv[3]) : 15;
-    float taux = (argc > 4) ? atof(argv[4]) : 0.03;
-    float train_ratio = (argc > 5) ? atof(argv[5]) : 0.8;
+    double taux = (argc > 4) ? atof(argv[4]) : 0.03;
+    double train_ratio = (argc > 5) ? atof(argv[5]) : 0.8;
     int N = (argc > 6) ? atoi(argv[6]) : 8;
     int d = (argc > 7) ? atoi(argv[7]) : 10;
     int H = (argc > 8) ? atoi(argv[8]) : 100;

@@ -1,0 +1,2 @@
+14/12/2026 12:41:41/:epoque 0 / 49 ; i : 143664 / 2873298 ; lr=0.0499998815 perte train=15.9298 val=18.4517 perplexite val=103153904.00 ; best=4.6834 [ROLLBACK -> retour au meilleur modele, lr reduit]
+

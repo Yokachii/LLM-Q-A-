@@ -9,11 +9,11 @@
 
 typedef struct couche_s
 {
-    float *b;
+    double *b;
     int act; // <- SOFTAMAX - SIGMOID - TANH
     int dim;
-    float taux;
-    float **poids;
+    double taux;
+    double **poids;
     int nb_neuronnes;
 } Couche;
 
@@ -27,7 +27,7 @@ typedef struct {
     int d;                       // taille du vecteur de chaque caractère
     // int *dic;                // caractère -> indice, -1 si absent
     // unsigned char *dic_inv;  // indice -> caractère
-    float **emb;                 // emb[indice][j] : V lignes de d floats (appris)
+    double **emb;                 // emb[indice][j] : V lignes de d doubles (appris)
     Tokenizer *tk;    // propriété du Vocab
 } Vocab; // <- table d'embeding + vocab
 
@@ -44,13 +44,13 @@ typedef struct {
     Reseau *net;            // Reseau (Layers[0..L-2] : tanh ; Layers[L-1] : softmax)
     int nbEpoque;
     int nbTraining;
-    float version;
+    double version;
 
 
-    float *x;               // N*d : entrée du réseau
-    float *dx;              // N*d : gradient sur l'entrée
-    float **a;              // a[l] : sortie de la couche l
-    float **delta;          // delta[l] : même taille que a[l]
+    double *x;               // N*d : entrée du réseau
+    double *dx;              // N*d : gradient sur l'entrée
+    double **a;              // a[l] : sortie de la couche l
+    double **delta;          // delta[l] : même taille que a[l]
 } Modele; // On alloue une fois les tableaux de travail pour le modèle, pour éviter de réallouer à chaque update.
 
 Texte *new_text(int n, Vocab *voc);
@@ -65,8 +65,8 @@ Texte *encoder_texte(const char *path, Vocab *voc);
 void display_Vocab(Vocab v);
 
 
-float sigmoide(float z);
+double sigmoide(double z);
 
-void split_texte(Texte *t, Texte **train, Texte **test, float ratio);
+void split_texte(Texte *t, Texte **train, Texte **test, double ratio);
 
 #endif

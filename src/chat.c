@@ -8,7 +8,7 @@
 int main(int argc, char *argv[]) {
     if (argc < 2) { fprintf(stderr, "Usage: %s <modele_path> [taille=300] [temp=0.7] [graine]\n", argv[0]); return 1; }
     int taille = (argc > 2) ? atoi(argv[2]) : 300;
-    float temp = (argc > 3) ? (float)atof(argv[3]) : 0.7f;
+    double temp = (argc > 3) ? (double)atof(argv[3]) : 0.7f;
     srand((argc > 4) ? (unsigned)strtoul(argv[4], NULL, 10) : (unsigned)time(NULL));
 
     Modele *m = charger_modele(argv[1]);

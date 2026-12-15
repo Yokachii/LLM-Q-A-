@@ -22,8 +22,8 @@ int main(int argc, char *argv[]) {
     snprintf(log_path,  sizeof log_path,  "%s/log.txt", savepath);
 
     int nb_epoques = (argc > 4) ? atoi(argv[4]) : 10;
-    float taux = (argc > 5) ? atof(argv[5]) : 0.03;
-    float train_ratio = (argc > 6) ? atof(argv[6]) : 0.8;
+    double taux = (argc > 5) ? atof(argv[5]) : 0.03;
+    double train_ratio = (argc > 6) ? atof(argv[6]) : 0.8;
     int HumanOutput = (argc > 7) ? atoi(argv[7]) : 1;
     unsigned int seed = (argc > 8) ? (unsigned int)strtoul(argv[8], NULL, 10) : (unsigned int)time(NULL);
     
