@@ -45,6 +45,57 @@ static void chemin_tokenizer(const char *chemin_modele, char *out, size_t n){
     else       snprintf(out, n, "tokenizer.txt");
 }
 
+// ---- Attention : écriture / lecture d'une matrice (lignes x cols, ligne par ligne, sur une seule ligne de texte)
+static void ecrire_mat(FILE *f, const char *nom, double **M, int lignes, int cols){
+    fprintf(f, "%s : (", nom);
+    for (int r = 0; r < lignes; r++)
+        for (int i = 0; i < cols; i++)
+            fprintf(f, (r == 0 && i == 0) ? "%.8g" : ",%.8g", (double)M[r][i]);
+    fprintf(f, ")\n");
+}
+
+// Cherche "\nnom : (" à partir de s, lit lignes*cols nombres. Renvoie le pointeur après ')' ou NULL.
+static char *lire_mat(char *s, const char *nom, double **M, int lignes, int cols){
+    char motif[32];
+    snprintf(motif, sizeof motif, "\n%s : (", nom);
+    char *q = strstr(s, motif);
+    if (q == NULL) return NULL;
+    q += strlen(motif);
+    for (int r = 0; r < lignes; r++)
+        for (int i = 0; i < cols; i++) {
+            char *fin;
+            M[r][i] = strtod(q, &fin);
+            if (fin == q) return NULL;
+            q = fin;
+            if (!(r == lignes - 1 && i == cols - 1)) { if (*q != ',') return NULL; q++; }
+        }
+    return (*q == ')') ? q + 1 : NULL;
+}
+
+// Lit la section "# Attention" : NL toujours, et l'attention seulement si da > 0.
+// Renvoie 1 si tout est lisible, 0 sinon. Range NL dans *NL_out et l'attention (ou NULL) dans *att_out.
+static int lire_attention(char *sec, int N, int d, int *NL_out, Attention **att_out){
+    int NL = 0, da = 0, nh = 1, nq = 1;
+    char *t1 = strstr(sec, "NL : "), *t2 = strstr(sec, "da : ");
+    if (!t1 || !t2 || sscanf(t1 + 5, "%d", &NL) != 1 || sscanf(t2 + 5, "%d", &da) != 1) return 0;
+    if (NL < 1 || NL > N || da < 0) return 0;
+    *NL_out = NL;
+    *att_out = NULL;
+    if (da == 0) return 1;                                    // fenêtre plate seule, sans attention
+    char *t3 = strstr(sec, "nh : "), *t4 = strstr(sec, "nq : ");
+    if (!t3 || !t4 || sscanf(t3 + 5, "%d", &nh) != 1 || sscanf(t4 + 5, "%d", &nq) != 1) return 0;
+    Attention *a = new_attention(N, d, da, nh, nq);
+    if (a == NULL) return 0;
+    char *q = sec;
+    if (!(q = lire_mat(q, "Wq", a->Wq, da, nq * d)) || !(q = lire_mat(q, "Wk", a->Wk, da, d)) ||
+        !(q = lire_mat(q, "Wv", a->Wv, da, d))      || !(q = lire_mat(q, "P",  a->P,  N,  d))) {
+        free_attention(a);
+        return 0;
+    }
+    *att_out = a;
+    return 1;
+}
+
 int sauver_modele(const Modele *m, char *chemin){
     if (chemin == NULL) {
         fprintf(stderr, "Erreur : chemin de sauvegarde invalide\n");
@@ -114,6 +165,16 @@ int sauver_modele(const Modele *m, char *chemin){
     }
     fprintf(file,")\n");
 
+    fprintf(file, "# Attention\nNL : %d\nda : %d\n", m->NL, m->att ? m->att->da : 0);   // NL est sauvé même sans attention
+    if (m->att) {
+        Attention *a = m->att;
+        fprintf(file, "nh : %d\nnq : %d\n", a->nh, a->nq);
+        ecrire_mat(file, "Wq", a->Wq, a->da, a->nq * voc->d);
+        ecrire_mat(file, "Wk", a->Wk, a->da, voc->d);
+        ecrire_mat(file, "Wv", a->Wv, a->da, voc->d);
+        ecrire_mat(file, "P",  a->P,  m->N,  voc->d);
+    }
+
     if (fclose(file) != 0) {
         perror("Erreur");
         return -1;
@@ -169,7 +230,7 @@ Modele *charger_modele(const char *chemin){
 
     char *p = buffer;
     int N = 0, nbEpoque = 0, nbTraining = 0, nb_layer = 0, V = 0, d = 0;
-    double version = 0.0f;
+    double version = 0.0;
 
     char *tag = strstr(p, "N : ");
     if (tag == NULL || sscanf(tag + 4, "%d", &N) != 1) {
@@ -208,7 +269,7 @@ Modele *charger_modele(const char *chemin){
     p++;
 
     tag = strstr(p, "version : ");
-    if (tag == NULL || sscanf(tag + 10, "%f", &version) != 1) {
+    if (tag == NULL || sscanf(tag + 10, "%lf", &version) != 1) {
         free(buffer);
         return NULL;
     }
@@ -299,7 +360,7 @@ Modele *charger_modele(const char *chemin){
         }
         after++;
 
-        double taux = strtof(after, &after);
+        double taux = strtod(after, &after);
         if (*after != ';') {
             free_network(net);
             free(buffer);
@@ -348,7 +409,7 @@ Modele *charger_modele(const char *chemin){
         after++;
 
         for (int j = 0; j < c->nb_neuronnes; j++) {
-            c->b[j] = strtof(after, &after);
+            c->b[j] = strtod(after, &after);
             if (j + 1 < c->nb_neuronnes) {
                 while (*after == ' ' || *after == '\t' || *after == '\n' || *after == '\r') after++;
                 if (*after != ',') {
@@ -421,7 +482,7 @@ Modele *charger_modele(const char *chemin){
             after++;
 
             for (int i = 0; i < c->dim; i++) {
-                c->poids[j][i] = strtof(after, &after);
+                c->poids[j][i] = strtod(after, &after);
                 if (i + 1 < c->dim) {
                     while (*after == ' ' || *after == '\t' || *after == '\n' || *after == '\r') after++;
                     if (*after != ',') {
@@ -569,7 +630,7 @@ Modele *charger_modele(const char *chemin){
             return NULL;
         }
         for (int j = 0; j < d; j++) {
-            voc->emb[i][j] = strtof(p, &p);
+            voc->emb[i][j] = strtod(p, &p);
             if (j + 1 < d) {
                 while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
                 if (*p != ',') {
@@ -601,56 +662,27 @@ Modele *charger_modele(const char *chemin){
         }
     }
 
-    // tag = Lstrstr(p, ")\ndic : (");
-    // if (tag == NULL) {
-    //     free_vocab(voc);
-    //     free_network(net);
-    //     free(buffer);
-    //     return NULL;
-    // }
-
-    // tag = strstr(p, ")\ndic_inv : (");
-    // if (tag == NULL) {
-    //     free_vocab(voc);
-    //     free_network(net);
-    //     free(buffer);
-    //     return NUL;
-    // }
-    // p = tag + strlen(")\ndic_inv : (");
-    // for (int i = 0; i < V; i++) {
-    //     while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
-    //     if (*p == ')') break;
-    //     if (*p != '\'') {
-    //         free_vocab(voc);
-    //         free_network(net);
-    //         free(buffer);
-    //         return NULL;
-    //     }
-    //     p++;
-    //     char c = *p;
-    //     if (*p == '\\') {
-    //         p++;
-    //         switch (*p) {
-    //             case 'n': c = '\n'; break;
-    //             case 'r': c = '\r'; break;
-    //             case 't': c = '\t'; break;
-    //             case '0': c = '\0'; break;
-    //             default: c = *p; break;
-    //         }
-    //     }
-    //     p++;
-    //     if (*p == '\'') p++;
-    //     if (i + 1 < V) {
-    //         while (*p == ' ' || *p == '\t' || *p == '\n' || *p == '\r') p++;
-    //         if (*p != ',') {
-    //             free_vocab(voc);
-    //             free_network(net);
-    //             free(buffer);
-    //             return NULL;
-    //         }
-    //         p++;
-    //     }
-    // }
+    // section attention (absente des anciens fichiers : le modèle reste alors sans attention)
+    int NL = N;
+    Attention *att = NULL;
+    char *sec = strstr(p, "# Attention");
+    if (sec != NULL) {
+        if (!lire_attention(sec, N, d, &NL, &att)) {
+            fprintf(stderr, "Erreur : section attention illisible\n");
+            free_vocab(voc);
+            free_network(net);
+            free(buffer);
+            return NULL;
+        }
+    }
+    if (net->Layers[0]->dim != NL * d + (att ? att->da : 0)) {
+        fprintf(stderr, "Erreur : dimension de la couche 0 incompatible avec NL et da\n");
+        free_attention(att);
+        free_vocab(voc);
+        free_network(net);
+        free(buffer);
+        return NULL;
+    }
 
     free(buffer);
 
@@ -659,6 +691,7 @@ Modele *charger_modele(const char *chemin){
     voc->tk = bpe_load(tkp);
     if (voc->tk == NULL || voc->tk->V != V) {
         fprintf(stderr, "Erreur : tokenizer '%s' absent ou incompatible (V=%d attendu)\n", tkp, V);
+        free_attention(att);
         free_vocab(voc);
         free_network(net);
         return NULL;
@@ -666,12 +699,15 @@ Modele *charger_modele(const char *chemin){
 
     Modele *m = malloc(sizeof(Modele));
     if (m == NULL) {
+        free_attention(att);
         free_vocab(voc);
         free_network(net);
         return NULL;
     }
 
     m->N = N;
+    m->NL = NL;
+    m->att = att;
     m->name = calloc(1024, 1);
     m->voc = voc;
     m->net = net;
@@ -679,8 +715,8 @@ Modele *charger_modele(const char *chemin){
     m->nbTraining = nbTraining;
     m->version = version;
 
-    m->x = malloc(sizeof(double) * (size_t)N * (size_t)voc->d);
-    m->dx = malloc(sizeof(double) * (size_t)N * (size_t)voc->d);
+    m->x = malloc(sizeof(double) * (size_t)net->Layers[0]->dim);     // NL*d + da (et plus N*d)
+    m->dx = malloc(sizeof(double) * (size_t)net->Layers[0]->dim);
     m->a = malloc(sizeof(double *) * (size_t)net->nb_layer);
     m->delta = malloc(sizeof(double *) * (size_t)net->nb_layer);
     if (m->x == NULL || m->dx == NULL || m->a == NULL || m->delta == NULL) {

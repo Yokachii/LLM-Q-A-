@@ -6,6 +6,7 @@
 #define ACT_SIG 3
 
 #include "./token.h"
+#include "./attention.h"
 
 typedef struct couche_s
 {
@@ -51,6 +52,9 @@ typedef struct {
     double *dx;              // N*d : gradient sur l'entrée
     double **a;              // a[l] : sortie de la couche l
     double **delta;          // delta[l] : même taille que a[l]
+
+    int NL;                  // fenêtre plate (derniers tokens lus par le MLP)
+    Attention *att;          // NULL = sans attention
 } Modele; // On alloue une fois les tableaux de travail pour le modèle, pour éviter de réallouer à chaque update.
 
 Texte *new_text(int n, Vocab *voc);
@@ -61,6 +65,8 @@ void free_vocab(Vocab *v);
 Texte *load_texte(char *path, Vocab **v, int d, int V_cible);
 Vocab *construire_vocab(const char *path, int d);
 Texte *encoder_texte(const char *path, Vocab *voc);
+
+Vocab *new_vocab(Tokenizer *tk, int d);
 
 void display_Vocab(Vocab v);
 

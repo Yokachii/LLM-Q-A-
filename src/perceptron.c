@@ -7,34 +7,52 @@
 #include <errno.h>
 #include <sys/stat.h>
 
+// Multiplicateur du taux d'apprentissage pour Wq/Wk/Wv/P. Les gradients de Wq et Wk sont ~10 à 50 fois
+// plus petits que ceux de Wv : si l'attention reste "plate" (p ~ 1/N partout), essaie 3.0 ou 5.0.
+static const double LR_ATT = 1.0;
 
 void softmax(double *z, int n){
     double m = z[0];
     for (int i = 1; i < n; i++) if (z[i] > m) m = z[i];     // plus grand logit
 
-    double somme = 0.0f;
+    double somme = 0.0;
     for (int i = 0; i < n; i++) {
-        z[i] = expf(z[i] - m);                               // stable : exposant <= 0
+        z[i] = exp(z[i] - m);                               // stable : exposant <= 0
         somme += z[i];
     }
     for (int i = 0; i < n; i++) z[i] /= somme;               // la somme des sorties vaut 1
 }
 
-Modele *new_modele(int n, Vocab *voc, Reseau *net){
+// n = longueur du contexte (fenêtre vue par l'attention)
+// NL = fenêtre plate : les NL derniers tokens, mis bout à bout comme avant (1 <= NL <= n)
+// da = taille du vecteur c de l'attention (0 = pas d'attention), nh = nb de têtes
+Modele *new_modele(int n, int NL, int da, int nh, Vocab *voc, Reseau *net){
 
-    if (net->Layers[0]->dim != n * voc->d || net->Layers[net->nb_layer - 1]->nb_neuronnes != voc->V) {
-        fprintf(stderr, "Erreur : dimensions du réseau incompatibles -> Changez le réseau\n");
+    int dimE = NL * voc->d + da;     // entrée de la couche 0 : [NL embeddings | c]
+    if (NL < 1 || NL > n || da < 0 || net->Layers[0]->dim != dimE || net->Layers[net->nb_layer - 1]->nb_neuronnes != voc->V) {
+        fprintf(stderr, "Erreur : dimensions du réseau incompatibles (entrée attendue = NL*d + da = %d) -> Changez le réseau\n", dimE);
         return NULL;
     }
 
+    Attention *att = NULL;
+    if (da > 0) {
+        att = new_attention(n, voc->d, da, nh, 1);     // nq = 1 : la requête vient du dernier token
+        if (att == NULL) {
+            fprintf(stderr, "Erreur : paramètres d'attention invalides (da divisible par nh ? nh = 1 ?)\n");
+            return NULL;
+        }
+    }
+
     Modele *m = malloc(sizeof(Modele));
-    
+
     m->N=n;
+    m->NL=NL;
+    m->att=att;
     m->voc=voc;
     m->net=net;
-    m->x=malloc(sizeof(double)*n*voc->d);
-    m->name=malloc(sizeof(char)*1024);
-    m->dx=malloc(sizeof(double)*n*voc->d);
+    m->x=malloc(sizeof(double)*dimE);
+    m->name=calloc(1024, 1);          // calloc (et non malloc) : writelog affiche name avec %s, il doit finir par \0
+    m->dx=malloc(sizeof(double)*dimE);
     m->a=malloc(sizeof(double*)*net->nb_layer);
     m->delta=malloc(sizeof(double*)*net->nb_layer);
 
@@ -62,6 +80,7 @@ void free_modele(Modele *m){
     free(m->x);
     free(m->dx);
     free(m->name);
+    free_attention(m->att);   // accepte NULL
     free(m);          // ne libère ni voc ni net
 }
 
@@ -140,9 +159,9 @@ Couche *new_layer(int dim, double taux, int nb_neuronnes, int act){
     for(int i = 0; i<nb_neuronnes; i++){
         double *p = malloc(sizeof(double)*dim);
 
-        double scale = (act == ACT_SOFTMAX) ? sqrtf(1.0f / dim) : sqrtf(3.0f / dim);
+        double scale = (act == ACT_SOFTMAX) ? sqrt(1.0 / dim) : sqrt(3.0 / dim);
         for(int j = 0; j<dim; j++){
-            p[j] = ((double)rand() / RAND_MAX * 2.0f - 1.0f) * scale;
+            p[j] = ((double)rand() / RAND_MAX * 2.0 - 1.0) * scale;
         }
 
         poids[i]=p;
@@ -191,17 +210,24 @@ double* prediction(Modele *m, int indice_couche, double* inputs) {
     if(c->act == ACT_SOFTMAX){
         softmax(m->a[indice_couche], c->nb_neuronnes);
     }else{
-        for(int j = 0; j < c->nb_neuronnes; j++) m->a[indice_couche][j] = tanhf(m->a[indice_couche][j]);
+        for(int j = 0; j < c->nb_neuronnes; j++) m->a[indice_couche][j] = tanh(m->a[indice_couche][j]);
     }
     return m->a[indice_couche];
 }
 
 double *forward_modele(Modele *m, int *ctx){
-    int d = m->voc->d;
+    int d = m->voc->d, N = m->N, NL = m->NL;
 
-    for (int k = 0; k < m->N; k++)
+    // fenêtre plate : les NL derniers tokens, mis bout à bout (comme avant, mais sur NL tokens)
+    for (int k = 0; k < NL; k++)
         for (int j = 0; j < d; j++)
-            m->x[k*d + j] = m->voc->emb[ctx[k]][j];
+            m->x[k*d + j] = m->voc->emb[ctx[N - NL + k]][j];
+
+    // attention : lit les N tokens, produit c (da valeurs), rangé à la suite
+    if (m->att) {
+        attention_forward(m->att, m->voc->emb, ctx);
+        memcpy(m->x + NL*d, m->att->c, m->att->da * sizeof(double));
+    }
 
     Reseau *net = m->net;
     double *inputs = m->x;
@@ -227,7 +253,7 @@ double calc_perte(Modele *m, const Texte *t, int pas){   // pas = 1 <=> tous les
         double *p = forward_modele(m, ctx);   // contexte = N indices avant pos
         double q = p[t->tok[pos]];            // probabilité du vrai caractère
 
-        if (q < 1e-12f) q = 1e-12f;                          // évite ln(0)
+        if (q < 1e-12) q = 1e-12;                          // évite ln(0)
         L -= log(q);
         c++;
     }
@@ -267,21 +293,21 @@ void generer(Modele *m, int longueur, double temperature, const int *amorce){
 
 double update_modele(Modele *m, int *ctx, int cible) {
     Reseau *net = m->net;
-    int L = net->nb_layer, N = m->N, d = m->voc->d;
+    int L = net->nb_layer, N = m->N, NL = m->NL, d = m->voc->d;
 
 
     double *p = forward_modele(m, ctx);
-    double perte = -logf(fmaxf(p[cible], 1e-12f));
+    double perte = -log(fmax(p[cible], 1e-12));
 
     // delta de sortie
     int V = net->Layers[L-1]->nb_neuronnes;
-    for (int k = 0; k < V; k++) m->delta[L-1][k] = p[k] - (k == cible ? 1.0f : 0.0f);
+    for (int k = 0; k < V; k++) m->delta[L-1][k] = p[k] - (k == cible ? 1.0 : 0.0);
     
     // deltas des couches cachées (les poids n'ont pas encore changé)
     for (int l = L-2; l >= 0; l--) {
         Couche *cur = net->Layers[l], *next = net->Layers[l+1];
         double *dl = m->delta[l];
-        for (int j = 0; j < cur->nb_neuronnes; j++) dl[j] = 0.0f;
+        for (int j = 0; j < cur->nb_neuronnes; j++) dl[j] = 0.0;
         for (int k = 0; k < next->nb_neuronnes; k++) {
             const double dk = m->delta[l+1][k];
             const double *w = next->poids[k];
@@ -289,12 +315,12 @@ double update_modele(Modele *m, int *ctx, int cible) {
         }
         for (int j = 0; j < cur->nb_neuronnes; j++) {
             double a = m->a[l][j];
-            dl[j] *= 1.0f - a * a;
+            dl[j] *= 1.0 - a * a;
         }
     }
 
     Couche *c0 = net->Layers[0];
-    for (int i = 0; i < c0->dim; i++) m->dx[i] = 0.0f;
+    for (int i = 0; i < c0->dim; i++) m->dx[i] = 0.0;
     for (int j = 0; j < c0->nb_neuronnes; j++) {
         const double dj = m->delta[0][j];
         const double *w = c0->poids[j];
@@ -312,18 +338,27 @@ double update_modele(Modele *m, int *ctx, int cible) {
         }
     }
 
-    // embeddings : chaque position k modifie la ligne de son caractère
+    // embeddings de la fenêtre plate : chaque position k modifie la ligne de son token
     double lr = c0->taux;
-    for (int k = 0; k < N; k++)
+    for (int k = 0; k < NL; k++)
         for (int j = 0; j < d; j++)
-            m->voc->emb[ctx[k]][j] -= lr * m->dx[k*d + j];
+            m->voc->emb[ctx[N - NL + k]][j] -= lr * m->dx[k*d + j];
+
+    // attention : dx[NL*d ..] est le gradient sur c (dc)
+    if (m->att) {
+        attention_backward(m->att, m->dx + NL*d);          // gradients (aucun poids ne bouge)
+        attention_step(m->att, lr * LR_ATT);               // Wq, Wk, Wv, P
+        for (int j = 0; j < N; j++)                        // embeddings lus par l'attention (les N tokens)
+            for (int i = 0; i < d; i++)
+                m->voc->emb[ctx[j]][i] -= lr * m->att->dE[j][i];
+    }
 
     return perte;
 }
 
 void displayPerfs(Modele *m, const Texte *t){
     double Lt = calc_perte(m, t, 1);
-    printf("perte train=%.4f perplexite val=%.2f\n",Lt, expf(Lt));
+    printf("perte train=%.4f perplexite val=%.2f\n",Lt, exp(Lt));
 }
 void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, double taux0, char *savepath, int NbDisplayPerEpoque){
 
@@ -337,11 +372,11 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
     // Réglages
     const int   VSTRIDE        = 10;     // sous-échantillon fixe de val pour toutes les décisions
-    const double TOL_ROLLBACK   = 0.01f;  // retour au meilleur si val > best * (1 + tol)
-    const double DECAY_ROLLBACK = 0.7f;   // lr *= 0.7 après un retour
+    const double TOL_ROLLBACK   = 0.01;  // retour au meilleur si val > best * (1 + tol)
+    const double DECAY_ROLLBACK = 0.7;   // lr *= 0.7 après un retour
     const int   PATIENCE       = 8;      // le cosinus décroit déjà : le plateau n'est qu'un filet
-    const double DECAY_PLATEAU  = 0.7f;
-    const double LR_SCALE_MIN   = 0.25f;  // le lr ne tombe jamais sous 25 % du cosinus
+    const double DECAY_PLATEAU  = 0.7;
+    const double LR_SCALE_MIN   = 0.25;  // le lr ne tombe jamais sous 25 % du cosinus
 
     double somme_train = 0; long n_train = 0;
 
@@ -361,7 +396,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
     // État de la run declare hors boucl
     long total = (long)epoques * ni, step = 0;
-    double lr = taux0, lr_scale = 1.0f;
+    double lr = taux0, lr_scale = 1.0;
     int sans_amelio = 0;
     double meilleure = calc_perte(m, val, VSTRIDE);
     sauver_modele(m, best_path);     // best.txt = modèle de départ, cohérent avec 'meilleure'
@@ -376,7 +411,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
         }
 
         for (int i = 0; i < ni; i++, step++) {
-            lr = lr_scale * taux0 * (0.02f + 0.98f * 0.5f * (1.0f + cosf(3.14159265f * (double)step / (double)total)));
+            lr = lr_scale * taux0 * (0.02 + 0.98 * 0.5 * (1.0 + cos(3.14159265 * (double)step / (double)total)));
             for (int l = 0; l < m->net->nb_layer; l++) m->net->Layers[l]->taux = lr;
 
             int t = pos[i];
@@ -398,7 +433,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
                     sauver_modele(m, best_path);
                     evt = "NOUVEAU MEILLEUR -> best.txt";
 
-                } else if (perte_val > meilleure * (1.0f + TOL_ROLLBACK)) {
+                } else if (perte_val > meilleure * (1.0 + TOL_ROLLBACK)) {
                     Modele *b = charger_modele(best_path);
                     if (b != NULL) {
                         for (int l = 0; l < m->net->nb_layer; l++) {
@@ -410,6 +445,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
                         }
                         for (int k = 0; k < m->voc->V; k++)
                             memcpy(m->voc->emb[k], b->voc->emb[k], m->voc->d * sizeof(double));
+                        if (m->att && b->att) attention_copie(m->att, b->att);   // sinon on restaure le MLP mais pas l'attention
 
                         Reseau *bn = b->net; Vocab *bv = b->voc;
                         free_modele(b); free_network(bn); free_vocab(bv);
@@ -431,7 +467,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
                 writelog(log_file, m->name);
                 fprintf(log_file, "epoque %d / %d ; i : %d / %d ; lr=%.10f perte train=%.4f val=%.4f perplexite val=%.2f ; best=%.4f [%s]\n\n",
-                        e, maxEpoques - 1, i + 1, ni, lr, perte_train, perte_val, expf(perte_val), meilleure, evt);
+                        e, maxEpoques - 1, i + 1, ni, lr, perte_train, perte_val, exp(perte_val), meilleure, evt);
                 fflush(log_file);
                 printf("e=%d %d/%d lr=%.10f val=%.4f best=%.4f %s\n", e, i + 1, ni, lr, perte_val, meilleure, evt);
                 fflush(stdout);
@@ -441,7 +477,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
         // Fin d'époque : juste un échantillon de texte (le dernier contrôle a déjà tout logué)
         writelog(log_file, m->name);
         bpe_decode(m->voc->tk, val->tok, m->N, log_file);
-        generer_f(m, 300, 0.7f, val->tok, log_file);
+        generer_f(m, 300, 0.7, val->tok, log_file);
         fflush(log_file);
     }
 
@@ -461,4 +497,21 @@ void encoder_amorce(const Vocab *voc, const char *texte, int N, int *out){
         out[i] = (idx >= 0) ? tmp[idx] : pad;
     }
     free(tmp);
+}
+
+// Debug : pour une fenêtre ctx (N tokens), affiche ce que lit l'attention (poids p, un par token)
+void afficher_attention(Modele *m, int *ctx){
+    if (m->att == NULL) { printf("(modele sans attention)\n"); return; }
+    forward_modele(m, ctx);
+    const Tokenizer *tk = m->voc->tk;
+    for (int h = 0; h < m->att->nh; h++) {
+        printf("tete %d\n", h);
+        for (int j = 0; j < m->N; j++) {
+            const unsigned char *str = tk->str[ctx[j]];
+            int len = tk->len[ctx[j]];
+            printf("%3d  %.3f  [", j, (double)m->att->p[h][j]);
+            for (int i = 0; i < len; i++) { if (str[i] == '\n') printf("\\n"); else putchar(str[i]); }
+            printf("]\n");
+        }
+    }
 }

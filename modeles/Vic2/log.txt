@@ -1167,3 +1167,1225 @@ il s'était chargée dans un fosseur de Champ de Madame Magloire a cela, remplie
 
 15/12/2026 11:46:33/:epoque 24 / 49 ; i : 790394 / 1437095 ; lr=0.0007857791 perte train=2.3416 val=2.7174 perplexite val=15.14 ; best=2.7110 []
 
+15/12/2026 11:47:06/:epoque 24 / 49 ; i : 862248 / 1437095 ; lr=0.0007834709 perte train=2.3370 val=2.7163 perplexite val=15.12 ; best=2.7110 []
+
+15/12/2026 11:47:34/:epoque 24 / 49 ; i : 934102 / 1437095 ; lr=0.0007811625 perte train=2.3456 val=2.7173 perplexite val=15.14 ; best=2.7110 []
+
+15/12/2026 11:48:00/:epoque 24 / 49 ; i : 1005956 / 1437095 ; lr=0.0007788539 perte train=2.3454 val=2.7193 perplexite val=15.17 ; best=2.7110 []
+
+15/12/2026 11:48:35/:epoque 24 / 49 ; i : 1077810 / 1437095 ; lr=0.0007765453 perte train=2.3502 val=2.7178 perplexite val=15.15 ; best=2.7110 []
+
+15/12/2026 11:49:14/:epoque 24 / 49 ; i : 1149664 / 1437095 ; lr=0.0007742363 perte train=2.3713 val=2.7151 perplexite val=15.11 ; best=2.7110 []
+
+15/12/2026 11:49:50/:epoque 24 / 49 ; i : 1221518 / 1437095 ; lr=0.0007719275 perte train=2.3536 val=2.7161 perplexite val=15.12 ; best=2.7110 [plateau -> lr reduit]
+
+15/12/2026 11:50:14/:epoque 24 / 49 ; i : 1293372 / 1437095 ; lr=0.0007696185 perte train=2.3519 val=2.7213 perplexite val=15.20 ; best=2.7110 []
+
+15/12/2026 11:50:39/:epoque 24 / 49 ; i : 1365226 / 1437095 ; lr=0.0007673095 perte train=2.3584 val=2.7152 perplexite val=15.11 ; best=2.7110 []
+
+15/12/2026 11:51:04/:epoque 24 / 49 ; i : 1437080 / 1437095 ; lr=0.0007650004 perte train=2.3583 val=2.7157 perplexite val=15.12 ; best=2.7110 []
+
+15/12/2026 11:51:06/:epoque 24 / 49 ; i : 1437095 / 1437095 ; lr=0.0007650000 perte train=2.0555 val=2.7158 perplexite val=15.12 ; best=2.7110 []
+
+15/12/2026 11:51:06/:précautions qu'on eût prises, le pont elle ne lui avait chaque personne sait fini. Javert fut peu de quelques où l'on a disparu, l'ajouta quelquefois, il y avait toujours
+un finit désormais avec sa grande ces délicates
+Cadoration. Elle était aux terminute que la petite envoyée. Celui qui leur comme
+sièclos
+crépuscule qui le logis et le moindre.
+
+
+15/12/2026 11:51:30/:epoque 25 / 49 ; i : 71854 / 1437095 ; lr=0.0007626910 perte train=2.2354 val=2.7264 perplexite val=15.28 ; best=2.7110 []
+
+15/12/2026 11:51:54/:epoque 25 / 49 ; i : 143708 / 1437095 ; lr=0.0007603820 perte train=2.2414 val=2.7298 perplexite val=15.33 ; best=2.7110 []
+
+15/12/2026 11:52:24/:epoque 25 / 49 ; i : 215562 / 1437095 ; lr=0.0007580730 perte train=2.2451 val=2.7262 perplexite val=15.28 ; best=2.7110 []
+
+15/12/2026 11:52:57/:epoque 25 / 49 ; i : 287416 / 1437095 ; lr=0.0007557640 perte train=2.2671 val=2.7279 perplexite val=15.30 ; best=2.7110 [plateau -> lr reduit]
+
+15/12/2026 11:53:33/:epoque 25 / 49 ; i : 359270 / 1437095 ; lr=0.0007534552 perte train=2.2710 val=2.7296 perplexite val=15.33 ; best=2.7110 []
+
+15/12/2026 11:54:09/:epoque 25 / 49 ; i : 431124 / 1437095 ; lr=0.0007511466 perte train=2.2783 val=2.7257 perplexite val=15.27 ; best=2.7110 []
+
+15/12/2026 11:54:44/:epoque 25 / 49 ; i : 502978 / 1437095 ; lr=0.0007488379 perte train=2.2813 val=2.7291 perplexite val=15.32 ; best=2.7110 []
+
+15/12/2026 11:55:35/:epoque 25 / 49 ; i : 574832 / 1437095 ; lr=0.0007465295 perte train=2.2969 val=2.7226 perplexite val=15.22 ; best=2.7110 []
+
+15/12/2026 11:56:05/:epoque 25 / 49 ; i : 646686 / 1437095 ; lr=0.0007442214 perte train=2.3118 val=2.7240 perplexite val=15.24 ; best=2.7110 []
+
+15/12/2026 11:56:31/:epoque 25 / 49 ; i : 718540 / 1437095 ; lr=0.0007419134 perte train=2.3021 val=2.7274 perplexite val=15.29 ; best=2.7110 []
+
+15/12/2026 11:56:56/:epoque 25 / 49 ; i : 790394 / 1437095 ; lr=0.0007396056 perte train=2.3035 val=2.7243 perplexite val=15.25 ; best=2.7110 []
+
+15/12/2026 11:57:21/:epoque 25 / 49 ; i : 862248 / 1437095 ; lr=0.0007372979 perte train=2.3091 val=2.7233 perplexite val=15.23 ; best=2.7110 [plateau -> lr reduit]
+
+15/12/2026 11:57:47/:epoque 25 / 49 ; i : 934102 / 1437095 ; lr=0.0007349907 perte train=2.3076 val=2.7220 perplexite val=15.21 ; best=2.7110 []
+
+15/12/2026 11:58:12/:epoque 25 / 49 ; i : 1005956 / 1437095 ; lr=0.0007326839 perte train=2.3230 val=2.7217 perplexite val=15.21 ; best=2.7110 []
+
+15/12/2026 11:58:41/:epoque 25 / 49 ; i : 1077810 / 1437095 ; lr=0.0007303772 perte train=2.3158 val=2.7198 perplexite val=15.18 ; best=2.7110 []
+
+15/12/2026 11:59:10/:epoque 25 / 49 ; i : 1149664 / 1437095 ; lr=0.0007280707 perte train=2.3255 val=2.7127 perplexite val=15.07 ; best=2.7110 []
+
+15/12/2026 11:59:42/:epoque 25 / 49 ; i : 1221518 / 1437095 ; lr=0.0007257648 perte train=2.3285 val=2.7137 perplexite val=15.09 ; best=2.7110 []
+
+15/12/2026 12:00:09/:epoque 25 / 49 ; i : 1293372 / 1437095 ; lr=0.0007234594 perte train=2.3344 val=2.7145 perplexite val=15.10 ; best=2.7110 []
+
+15/12/2026 12:00:41/:epoque 25 / 49 ; i : 1365226 / 1437095 ; lr=0.0007211542 perte train=2.3206 val=2.7118 perplexite val=15.06 ; best=2.7110 []
+
+15/12/2026 12:01:19/:epoque 25 / 49 ; i : 1437080 / 1437095 ; lr=0.0007188494 perte train=2.3501 val=2.7165 perplexite val=15.13 ; best=2.7110 [plateau -> lr reduit]
+
+15/12/2026 12:01:23/:epoque 25 / 49 ; i : 1437095 / 1437095 ; lr=0.0007188490 perte train=2.9624 val=2.7161 perplexite val=15.12 ; best=2.7110 []
+
+15/12/2026 12:01:23/:précautions qu'on eût prises, le destinée qui se prenait qu'on fûser leurs bien qu'on voit cru jour de toutes les
+souvent. Il lui semblait que j'ai vu cautre; je vais démême:
+
+
+15/12/2026 12:01:52/:epoque 26 / 49 ; i : 71854 / 1437095 ; lr=0.0007165447 perte train=2.2014 val=2.7185 perplexite val=15.16 ; best=2.7110 []
+
+15/12/2026 12:02:17/:epoque 26 / 49 ; i : 143708 / 1437095 ; lr=0.0007142409 perte train=2.2196 val=2.7195 perplexite val=15.17 ; best=2.7110 []
+
+15/12/2026 12:02:42/:epoque 26 / 49 ; i : 215562 / 1437095 ; lr=0.0007119377 perte train=2.2393 val=2.7278 perplexite val=15.30 ; best=2.7110 []
+
+15/12/2026 12:03:11/:epoque 26 / 49 ; i : 287416 / 1437095 ; lr=0.0007096349 perte train=2.2328 val=2.7266 perplexite val=15.28 ; best=2.7110 []
+
+15/12/2026 12:03:38/:epoque 26 / 49 ; i : 359270 / 1437095 ; lr=0.0007073327 perte train=2.2457 val=2.7346 perplexite val=15.40 ; best=2.7110 []
+
+15/12/2026 12:04:17/:epoque 26 / 49 ; i : 431124 / 1437095 ; lr=0.0007050311 perte train=2.2456 val=2.7408 perplexite val=15.50 ; best=2.7110 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+15/12/2026 12:04:48/:epoque 26 / 49 ; i : 502978 / 1437095 ; lr=0.0007027300 perte train=2.2606 val=2.7115 perplexite val=15.05 ; best=2.7110 []
+
+15/12/2026 12:05:23/:epoque 26 / 49 ; i : 574832 / 1437095 ; lr=0.0007004295 perte train=2.2653 val=2.7115 perplexite val=15.05 ; best=2.7110 []
+
+15/12/2026 12:05:48/:epoque 26 / 49 ; i : 646686 / 1437095 ; lr=0.0006981298 perte train=2.2734 val=2.7173 perplexite val=15.14 ; best=2.7110 []
+
+15/12/2026 12:06:21/:epoque 26 / 49 ; i : 718540 / 1437095 ; lr=0.0006958306 perte train=2.2791 val=2.7196 perplexite val=15.17 ; best=2.7110 []
+
+15/12/2026 12:06:51/:epoque 26 / 49 ; i : 790394 / 1437095 ; lr=0.0006935322 perte train=2.2925 val=2.7157 perplexite val=15.12 ; best=2.7110 []
+
+15/12/2026 12:07:17/:epoque 26 / 49 ; i : 862248 / 1437095 ; lr=0.0006912344 perte train=2.2866 val=2.7131 perplexite val=15.08 ; best=2.7110 []
+
+15/12/2026 12:07:43/:epoque 26 / 49 ; i : 934102 / 1437095 ; lr=0.0006889374 perte train=2.2922 val=2.7099 perplexite val=15.03 ; best=2.7099 [NOUVEAU MEILLEUR -> best.txt]
+
+15/12/2026 12:08:08/:epoque 26 / 49 ; i : 1005956 / 1437095 ; lr=0.0006866411 perte train=2.3156 val=2.7166 perplexite val=15.13 ; best=2.7099 []
+
+15/12/2026 12:08:36/:epoque 26 / 49 ; i : 1077810 / 1437095 ; lr=0.0006843457 perte train=2.3071 val=2.7163 perplexite val=15.12 ; best=2.7099 []
+
+15/12/2026 12:09:08/:epoque 26 / 49 ; i : 1149664 / 1437095 ; lr=0.0006820510 perte train=2.3099 val=2.7143 perplexite val=15.09 ; best=2.7099 []
+
+15/12/2026 12:09:36/:epoque 26 / 49 ; i : 1221518 / 1437095 ; lr=0.0006797570 perte train=2.3119 val=2.7114 perplexite val=15.05 ; best=2.7099 []
+
+15/12/2026 12:10:18/:epoque 26 / 49 ; i : 1293372 / 1437095 ; lr=0.0006774640 perte train=2.3246 val=2.7077 perplexite val=15.00 ; best=2.7077 [NOUVEAU MEILLEUR -> best.txt]
+
+15/12/2026 12:11:07/:epoque 26 / 49 ; i : 1365226 / 1437095 ; lr=0.0006751718 perte train=2.3246 val=2.7081 perplexite val=15.00 ; best=2.7077 []
+
+15/12/2026 12:11:44/:epoque 26 / 49 ; i : 1437080 / 1437095 ; lr=0.0006728805 perte train=2.3332 val=2.7059 perplexite val=14.97 ; best=2.7059 [NOUVEAU MEILLEUR -> best.txt]
+
+15/12/2026 12:11:46/:epoque 26 / 49 ; i : 1437095 / 1437095 ; lr=0.0006728800 perte train=1.9859 val=2.7061 perplexite val=14.97 ; best=2.7059 []
+
+15/12/2026 12:11:46/:précautions qu'on eût prises, et le cul-le-champ
+d'argent. Sans l'esprit soulir de l'Argendre.
+
+
+15/12/2026 12:12:18/:epoque 27 / 49 ; i : 71854 / 1437095 ; lr=0.0006705897 perte train=2.2121 val=2.7120 perplexite val=15.06 ; best=2.7059 []
+
+15/12/2026 12:12:45/:epoque 27 / 49 ; i : 143708 / 1437095 ; lr=0.0006683002 perte train=2.2482 val=2.7101 perplexite val=15.03 ; best=2.7059 []
+
+15/12/2026 12:13:15/:epoque 27 / 49 ; i : 215562 / 1437095 ; lr=0.0006660117 perte train=2.2463 val=2.7153 perplexite val=15.11 ; best=2.7059 []
+
+15/12/2026 12:13:43/:epoque 27 / 49 ; i : 287416 / 1437095 ; lr=0.0006637241 perte train=2.2648 val=2.7176 perplexite val=15.14 ; best=2.7059 []
+
+15/12/2026 12:14:09/:epoque 27 / 49 ; i : 359270 / 1437095 ; lr=0.0006614377 perte train=2.2749 val=2.7170 perplexite val=15.14 ; best=2.7059 []
+
+15/12/2026 12:14:34/:epoque 27 / 49 ; i : 431124 / 1437095 ; lr=0.0006591522 perte train=2.2723 val=2.7166 perplexite val=15.13 ; best=2.7059 []
+
+15/12/2026 12:15:03/:epoque 27 / 49 ; i : 502978 / 1437095 ; lr=0.0006568677 perte train=2.2788 val=2.7110 perplexite val=15.04 ; best=2.7059 [plateau -> lr reduit]
+
+15/12/2026 12:15:33/:epoque 27 / 49 ; i : 574832 / 1437095 ; lr=0.0006545844 perte train=2.2786 val=2.7186 perplexite val=15.16 ; best=2.7059 []
+
+15/12/2026 12:16:05/:epoque 27 / 49 ; i : 646686 / 1437095 ; lr=0.0006523022 perte train=2.2878 val=2.7197 perplexite val=15.18 ; best=2.7059 []
+
+15/12/2026 12:16:53/:epoque 27 / 49 ; i : 718540 / 1437095 ; lr=0.0006500210 perte train=2.2902 val=2.7156 perplexite val=15.11 ; best=2.7059 []
+
+15/12/2026 12:17:19/:epoque 27 / 49 ; i : 790394 / 1437095 ; lr=0.0006477407 perte train=2.2860 val=2.7103 perplexite val=15.03 ; best=2.7059 []
+
+15/12/2026 12:17:48/:epoque 27 / 49 ; i : 862248 / 1437095 ; lr=0.0006454620 perte train=2.3012 val=2.7195 perplexite val=15.17 ; best=2.7059 []
+
+15/12/2026 12:18:17/:epoque 27 / 49 ; i : 934102 / 1437095 ; lr=0.0006431844 perte train=2.3020 val=2.7148 perplexite val=15.10 ; best=2.7059 []
+
+15/12/2026 12:18:53/:epoque 27 / 49 ; i : 1005956 / 1437095 ; lr=0.0006409077 perte train=2.3055 val=2.7172 perplexite val=15.14 ; best=2.7059 []
+
+15/12/2026 12:19:32/:epoque 27 / 49 ; i : 1077810 / 1437095 ; lr=0.0006386323 perte train=2.3189 val=2.7108 perplexite val=15.04 ; best=2.7059 [plateau -> lr reduit]
+
+15/12/2026 12:20:04/:epoque 27 / 49 ; i : 1149664 / 1437095 ; lr=0.0006363585 perte train=2.3177 val=2.7161 perplexite val=15.12 ; best=2.7059 []
+
+15/12/2026 12:20:34/:epoque 27 / 49 ; i : 1221518 / 1437095 ; lr=0.0006340857 perte train=2.3184 val=2.7122 perplexite val=15.06 ; best=2.7059 []
+
+15/12/2026 12:21:15/:epoque 27 / 49 ; i : 1293372 / 1437095 ; lr=0.0006318142 perte train=2.3202 val=2.7075 perplexite val=14.99 ; best=2.7059 []
+
+15/12/2026 12:21:51/:epoque 27 / 49 ; i : 1365226 / 1437095 ; lr=0.0006295440 perte train=2.3257 val=2.7062 perplexite val=14.97 ; best=2.7059 []
+
+15/12/2026 12:22:21/:epoque 27 / 49 ; i : 1437080 / 1437095 ; lr=0.0006272751 perte train=2.3030 val=2.7083 perplexite val=15.00 ; best=2.7059 []
+
+15/12/2026 12:22:24/:epoque 27 / 49 ; i : 1437095 / 1437095 ; lr=0.0006272747 perte train=1.7853 val=2.7079 perplexite val=15.00 ; best=2.7059 []
+
+15/12/2026 12:22:24/:précautions qu'on eût prises, des
+ténerces depuis voix
+minute aux petits que devint plus boige courte, même temps que l'évêque de peine en ces baron,
+les buves et de bois, à tous les soits, et l'on écrit de travail qui donnait la formidable peu près de la barricade barbuste paraître de Cosette, on ne
+voulu maître et l'instant de déserte, et elle sentait une bégaye d'une voix qui venait de traverser les pensées et qui se croit les brillants, et pourtant, c'est qu'elle prendre à
+la même homme ministre. Aucun bien quanale,
+sans même pas un de ces ses humaines, c'espèce de police d'événements, propos au moins à la destinées de
+15/12/2026 12:22:56/:epoque 28 / 49 ; i : 71854 / 1437095 ; lr=0.0006250073 perte train=2.1986 val=2.7119 perplexite val=15.06 ; best=2.7059 []
+
+15/12/2026 12:23:23/:epoque 28 / 49 ; i : 143708 / 1437095 ; lr=0.0006227411 perte train=2.2197 val=2.7182 perplexite val=15.15 ; best=2.7059 [plateau -> lr reduit]
+
+15/12/2026 12:23:52/:epoque 28 / 49 ; i : 215562 / 1437095 ; lr=0.0006204766 perte train=2.2132 val=2.7197 perplexite val=15.18 ; best=2.7059 []
+
+15/12/2026 12:24:24/:epoque 28 / 49 ; i : 287416 / 1437095 ; lr=0.0006182133 perte train=2.2192 val=2.7133 perplexite val=15.08 ; best=2.7059 []
+
+15/12/2026 12:24:52/:epoque 28 / 49 ; i : 359270 / 1437095 ; lr=0.0006159515 perte train=2.2322 val=2.7200 perplexite val=15.18 ; best=2.7059 []
+
+15/12/2026 12:25:20/:epoque 28 / 49 ; i : 431124 / 1437095 ; lr=0.0006136911 perte train=2.2406 val=2.7232 perplexite val=15.23 ; best=2.7059 []
+
+15/12/2026 12:25:47/:epoque 28 / 49 ; i : 502978 / 1437095 ; lr=0.0006114324 perte train=2.2314 val=2.7215 perplexite val=15.20 ; best=2.7059 []
+
+15/12/2026 12:26:11/:epoque 28 / 49 ; i : 574832 / 1437095 ; lr=0.0006091749 perte train=2.2630 val=2.7186 perplexite val=15.16 ; best=2.7059 []
+
+15/12/2026 12:26:40/:epoque 28 / 49 ; i : 646686 / 1437095 ; lr=0.0006069193 perte train=2.2608 val=2.7147 perplexite val=15.10 ; best=2.7059 []
+
+15/12/2026 12:27:04/:epoque 28 / 49 ; i : 718540 / 1437095 ; lr=0.0006046650 perte train=2.2716 val=2.7212 perplexite val=15.20 ; best=2.7059 [plateau -> lr reduit]
+
+15/12/2026 12:27:31/:epoque 28 / 49 ; i : 790394 / 1437095 ; lr=0.0006024123 perte train=2.2801 val=2.7183 perplexite val=15.15 ; best=2.7059 []
+
+15/12/2026 12:27:59/:epoque 28 / 49 ; i : 862248 / 1437095 ; lr=0.0006001613 perte train=2.2719 val=2.7140 perplexite val=15.09 ; best=2.7059 []
+
+15/12/2026 12:28:37/:epoque 28 / 49 ; i : 934102 / 1437095 ; lr=0.0005979119 perte train=2.2790 val=2.7189 perplexite val=15.16 ; best=2.7059 []
+
+15/12/2026 13:05:09/:epoque 28 / 49 ; i : 1005956 / 1437095 ; lr=0.0005956640 perte train=2.2751 val=2.7183 perplexite val=15.15 ; best=2.7059 []
+
+15/12/2026 13:05:48/:epoque 28 / 49 ; i : 1077810 / 1437095 ; lr=0.0005934181 perte train=2.2887 val=2.7183 perplexite val=15.15 ; best=2.7059 []
+
+15/12/2026 13:06:19/:epoque 28 / 49 ; i : 1149664 / 1437095 ; lr=0.0005911737 perte train=2.2931 val=2.7145 perplexite val=15.10 ; best=2.7059 []
+
+15/12/2026 13:07:02/:epoque 28 / 49 ; i : 1221518 / 1437095 ; lr=0.0005889310 perte train=2.2849 val=2.7059 perplexite val=14.97 ; best=2.7059 []
+
+15/12/2026 13:07:41/:epoque 28 / 49 ; i : 1293372 / 1437095 ; lr=0.0005866900 perte train=2.2880 val=2.7083 perplexite val=15.00 ; best=2.7059 [plateau -> lr reduit]
+
+15/12/2026 13:08:17/:epoque 28 / 49 ; i : 1365226 / 1437095 ; lr=0.0005844508 perte train=2.2933 val=2.7140 perplexite val=15.09 ; best=2.7059 []
+
+15/12/2026 13:08:51/:epoque 28 / 49 ; i : 1437080 / 1437095 ; lr=0.0005822135 perte train=2.2926 val=2.7126 perplexite val=15.07 ; best=2.7059 []
+
+15/12/2026 13:08:53/:epoque 28 / 49 ; i : 1437095 / 1437095 ; lr=0.0005822130 perte train=2.0183 val=2.7126 perplexite val=15.07 ; best=2.7059 []
+
+15/12/2026 13:08:53/:précautions qu'on eût prises, si c'est ce qui se présent, le ciel. À l'admirable chose rouvert, la
+cardailli au roi, et méprisé de notre cinquante-Saint-Jacque,
+entrer sommerie en sortit de vérités; des branches était mois de Restauras, il obéissait-ils au moins
+d'amour, à femme._
+          _Thénardier_, absule_, et _casquet_. __O jusqu'à son tachine, croquant d'une grosse d'une borne et
+d'une écréature des cuirassiers, il avait deviné et ces hommes
+maisons et chaque nous
+l'herbe gaillons nous m'avaient pris à part du groupe.
+
+
+15/12/2026 13:09:31/:epoque 29 / 49 ; i : 71854 / 1437095 ; lr=0.0005799773 perte train=2.1724 val=2.7234 perplexite val=15.23 ; best=2.7059 []
+
+15/12/2026 13:10:07/:epoque 29 / 49 ; i : 143708 / 1437095 ; lr=0.0005777434 perte train=2.1897 val=2.7189 perplexite val=15.16 ; best=2.7059 []
+
+15/12/2026 13:10:53/:epoque 29 / 49 ; i : 215562 / 1437095 ; lr=0.0005755116 perte train=2.1879 val=2.7214 perplexite val=15.20 ; best=2.7059 []
+
+15/12/2026 13:11:29/:epoque 29 / 49 ; i : 287416 / 1437095 ; lr=0.0005732817 perte train=2.1978 val=2.7268 perplexite val=15.28 ; best=2.7059 []
+
+15/12/2026 13:11:56/:epoque 29 / 49 ; i : 359270 / 1437095 ; lr=0.0005710534 perte train=2.2096 val=2.7254 perplexite val=15.26 ; best=2.7059 [plateau -> lr reduit]
+
+15/12/2026 13:12:21/:epoque 29 / 49 ; i : 431124 / 1437095 ; lr=0.0005688271 perte train=2.2170 val=2.7254 perplexite val=15.26 ; best=2.7059 []
+
+15/12/2026 13:12:47/:epoque 29 / 49 ; i : 502978 / 1437095 ; lr=0.0005666029 perte train=2.2245 val=2.7264 perplexite val=15.28 ; best=2.7059 []
+
+15/12/2026 13:13:18/:epoque 29 / 49 ; i : 574832 / 1437095 ; lr=0.0005643805 perte train=2.2227 val=2.7304 perplexite val=15.34 ; best=2.7059 []
+
+15/12/2026 13:13:56/:epoque 29 / 49 ; i : 646686 / 1437095 ; lr=0.0005621601 perte train=2.2385 val=2.7281 perplexite val=15.30 ; best=2.7059 []
+
+15/12/2026 13:14:31/:epoque 29 / 49 ; i : 718540 / 1437095 ; lr=0.0005599416 perte train=2.2518 val=2.7266 perplexite val=15.28 ; best=2.7059 []
+
+15/12/2026 13:15:11/:epoque 29 / 49 ; i : 790394 / 1437095 ; lr=0.0005577253 perte train=2.2443 val=2.7224 perplexite val=15.22 ; best=2.7059 []
+
+15/12/2026 13:15:39/:epoque 29 / 49 ; i : 862248 / 1437095 ; lr=0.0005555112 perte train=2.2324 val=2.7258 perplexite val=15.27 ; best=2.7059 []
+
+15/12/2026 13:16:12/:epoque 29 / 49 ; i : 934102 / 1437095 ; lr=0.0005532989 perte train=2.2630 val=2.7251 perplexite val=15.26 ; best=2.7059 [plateau -> lr reduit]
+
+15/12/2026 13:16:40/:epoque 29 / 49 ; i : 1005956 / 1437095 ; lr=0.0005510887 perte train=2.2593 val=2.7257 perplexite val=15.27 ; best=2.7059 []
+
+15/12/2026 13:17:14/:epoque 29 / 49 ; i : 1077810 / 1437095 ; lr=0.0005488807 perte train=2.2603 val=2.7260 perplexite val=15.27 ; best=2.7059 []
+
+15/12/2026 13:17:48/:epoque 29 / 49 ; i : 1149664 / 1437095 ; lr=0.0005466749 perte train=2.2660 val=2.7207 perplexite val=15.19 ; best=2.7059 []
+
+15/12/2026 13:18:25/:epoque 29 / 49 ; i : 1221518 / 1437095 ; lr=0.0005444711 perte train=2.2771 val=2.7241 perplexite val=15.24 ; best=2.7059 []
+
+15/12/2026 13:19:01/:epoque 29 / 49 ; i : 1293372 / 1437095 ; lr=0.0005422694 perte train=2.2703 val=2.7226 perplexite val=15.22 ; best=2.7059 []
+
+15/12/2026 13:19:36/:epoque 29 / 49 ; i : 1365226 / 1437095 ; lr=0.0005400701 perte train=2.2668 val=2.7184 perplexite val=15.16 ; best=2.7059 []
+
+15/12/2026 13:20:13/:epoque 29 / 49 ; i : 1437080 / 1437095 ; lr=0.0005378730 perte train=2.2793 val=2.7208 perplexite val=15.19 ; best=2.7059 []
+
+15/12/2026 13:20:15/:epoque 29 / 49 ; i : 1437095 / 1437095 ; lr=0.0005378725 perte train=2.9108 val=2.7207 perplexite val=15.19 ; best=2.7059 [plateau -> lr reduit]
+
+15/12/2026 13:20:15/:précautions qu'on eût prises, maintenant, c'est l'obscurité.
+
+
+15/12/2026 13:20:39/:epoque 30 / 49 ; i : 71854 / 1437095 ; lr=0.0005356775 perte train=2.1621 val=2.7289 perplexite val=15.32 ; best=2.7059 []
+
+15/12/2026 13:21:07/:epoque 30 / 49 ; i : 143708 / 1437095 ; lr=0.0005334849 perte train=2.1594 val=2.7309 perplexite val=15.35 ; best=2.7059 []
+
+15/12/2026 13:21:35/:epoque 30 / 49 ; i : 215562 / 1437095 ; lr=0.0005312946 perte train=2.1830 val=2.7302 perplexite val=15.34 ; best=2.7059 []
+
+15/12/2026 13:22:10/:epoque 30 / 49 ; i : 287416 / 1437095 ; lr=0.0005291066 perte train=2.1902 val=2.7313 perplexite val=15.35 ; best=2.7059 []
+
+15/12/2026 13:23:07/:epoque 30 / 49 ; i : 359270 / 1437095 ; lr=0.0005269207 perte train=2.1981 val=2.7271 perplexite val=15.29 ; best=2.7059 []
+
+15/12/2026 13:23:50/:epoque 30 / 49 ; i : 431124 / 1437095 ; lr=0.0005247375 perte train=2.1953 val=2.7297 perplexite val=15.33 ; best=2.7059 []
+
+15/12/2026 13:24:30/:epoque 30 / 49 ; i : 502978 / 1437095 ; lr=0.0005225564 perte train=2.2112 val=2.7353 perplexite val=15.41 ; best=2.7059 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+15/12/2026 13:25:09/:epoque 30 / 49 ; i : 574832 / 1437095 ; lr=0.0005203778 perte train=2.2200 val=2.7011 perplexite val=14.90 ; best=2.7011 [NOUVEAU MEILLEUR -> best.txt]
+
+15/12/2026 13:25:51/:epoque 30 / 49 ; i : 646686 / 1437095 ; lr=0.0005182016 perte train=2.2146 val=2.6989 perplexite val=14.86 ; best=2.6989 [NOUVEAU MEILLEUR -> best.txt]
+
+15/12/2026 13:26:31/:epoque 30 / 49 ; i : 718540 / 1437095 ; lr=0.0005160279 perte train=2.2289 val=2.7006 perplexite val=14.89 ; best=2.6989 []
+
+15/12/2026 13:27:17/:epoque 30 / 49 ; i : 790394 / 1437095 ; lr=0.0005138565 perte train=2.2376 val=2.7012 perplexite val=14.90 ; best=2.6989 []
+
+15/12/2026 13:32:43/:epoque 30 / 49 ; i : 862248 / 1437095 ; lr=0.0005116877 perte train=2.2293 val=2.7036 perplexite val=14.93 ; best=2.6989 []
+
+15/12/2026 13:33:20/:epoque 30 / 49 ; i : 934102 / 1437095 ; lr=0.0005095213 perte train=2.2396 val=2.7033 perplexite val=14.93 ; best=2.6989 []
+
+15/12/2026 13:33:57/:epoque 30 / 49 ; i : 1005956 / 1437095 ; lr=0.0005073576 perte train=2.2625 val=2.7066 perplexite val=14.98 ; best=2.6989 []
+
+15/12/2026 13:34:31/:epoque 30 / 49 ; i : 1077810 / 1437095 ; lr=0.0005051962 perte train=2.2608 val=2.6994 perplexite val=14.87 ; best=2.6989 []
+
+15/12/2026 13:35:06/:epoque 30 / 49 ; i : 1149664 / 1437095 ; lr=0.0005030376 perte train=2.2677 val=2.7004 perplexite val=14.89 ; best=2.6989 []
+
+15/12/2026 13:55:37/:epoque 30 / 49 ; i : 1221518 / 1437095 ; lr=0.0005008815 perte train=2.2522 val=2.7009 perplexite val=14.89 ; best=2.6989 [plateau -> lr reduit]
+
+15/12/2026 13:56:12/:epoque 30 / 49 ; i : 1293372 / 1437095 ; lr=0.0004987280 perte train=2.2637 val=2.7013 perplexite val=14.90 ; best=2.6989 []
+
+15/12/2026 13:56:51/:epoque 30 / 49 ; i : 1365226 / 1437095 ; lr=0.0004965771 perte train=2.2644 val=2.6969 perplexite val=14.83 ; best=2.6969 [NOUVEAU MEILLEUR -> best.txt]
+
+15/12/2026 13:57:27/:epoque 30 / 49 ; i : 1437080 / 1437095 ; lr=0.0004944289 perte train=2.2628 val=2.7047 perplexite val=14.95 ; best=2.6969 []
+
+15/12/2026 13:57:30/:epoque 30 / 49 ; i : 1437095 / 1437095 ; lr=0.0004944285 perte train=1.4601 val=2.7046 perplexite val=14.95 ; best=2.6969 []
+
+15/12/2026 13:57:30/:précautions qu'on eût prises, et l'amour lui découvert de ces
+remarques femmes s'enfanculier un peu de bourgeois. C'était un petit
+intervalé des arbres de mois de l'intanique. Pour la Antole à l'infini; mais il se
+rentrât pour qu'on se faire simple et à Marasse.
+
+
+15/12/2026 13:58:18/:epoque 31 / 49 ; i : 71854 / 1437095 ; lr=0.0004922829 perte train=2.1867 val=2.6997 perplexite val=14.88 ; best=2.6969 []
+
+15/12/2026 13:58:55/:epoque 31 / 49 ; i : 143708 / 1437095 ; lr=0.0004901400 perte train=2.2146 val=2.7091 perplexite val=15.02 ; best=2.6969 []
+
+15/12/2026 13:59:33/:epoque 31 / 49 ; i : 215562 / 1437095 ; lr=0.0004880000 perte train=2.2103 val=2.7091 perplexite val=15.02 ; best=2.6969 []
+
+15/12/2026 14:00:15/:epoque 31 / 49 ; i : 287416 / 1437095 ; lr=0.0004858625 perte train=2.2087 val=2.7034 perplexite val=14.93 ; best=2.6969 []
+
+15/12/2026 14:00:51/:epoque 31 / 49 ; i : 359270 / 1437095 ; lr=0.0004837278 perte train=2.2241 val=2.7075 perplexite val=14.99 ; best=2.6969 []
+
+15/12/2026 14:01:26/:epoque 31 / 49 ; i : 431124 / 1437095 ; lr=0.0004815959 perte train=2.2314 val=2.7080 perplexite val=15.00 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:02:01/:epoque 31 / 49 ; i : 502978 / 1437095 ; lr=0.0004794670 perte train=2.2298 val=2.7013 perplexite val=14.90 ; best=2.6969 []
+
+15/12/2026 14:02:35/:epoque 31 / 49 ; i : 574832 / 1437095 ; lr=0.0004773406 perte train=2.2453 val=2.7008 perplexite val=14.89 ; best=2.6969 []
+
+15/12/2026 14:03:10/:epoque 31 / 49 ; i : 646686 / 1437095 ; lr=0.0004752170 perte train=2.2576 val=2.7028 perplexite val=14.92 ; best=2.6969 []
+
+15/12/2026 14:03:45/:epoque 31 / 49 ; i : 718540 / 1437095 ; lr=0.0004730965 perte train=2.2332 val=2.7058 perplexite val=14.97 ; best=2.6969 []
+
+15/12/2026 14:04:19/:epoque 31 / 49 ; i : 790394 / 1437095 ; lr=0.0004709789 perte train=2.2559 val=2.7095 perplexite val=15.02 ; best=2.6969 []
+
+15/12/2026 14:04:53/:epoque 31 / 49 ; i : 862248 / 1437095 ; lr=0.0004688640 perte train=2.2561 val=2.7061 perplexite val=14.97 ; best=2.6969 []
+
+15/12/2026 14:05:28/:epoque 31 / 49 ; i : 934102 / 1437095 ; lr=0.0004667521 perte train=2.2492 val=2.7049 perplexite val=14.95 ; best=2.6969 []
+
+15/12/2026 14:06:03/:epoque 31 / 49 ; i : 1005956 / 1437095 ; lr=0.0004646433 perte train=2.2650 val=2.7013 perplexite val=14.90 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:06:38/:epoque 31 / 49 ; i : 1077810 / 1437095 ; lr=0.0004625373 perte train=2.2472 val=2.7042 perplexite val=14.94 ; best=2.6969 []
+
+15/12/2026 14:07:12/:epoque 31 / 49 ; i : 1149664 / 1437095 ; lr=0.0004604343 perte train=2.2743 val=2.7030 perplexite val=14.92 ; best=2.6969 []
+
+15/12/2026 14:07:47/:epoque 31 / 49 ; i : 1221518 / 1437095 ; lr=0.0004583343 perte train=2.2511 val=2.7062 perplexite val=14.97 ; best=2.6969 []
+
+15/12/2026 14:08:21/:epoque 31 / 49 ; i : 1293372 / 1437095 ; lr=0.0004562375 perte train=2.2711 val=2.7003 perplexite val=14.88 ; best=2.6969 []
+
+15/12/2026 14:08:56/:epoque 31 / 49 ; i : 1365226 / 1437095 ; lr=0.0004541437 perte train=2.2712 val=2.6974 perplexite val=14.84 ; best=2.6969 []
+
+15/12/2026 14:09:30/:epoque 31 / 49 ; i : 1437080 / 1437095 ; lr=0.0004520526 perte train=2.2708 val=2.7032 perplexite val=14.93 ; best=2.6969 []
+
+15/12/2026 14:09:33/:epoque 31 / 49 ; i : 1437095 / 1437095 ; lr=0.0004520523 perte train=1.5980 val=2.7035 perplexite val=14.93 ; best=2.6969 []
+
+15/12/2026 14:09:33/:précautions qu'on eût prises, et une
+seul éclaires, des
+farouches, il ne semblait quelques
+farouches humaine avec ce qu'il faut parler.
+
+
+15/12/2026 14:10:07/:epoque 32 / 49 ; i : 71854 / 1437095 ; lr=0.0004499643 perte train=2.1517 val=2.7116 perplexite val=15.05 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:10:41/:epoque 32 / 49 ; i : 143708 / 1437095 ; lr=0.0004478798 perte train=2.1718 val=2.7125 perplexite val=15.07 ; best=2.6969 []
+
+15/12/2026 14:11:18/:epoque 32 / 49 ; i : 215562 / 1437095 ; lr=0.0004457982 perte train=2.1805 val=2.7112 perplexite val=15.05 ; best=2.6969 []
+
+15/12/2026 14:12:54/:epoque 32 / 49 ; i : 287416 / 1437095 ; lr=0.0004437200 perte train=2.1954 val=2.7131 perplexite val=15.08 ; best=2.6969 []
+
+15/12/2026 14:13:28/:epoque 32 / 49 ; i : 359270 / 1437095 ; lr=0.0004416447 perte train=2.2085 val=2.7128 perplexite val=15.07 ; best=2.6969 []
+
+15/12/2026 14:14:01/:epoque 32 / 49 ; i : 431124 / 1437095 ; lr=0.0004395729 perte train=2.2206 val=2.7150 perplexite val=15.10 ; best=2.6969 []
+
+15/12/2026 14:14:36/:epoque 32 / 49 ; i : 502978 / 1437095 ; lr=0.0004375041 perte train=2.2093 val=2.7137 perplexite val=15.08 ; best=2.6969 []
+
+15/12/2026 14:15:10/:epoque 32 / 49 ; i : 574832 / 1437095 ; lr=0.0004354384 perte train=2.2159 val=2.7137 perplexite val=15.08 ; best=2.6969 []
+
+15/12/2026 14:15:45/:epoque 32 / 49 ; i : 646686 / 1437095 ; lr=0.0004333761 perte train=2.2216 val=2.7081 perplexite val=15.00 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:16:18/:epoque 32 / 49 ; i : 718540 / 1437095 ; lr=0.0004313172 perte train=2.2287 val=2.7088 perplexite val=15.01 ; best=2.6969 []
+
+15/12/2026 14:16:52/:epoque 32 / 49 ; i : 790394 / 1437095 ; lr=0.0004292614 perte train=2.2293 val=2.7051 perplexite val=14.96 ; best=2.6969 []
+
+15/12/2026 14:17:26/:epoque 32 / 49 ; i : 862248 / 1437095 ; lr=0.0004272091 perte train=2.2248 val=2.7083 perplexite val=15.00 ; best=2.6969 []
+
+15/12/2026 14:17:59/:epoque 32 / 49 ; i : 934102 / 1437095 ; lr=0.0004251600 perte train=2.2234 val=2.7097 perplexite val=15.02 ; best=2.6969 []
+
+15/12/2026 14:18:33/:epoque 32 / 49 ; i : 1005956 / 1437095 ; lr=0.0004231142 perte train=2.2130 val=2.7051 perplexite val=14.96 ; best=2.6969 []
+
+15/12/2026 14:19:07/:epoque 32 / 49 ; i : 1077810 / 1437095 ; lr=0.0004210718 perte train=2.2340 val=2.7071 perplexite val=14.99 ; best=2.6969 []
+
+15/12/2026 14:19:41/:epoque 32 / 49 ; i : 1149664 / 1437095 ; lr=0.0004190329 perte train=2.2324 val=2.7111 perplexite val=15.05 ; best=2.6969 []
+
+15/12/2026 14:20:14/:epoque 32 / 49 ; i : 1221518 / 1437095 ; lr=0.0004169973 perte train=2.2582 val=2.7043 perplexite val=14.94 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:20:48/:epoque 32 / 49 ; i : 1293372 / 1437095 ; lr=0.0004149654 perte train=2.2465 val=2.7040 perplexite val=14.94 ; best=2.6969 []
+
+15/12/2026 14:21:22/:epoque 32 / 49 ; i : 1365226 / 1437095 ; lr=0.0004129366 perte train=2.2348 val=2.7056 perplexite val=14.96 ; best=2.6969 []
+
+15/12/2026 14:21:56/:epoque 32 / 49 ; i : 1437080 / 1437095 ; lr=0.0004109114 perte train=2.2582 val=2.7060 perplexite val=14.97 ; best=2.6969 []
+
+15/12/2026 14:21:58/:epoque 32 / 49 ; i : 1437095 / 1437095 ; lr=0.0004109109 perte train=2.8544 val=2.7060 perplexite val=14.97 ; best=2.6969 []
+
+15/12/2026 14:21:58/:précautions qu'on eût prises, que nous sommes sans sans grande peint dominé la tête, le
+figurait, éprouvait les morts. Joursque ce nom, que vous appelle des sèche
+
+
+15/12/2026 14:22:32/:epoque 33 / 49 ; i : 71854 / 1437095 ; lr=0.0004088893 perte train=2.1286 val=2.7084 perplexite val=15.01 ; best=2.6969 []
+
+15/12/2026 14:23:06/:epoque 33 / 49 ; i : 143708 / 1437095 ; lr=0.0004068712 perte train=2.1572 val=2.7115 perplexite val=15.05 ; best=2.6969 []
+
+15/12/2026 14:23:39/:epoque 33 / 49 ; i : 215562 / 1437095 ; lr=0.0004048565 perte train=2.1692 val=2.7114 perplexite val=15.05 ; best=2.6969 []
+
+15/12/2026 14:24:13/:epoque 33 / 49 ; i : 287416 / 1437095 ; lr=0.0004028453 perte train=2.1683 val=2.7087 perplexite val=15.01 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:24:46/:epoque 33 / 49 ; i : 359270 / 1437095 ; lr=0.0004008379 perte train=2.1833 val=2.7128 perplexite val=15.07 ; best=2.6969 []
+
+15/12/2026 14:25:20/:epoque 33 / 49 ; i : 431124 / 1437095 ; lr=0.0003988341 perte train=2.1766 val=2.7123 perplexite val=15.06 ; best=2.6969 []
+
+15/12/2026 14:25:54/:epoque 33 / 49 ; i : 502978 / 1437095 ; lr=0.0003968338 perte train=2.1914 val=2.7159 perplexite val=15.12 ; best=2.6969 []
+
+15/12/2026 14:26:28/:epoque 33 / 49 ; i : 574832 / 1437095 ; lr=0.0003948369 perte train=2.2012 val=2.7117 perplexite val=15.06 ; best=2.6969 []
+
+15/12/2026 14:27:01/:epoque 33 / 49 ; i : 646686 / 1437095 ; lr=0.0003928440 perte train=2.1996 val=2.7112 perplexite val=15.05 ; best=2.6969 []
+
+15/12/2026 14:27:35/:epoque 33 / 49 ; i : 718540 / 1437095 ; lr=0.0003908547 perte train=2.2039 val=2.7100 perplexite val=15.03 ; best=2.6969 []
+
+15/12/2026 14:28:09/:epoque 33 / 49 ; i : 790394 / 1437095 ; lr=0.0003888690 perte train=2.2007 val=2.7137 perplexite val=15.09 ; best=2.6969 []
+
+15/12/2026 14:28:42/:epoque 33 / 49 ; i : 862248 / 1437095 ; lr=0.0003868871 perte train=2.2043 val=2.7114 perplexite val=15.05 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:29:16/:epoque 33 / 49 ; i : 934102 / 1437095 ; lr=0.0003849090 perte train=2.2097 val=2.7126 perplexite val=15.07 ; best=2.6969 []
+
+15/12/2026 14:29:49/:epoque 33 / 49 ; i : 1005956 / 1437095 ; lr=0.0003829345 perte train=2.2132 val=2.7153 perplexite val=15.11 ; best=2.6969 []
+
+15/12/2026 14:30:23/:epoque 33 / 49 ; i : 1077810 / 1437095 ; lr=0.0003809637 perte train=2.2165 val=2.7123 perplexite val=15.06 ; best=2.6969 []
+
+15/12/2026 14:30:57/:epoque 33 / 49 ; i : 1149664 / 1437095 ; lr=0.0003789968 perte train=2.2211 val=2.7110 perplexite val=15.04 ; best=2.6969 []
+
+15/12/2026 14:31:31/:epoque 33 / 49 ; i : 1221518 / 1437095 ; lr=0.0003770338 perte train=2.2315 val=2.7136 perplexite val=15.08 ; best=2.6969 []
+
+15/12/2026 14:32:04/:epoque 33 / 49 ; i : 1293372 / 1437095 ; lr=0.0003750747 perte train=2.2135 val=2.7100 perplexite val=15.03 ; best=2.6969 []
+
+15/12/2026 14:32:38/:epoque 33 / 49 ; i : 1365226 / 1437095 ; lr=0.0003731192 perte train=2.2257 val=2.7147 perplexite val=15.10 ; best=2.6969 []
+
+15/12/2026 14:33:12/:epoque 33 / 49 ; i : 1437080 / 1437095 ; lr=0.0003711676 perte train=2.2316 val=2.7115 perplexite val=15.05 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:33:14/:epoque 33 / 49 ; i : 1437095 / 1437095 ; lr=0.0003711673 perte train=1.7463 val=2.7114 perplexite val=15.05 ; best=2.6969 []
+
+15/12/2026 14:33:14/:précautions qu'on eût prises, un cul-de-sac Genrossissantes, la clarté, quand la paix au mur du père et
+multives sur un temps des pavés qui ont de ce qu'ils du vénéral épuisées qui ne serait plus là, il la constive et beaucoup de banc de long du caracter
+la fenêtre du côté, c'était un peu de femme qui est quelque chose d'une ineffabe qu'un mette. On soulez
+plus d'hiver.
+
+
+15/12/2026 14:33:48/:epoque 34 / 49 ; i : 71854 / 1437095 ; lr=0.0003692197 perte train=2.1228 val=2.7153 perplexite val=15.11 ; best=2.6969 []
+
+15/12/2026 14:34:21/:epoque 34 / 49 ; i : 143708 / 1437095 ; lr=0.0003672759 perte train=2.1408 val=2.7167 perplexite val=15.13 ; best=2.6969 []
+
+15/12/2026 14:34:56/:epoque 34 / 49 ; i : 215562 / 1437095 ; lr=0.0003653360 perte train=2.1460 val=2.7187 perplexite val=15.16 ; best=2.6969 []
+
+15/12/2026 14:35:30/:epoque 34 / 49 ; i : 287416 / 1437095 ; lr=0.0003634002 perte train=2.1540 val=2.7181 perplexite val=15.15 ; best=2.6969 []
+
+15/12/2026 14:36:03/:epoque 34 / 49 ; i : 359270 / 1437095 ; lr=0.0003614683 perte train=2.1509 val=2.7205 perplexite val=15.19 ; best=2.6969 []
+
+15/12/2026 14:36:37/:epoque 34 / 49 ; i : 431124 / 1437095 ; lr=0.0003595404 perte train=2.1657 val=2.7190 perplexite val=15.17 ; best=2.6969 []
+
+15/12/2026 14:37:11/:epoque 34 / 49 ; i : 502978 / 1437095 ; lr=0.0003576165 perte train=2.1649 val=2.7219 perplexite val=15.21 ; best=2.6969 [plateau -> lr reduit]
+
+15/12/2026 14:37:44/:epoque 34 / 49 ; i : 574832 / 1437095 ; lr=0.0003556965 perte train=2.1769 val=2.7226 perplexite val=15.22 ; best=2.6969 []
+
+15/12/2026 14:38:18/:epoque 34 / 49 ; i : 646686 / 1437095 ; lr=0.0003537806 perte train=2.1853 val=2.7238 perplexite val=15.24 ; best=2.6969 []
+
+15/12/2026 14:38:52/:epoque 34 / 49 ; i : 718540 / 1437095 ; lr=0.0003518689 perte train=2.1891 val=2.7232 perplexite val=15.23 ; best=2.6969 []
+
+15/12/2026 14:39:30/:epoque 34 / 49 ; i : 790394 / 1437095 ; lr=0.0003499611 perte train=2.1805 val=2.7211 perplexite val=15.20 ; best=2.6969 []
+
+15/12/2026 14:40:12/:epoque 34 / 49 ; i : 862248 / 1437095 ; lr=0.0003480576 perte train=2.2012 val=2.7223 perplexite val=15.21 ; best=2.6969 []
+
+15/12/2026 15:57:25/:epoque 34 / 49 ; i : 934102 / 1437095 ; lr=0.0003461580 perte train=2.1861 val=2.7223 perplexite val=15.21 ; best=2.6969 []
+
+15/12/2026 15:58:06/:epoque 34 / 49 ; i : 1005956 / 1437095 ; lr=0.0003442625 perte train=2.1918 val=2.7256 perplexite val=15.27 ; best=2.6969 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+15/12/2026 15:58:42/:epoque 34 / 49 ; i : 1077810 / 1437095 ; lr=0.0003423713 perte train=2.1922 val=2.6895 perplexite val=14.72 ; best=2.6895 [NOUVEAU MEILLEUR -> best.txt]
+
+15/12/2026 15:59:31/:epoque 34 / 49 ; i : 1149664 / 1437095 ; lr=0.0003404843 perte train=2.1875 val=2.6910 perplexite val=14.75 ; best=2.6895 []
+
+15/12/2026 16:00:10/:epoque 34 / 49 ; i : 1221518 / 1437095 ; lr=0.0003386014 perte train=2.2006 val=2.6861 perplexite val=14.67 ; best=2.6861 [NOUVEAU MEILLEUR -> best.txt]
+
+15/12/2026 16:01:00/:epoque 34 / 49 ; i : 1293372 / 1437095 ; lr=0.0003367229 perte train=2.1952 val=2.6898 perplexite val=14.73 ; best=2.6861 []
+
+15/12/2026 16:01:50/:epoque 34 / 49 ; i : 1365226 / 1437095 ; lr=0.0003348484 perte train=2.2016 val=2.6909 perplexite val=14.74 ; best=2.6861 []
+
+15/12/2026 16:02:31/:epoque 34 / 49 ; i : 1437080 / 1437095 ; lr=0.0003329783 perte train=2.1955 val=2.6912 perplexite val=14.75 ; best=2.6861 []
+
+15/12/2026 16:02:36/:epoque 34 / 49 ; i : 1437095 / 1437095 ; lr=0.0003329779 perte train=2.7428 val=2.6909 perplexite val=14.75 ; best=2.6861 []
+
+15/12/2026 16:02:36/:précautions qu'on eût prises, dans les étudiants par les époqués dans le tyran, la bataille.
+
+
+15/12/2026 16:03:23/:epoque 35 / 49 ; i : 71854 / 1437095 ; lr=0.0003311120 perte train=2.1719 val=2.6951 perplexite val=14.81 ; best=2.6861 []
+
+15/12/2026 16:04:01/:epoque 35 / 49 ; i : 143708 / 1437095 ; lr=0.0003292502 perte train=2.1825 val=2.6920 perplexite val=14.76 ; best=2.6861 []
+
+15/12/2026 16:04:47/:epoque 35 / 49 ; i : 215562 / 1437095 ; lr=0.0003273928 perte train=2.1968 val=2.6956 perplexite val=14.81 ; best=2.6861 []
+
+15/12/2026 16:05:30/:epoque 35 / 49 ; i : 287416 / 1437095 ; lr=0.0003255398 perte train=2.1948 val=2.6936 perplexite val=14.78 ; best=2.6861 [plateau -> lr reduit]
+
+15/12/2026 16:06:10/:epoque 35 / 49 ; i : 359270 / 1437095 ; lr=0.0003236913 perte train=2.1965 val=2.6943 perplexite val=14.79 ; best=2.6861 []
+
+15/12/2026 16:06:46/:epoque 35 / 49 ; i : 431124 / 1437095 ; lr=0.0003218469 perte train=2.2003 val=2.6972 perplexite val=14.84 ; best=2.6861 []
+
+15/12/2026 16:07:22/:epoque 35 / 49 ; i : 502978 / 1437095 ; lr=0.0003200069 perte train=2.1772 val=2.6997 perplexite val=14.88 ; best=2.6861 []
+
+15/12/2026 16:08:04/:epoque 35 / 49 ; i : 574832 / 1437095 ; lr=0.0003181713 perte train=2.2155 val=2.6988 perplexite val=14.86 ; best=2.6861 []
+
+15/12/2026 16:08:43/:epoque 35 / 49 ; i : 646686 / 1437095 ; lr=0.0003163402 perte train=2.2066 val=2.6961 perplexite val=14.82 ; best=2.6861 []
+
+15/12/2026 16:39:18/:epoque 35 / 49 ; i : 718540 / 1437095 ; lr=0.0003145135 perte train=2.2143 val=2.6938 perplexite val=14.79 ; best=2.6861 []
+
+15/12/2026 16:39:59/:epoque 35 / 49 ; i : 790394 / 1437095 ; lr=0.0003126911 perte train=2.2002 val=2.6968 perplexite val=14.83 ; best=2.6861 []
+
+15/12/2026 16:40:38/:epoque 35 / 49 ; i : 862248 / 1437095 ; lr=0.0003108734 perte train=2.2163 val=2.6994 perplexite val=14.87 ; best=2.6861 [plateau -> lr reduit]
+
+15/12/2026 16:41:19/:epoque 35 / 49 ; i : 934102 / 1437095 ; lr=0.0003090602 perte train=2.2196 val=2.6924 perplexite val=14.77 ; best=2.6861 []
+
+15/12/2026 16:42:04/:epoque 35 / 49 ; i : 1005956 / 1437095 ; lr=0.0003072513 perte train=2.2307 val=2.6946 perplexite val=14.80 ; best=2.6861 []
+
+15/12/2026 16:42:50/:epoque 35 / 49 ; i : 1077810 / 1437095 ; lr=0.0003054468 perte train=2.2347 val=2.6935 perplexite val=14.78 ; best=2.6861 []
+
+15/12/2026 16:43:32/:epoque 35 / 49 ; i : 1149664 / 1437095 ; lr=0.0003036471 perte train=2.2346 val=2.6929 perplexite val=14.77 ; best=2.6861 []
+
+15/12/2026 16:44:16/:epoque 35 / 49 ; i : 1221518 / 1437095 ; lr=0.0003018519 perte train=2.2189 val=2.6933 perplexite val=14.78 ; best=2.6861 []
+
+15/12/2026 16:44:58/:epoque 35 / 49 ; i : 1293372 / 1437095 ; lr=0.0003000613 perte train=2.2212 val=2.6896 perplexite val=14.73 ; best=2.6861 []
+
+15/12/2026 16:45:34/:epoque 35 / 49 ; i : 1365226 / 1437095 ; lr=0.0002982751 perte train=2.2308 val=2.6886 perplexite val=14.71 ; best=2.6861 []
+
+15/12/2026 16:46:15/:epoque 35 / 49 ; i : 1437080 / 1437095 ; lr=0.0002964938 perte train=2.2165 val=2.6898 perplexite val=14.73 ; best=2.6861 [plateau -> lr reduit]
+
+15/12/2026 16:46:18/:epoque 35 / 49 ; i : 1437095 / 1437095 ; lr=0.0002964934 perte train=1.2427 val=2.6898 perplexite val=14.73 ; best=2.6861 []
+
+15/12/2026 16:46:18/:précautions qu'on eût prises, ce beau courage, quelque chose qui faisait été de son enfant, et d'une
+criste menait à rien de tout près de la chance et les fournières feuilles, et qualise à Wellington de l'Écollotte du dhuit ans,
+qui, en Français, la petite venait de Digne et que les jeunes filles, revenaient de détails, il ne
+soixante ansar n'a faite des moyen à peine purier
+
+
+15/12/2026 16:46:56/:epoque 36 / 49 ; i : 71854 / 1437095 ; lr=0.0002947166 perte train=2.1455 val=2.6921 perplexite val=14.76 ; best=2.6861 []
+
+15/12/2026 16:47:33/:epoque 36 / 49 ; i : 143708 / 1437095 ; lr=0.0002929443 perte train=2.1537 val=2.6922 perplexite val=14.76 ; best=2.6861 []
+
+15/12/2026 16:48:07/:epoque 36 / 49 ; i : 215562 / 1437095 ; lr=0.0002911768 perte train=2.1534 val=2.6943 perplexite val=14.80 ; best=2.6861 []
+
+15/12/2026 16:48:44/:epoque 36 / 49 ; i : 287416 / 1437095 ; lr=0.0002894139 perte train=2.1728 val=2.6945 perplexite val=14.80 ; best=2.6861 []
+
+15/12/2026 16:49:18/:epoque 36 / 49 ; i : 359270 / 1437095 ; lr=0.0002876558 perte train=2.1683 val=2.6959 perplexite val=14.82 ; best=2.6861 []
+
+15/12/2026 16:49:53/:epoque 36 / 49 ; i : 431124 / 1437095 ; lr=0.0002859024 perte train=2.1771 val=2.6980 perplexite val=14.85 ; best=2.6861 []
+
+15/12/2026 16:50:28/:epoque 36 / 49 ; i : 502978 / 1437095 ; lr=0.0002841537 perte train=2.1725 val=2.6974 perplexite val=14.84 ; best=2.6861 [plateau -> lr reduit]
+
+15/12/2026 16:51:10/:epoque 36 / 49 ; i : 574832 / 1437095 ; lr=0.0002824096 perte train=2.1750 val=2.6968 perplexite val=14.83 ; best=2.6861 []
+
+15/12/2026 16:51:47/:epoque 36 / 49 ; i : 646686 / 1437095 ; lr=0.0002806704 perte train=2.1865 val=2.6990 perplexite val=14.86 ; best=2.6861 []
+
+15/12/2026 16:52:26/:epoque 36 / 49 ; i : 718540 / 1437095 ; lr=0.0002789359 perte train=2.1908 val=2.6953 perplexite val=14.81 ; best=2.6861 []
+
+15/12/2026 16:53:05/:epoque 36 / 49 ; i : 790394 / 1437095 ; lr=0.0002772064 perte train=2.1997 val=2.6950 perplexite val=14.81 ; best=2.6861 []
+
+15/12/2026 16:53:43/:epoque 36 / 49 ; i : 862248 / 1437095 ; lr=0.0002754815 perte train=2.1931 val=2.6958 perplexite val=14.82 ; best=2.6861 []
+
+15/12/2026 16:54:24/:epoque 36 / 49 ; i : 934102 / 1437095 ; lr=0.0002737615 perte train=2.2023 val=2.6974 perplexite val=14.84 ; best=2.6861 []
+
+15/12/2026 16:55:01/:epoque 36 / 49 ; i : 1005956 / 1437095 ; lr=0.0002720464 perte train=2.2055 val=2.6971 perplexite val=14.84 ; best=2.6861 []
+
+15/12/2026 16:55:43/:epoque 36 / 49 ; i : 1077810 / 1437095 ; lr=0.0002703361 perte train=2.1966 val=2.6989 perplexite val=14.86 ; best=2.6861 [plateau -> lr reduit]
+
+15/12/2026 16:56:24/:epoque 36 / 49 ; i : 1149664 / 1437095 ; lr=0.0002686306 perte train=2.2012 val=2.6977 perplexite val=14.85 ; best=2.6861 []
+
+15/12/2026 16:57:10/:epoque 36 / 49 ; i : 1221518 / 1437095 ; lr=0.0002669302 perte train=2.2068 val=2.6975 perplexite val=14.84 ; best=2.6861 []
+
+15/12/2026 16:57:51/:epoque 36 / 49 ; i : 1293372 / 1437095 ; lr=0.0002652345 perte train=2.2055 val=2.6953 perplexite val=14.81 ; best=2.6861 []
+
+15/12/2026 16:58:33/:epoque 36 / 49 ; i : 1365226 / 1437095 ; lr=0.0002635440 perte train=2.2059 val=2.6942 perplexite val=14.79 ; best=2.6861 []
+
+15/12/2026 16:59:11/:epoque 36 / 49 ; i : 1437080 / 1437095 ; lr=0.0002618583 perte train=2.2142 val=2.6924 perplexite val=14.77 ; best=2.6861 []
+
+15/12/2026 16:59:15/:epoque 36 / 49 ; i : 1437095 / 1437095 ; lr=0.0002618578 perte train=2.5849 val=2.6924 perplexite val=14.77 ; best=2.6861 []
+
+15/12/2026 16:59:15/:précautions qu'on eût prises, la santence de galayer parisienne,
+l'arrêta)es; le remplit jour du regarder
+bruit à Montparnasse:
+
+
+15/12/2026 16:59:56/:epoque 37 / 49 ; i : 71854 / 1437095 ; lr=0.0002601771 perte train=2.1384 val=2.6953 perplexite val=14.81 ; best=2.6861 []
+
+15/12/2026 17:00:32/:epoque 37 / 49 ; i : 143708 / 1437095 ; lr=0.0002585014 perte train=2.1470 val=2.6981 perplexite val=14.85 ; best=2.6861 [plateau -> lr reduit]
+
+15/12/2026 17:01:18/:epoque 37 / 49 ; i : 215562 / 1437095 ; lr=0.0002568305 perte train=2.1390 val=2.6994 perplexite val=14.87 ; best=2.6861 []
+
+15/12/2026 17:01:56/:epoque 37 / 49 ; i : 287416 / 1437095 ; lr=0.0002551648 perte train=2.1524 val=2.6983 perplexite val=14.86 ; best=2.6861 []
+
+15/12/2026 18:25:17/:epoque 37 / 49 ; i : 359270 / 1437095 ; lr=0.0002535041 perte train=2.1542 val=2.7007 perplexite val=14.89 ; best=2.6861 []
+
+15/12/2026 18:25:54/:epoque 37 / 49 ; i : 431124 / 1437095 ; lr=0.0002518485 perte train=2.1584 val=2.7014 perplexite val=14.90 ; best=2.6861 []
+
+15/12/2026 18:26:31/:epoque 37 / 49 ; i : 502978 / 1437095 ; lr=0.0002501979 perte train=2.1518 val=2.7011 perplexite val=14.90 ; best=2.6861 []
+
+15/12/2026 18:27:09/:epoque 37 / 49 ; i : 574832 / 1437095 ; lr=0.0002485524 perte train=2.1707 val=2.7027 perplexite val=14.92 ; best=2.6861 []
+
+15/12/2026 18:27:47/:epoque 37 / 49 ; i : 646686 / 1437095 ; lr=0.0002469118 perte train=2.1637 val=2.7033 perplexite val=14.93 ; best=2.6861 []
+
+15/12/2026 18:28:25/:epoque 37 / 49 ; i : 718540 / 1437095 ; lr=0.0002452766 perte train=2.1763 val=2.7008 perplexite val=14.89 ; best=2.6861 [plateau -> lr reduit]
+
+15/12/2026 18:29:03/:epoque 37 / 49 ; i : 790394 / 1437095 ; lr=0.0002436464 perte train=2.1733 val=2.7006 perplexite val=14.89 ; best=2.6861 []
+
+15/12/2026 18:29:46/:epoque 37 / 49 ; i : 862248 / 1437095 ; lr=0.0002420214 perte train=2.1710 val=2.7010 perplexite val=14.89 ; best=2.6861 []
+
+15/12/2026 18:30:41/:epoque 37 / 49 ; i : 934102 / 1437095 ; lr=0.0002404015 perte train=2.1866 val=2.7012 perplexite val=14.90 ; best=2.6861 []
+
+15/12/2026 18:31:23/:epoque 37 / 49 ; i : 1005956 / 1437095 ; lr=0.0002387869 perte train=2.1919 val=2.7003 perplexite val=14.88 ; best=2.6861 []
+
+15/12/2026 18:32:06/:epoque 37 / 49 ; i : 1077810 / 1437095 ; lr=0.0002371774 perte train=2.1825 val=2.6969 perplexite val=14.83 ; best=2.6861 []
+
+15/12/2026 18:32:51/:epoque 37 / 49 ; i : 1149664 / 1437095 ; lr=0.0002355731 perte train=2.1891 val=2.7016 perplexite val=14.90 ; best=2.6861 []
+
+15/12/2026 18:33:32/:epoque 37 / 49 ; i : 1221518 / 1437095 ; lr=0.0002339739 perte train=2.1745 val=2.7024 perplexite val=14.92 ; best=2.6861 []
+
+15/12/2026 18:34:14/:epoque 37 / 49 ; i : 1293372 / 1437095 ; lr=0.0002323802 perte train=2.1870 val=2.7010 perplexite val=14.89 ; best=2.6861 [plateau -> lr reduit]
+
+15/12/2026 18:35:02/:epoque 37 / 49 ; i : 1365226 / 1437095 ; lr=0.0002307916 perte train=2.1883 val=2.6984 perplexite val=14.86 ; best=2.6861 []
+
+15/12/2026 18:35:45/:epoque 37 / 49 ; i : 1437080 / 1437095 ; lr=0.0002292084 perte train=2.1906 val=2.6988 perplexite val=14.86 ; best=2.6861 []
+
+15/12/2026 18:35:48/:epoque 37 / 49 ; i : 1437095 / 1437095 ; lr=0.0002292080 perte train=1.0171 val=2.6988 perplexite val=14.86 ; best=2.6861 []
+
+15/12/2026 18:35:48/:précautions qu'on eût prises, les
+des trois on les plus gravissaient devant lui, et pour un peu de jour à la première fois, il
+s'arrêta, aperçut le vaste et non des
+révolutions. En ce moment s'est éparaître d'Antoyeux, non l'on vient l'autre à l'argot. Un matin. Gavroche
+
+
+15/12/2026 18:36:32/:epoque 38 / 49 ; i : 71854 / 1437095 ; lr=0.0002276300 perte train=2.1243 val=2.7012 perplexite val=14.90 ; best=2.6861 []
+
+15/12/2026 18:37:14/:epoque 38 / 49 ; i : 143708 / 1437095 ; lr=0.0002260573 perte train=2.1306 val=2.7013 perplexite val=14.90 ; best=2.6861 []
+
+15/12/2026 18:37:58/:epoque 38 / 49 ; i : 215562 / 1437095 ; lr=0.0002244898 perte train=2.1265 val=2.7019 perplexite val=14.91 ; best=2.6861 []
+
+15/12/2026 18:38:40/:epoque 38 / 49 ; i : 287416 / 1437095 ; lr=0.0002229278 perte train=2.1270 val=2.7020 perplexite val=14.91 ; best=2.6861 []
+
+15/12/2026 18:39:25/:epoque 38 / 49 ; i : 359270 / 1437095 ; lr=0.0002213711 perte train=2.1430 val=2.7025 perplexite val=14.92 ; best=2.6861 [plateau -> lr reduit]
+
+16/12/2026 06:53:33/:epoque 38 / 49 ; i : 431124 / 1437095 ; lr=0.0002198199 perte train=2.1368 val=2.7070 perplexite val=14.98 ; best=2.6861 []
+
+16/12/2026 06:54:31/:epoque 38 / 49 ; i : 502978 / 1437095 ; lr=0.0002182739 perte train=2.1501 val=2.7043 perplexite val=14.94 ; best=2.6861 []
+
+16/12/2026 06:55:08/:epoque 38 / 49 ; i : 574832 / 1437095 ; lr=0.0002167334 perte train=2.1473 val=2.7083 perplexite val=15.00 ; best=2.6861 []
+
+16/12/2026 06:55:34/:epoque 38 / 49 ; i : 646686 / 1437095 ; lr=0.0002151982 perte train=2.1518 val=2.7073 perplexite val=14.99 ; best=2.6861 []
+
+16/12/2026 06:56:00/:epoque 38 / 49 ; i : 718540 / 1437095 ; lr=0.0002136684 perte train=2.1674 val=2.7061 perplexite val=14.97 ; best=2.6861 []
+
+16/12/2026 06:56:30/:epoque 38 / 49 ; i : 790394 / 1437095 ; lr=0.0002121441 perte train=2.1479 val=2.7070 perplexite val=14.98 ; best=2.6861 []
+
+16/12/2026 06:56:56/:epoque 38 / 49 ; i : 862248 / 1437095 ; lr=0.0002106253 perte train=2.1608 val=2.7081 perplexite val=15.00 ; best=2.6861 []
+
+16/12/2026 06:57:20/:epoque 38 / 49 ; i : 934102 / 1437095 ; lr=0.0002091120 perte train=2.1667 val=2.7047 perplexite val=14.95 ; best=2.6861 [plateau -> lr reduit]
+
+16/12/2026 08:08:07/:epoque 38 / 49 ; i : 1005956 / 1437095 ; lr=0.0002076042 perte train=2.1628 val=2.7045 perplexite val=14.95 ; best=2.6861 []
+
+16/12/2026 08:08:37/:epoque 38 / 49 ; i : 1077810 / 1437095 ; lr=0.0002061018 perte train=2.1736 val=2.7030 perplexite val=14.92 ; best=2.6861 []
+
+16/12/2026 08:09:03/:epoque 38 / 49 ; i : 1149664 / 1437095 ; lr=0.0002046049 perte train=2.1748 val=2.7048 perplexite val=14.95 ; best=2.6861 []
+
+16/12/2026 08:09:30/:epoque 38 / 49 ; i : 1221518 / 1437095 ; lr=0.0002031136 perte train=2.1665 val=2.7053 perplexite val=14.96 ; best=2.6861 []
+
+16/12/2026 08:09:56/:epoque 38 / 49 ; i : 1293372 / 1437095 ; lr=0.0002016279 perte train=2.1800 val=2.7052 perplexite val=14.96 ; best=2.6861 []
+
+16/12/2026 08:10:22/:epoque 38 / 49 ; i : 1365226 / 1437095 ; lr=0.0002001476 perte train=2.1600 val=2.7030 perplexite val=14.92 ; best=2.6861 []
+
+16/12/2026 08:10:47/:epoque 38 / 49 ; i : 1437080 / 1437095 ; lr=0.0001986730 perte train=2.1770 val=2.7030 perplexite val=14.92 ; best=2.6861 []
+
+16/12/2026 08:10:49/:epoque 38 / 49 ; i : 1437095 / 1437095 ; lr=0.0001986727 perte train=1.8844 val=2.7031 perplexite val=14.93 ; best=2.6861 [plateau -> lr reduit]
+
+16/12/2026 08:10:49/:précautions qu'on eût prises, il était
+presque encore une voix tigne. Il regardait refusé, et il sortait à la porte
+de fer, la pierre.
+
+
+16/12/2026 08:11:15/:epoque 39 / 49 ; i : 71854 / 1437095 ; lr=0.0001972037 perte train=2.1088 val=2.7042 perplexite val=14.94 ; best=2.6861 []
+
+16/12/2026 08:11:40/:epoque 39 / 49 ; i : 143708 / 1437095 ; lr=0.0001957403 perte train=2.1239 val=2.7040 perplexite val=14.94 ; best=2.6861 []
+
+16/12/2026 08:12:06/:epoque 39 / 49 ; i : 215562 / 1437095 ; lr=0.0001942824 perte train=2.1149 val=2.7069 perplexite val=14.98 ; best=2.6861 []
+
+16/12/2026 08:12:31/:epoque 39 / 49 ; i : 287416 / 1437095 ; lr=0.0001928302 perte train=2.1297 val=2.7063 perplexite val=14.97 ; best=2.6861 []
+
+16/12/2026 08:12:57/:epoque 39 / 49 ; i : 359270 / 1437095 ; lr=0.0001913836 perte train=2.1401 val=2.7060 perplexite val=14.97 ; best=2.6861 []
+
+16/12/2026 08:13:22/:epoque 39 / 49 ; i : 431124 / 1437095 ; lr=0.0001899428 perte train=2.1288 val=2.7054 perplexite val=14.96 ; best=2.6861 []
+
+16/12/2026 08:13:48/:epoque 39 / 49 ; i : 502978 / 1437095 ; lr=0.0001885077 perte train=2.1275 val=2.7048 perplexite val=14.95 ; best=2.6861 []
+
+16/12/2026 08:14:13/:epoque 39 / 49 ; i : 574832 / 1437095 ; lr=0.0001870781 perte train=2.1450 val=2.7073 perplexite val=14.99 ; best=2.6861 [plateau -> lr reduit]
+
+16/12/2026 08:14:40/:epoque 39 / 49 ; i : 646686 / 1437095 ; lr=0.0001856542 perte train=2.1465 val=2.7098 perplexite val=15.03 ; best=2.6861 []
+
+16/12/2026 08:15:05/:epoque 39 / 49 ; i : 718540 / 1437095 ; lr=0.0001842362 perte train=2.1387 val=2.7084 perplexite val=15.00 ; best=2.6861 []
+
+16/12/2026 08:15:32/:epoque 39 / 49 ; i : 790394 / 1437095 ; lr=0.0001828238 perte train=2.1375 val=2.7076 perplexite val=14.99 ; best=2.6861 []
+
+16/12/2026 08:15:55/:epoque 39 / 49 ; i : 862248 / 1437095 ; lr=0.0001814172 perte train=2.1329 val=2.7068 perplexite val=14.98 ; best=2.6861 []
+
+16/12/2026 08:17:04/:epoque 39 / 49 ; i : 934102 / 1437095 ; lr=0.0001800163 perte train=2.1476 val=2.7091 perplexite val=15.02 ; best=2.6861 []
+
+16/12/2026 08:18:47/:epoque 39 / 49 ; i : 1005956 / 1437095 ; lr=0.0001786213 perte train=2.1490 val=2.7075 perplexite val=14.99 ; best=2.6861 []
+
+16/12/2026 08:20:28/:epoque 39 / 49 ; i : 1077810 / 1437095 ; lr=0.0001772320 perte train=2.1555 val=2.7102 perplexite val=15.03 ; best=2.6861 []
+
+16/12/2026 08:21:55/:epoque 39 / 49 ; i : 1149664 / 1437095 ; lr=0.0001758484 perte train=2.1664 val=2.7054 perplexite val=14.96 ; best=2.6861 [plateau -> lr reduit]
+
+16/12/2026 08:22:44/:epoque 39 / 49 ; i : 1221518 / 1437095 ; lr=0.0001744707 perte train=2.1576 val=2.7068 perplexite val=14.98 ; best=2.6861 []
+
+16/12/2026 10:09:22/:epoque 39 / 49 ; i : 1293372 / 1437095 ; lr=0.0001730989 perte train=2.1441 val=2.7084 perplexite val=15.01 ; best=2.6861 []
+
+16/12/2026 10:09:55/:epoque 39 / 49 ; i : 1365226 / 1437095 ; lr=0.0001717329 perte train=2.1534 val=2.7057 perplexite val=14.97 ; best=2.6861 []
+
+16/12/2026 10:10:28/:epoque 39 / 49 ; i : 1437080 / 1437095 ; lr=0.0001703728 perte train=2.1553 val=2.7082 perplexite val=15.00 ; best=2.6861 []
+
+16/12/2026 10:10:31/:epoque 39 / 49 ; i : 1437095 / 1437095 ; lr=0.0001703724 perte train=1.5601 val=2.7082 perplexite val=15.00 ; best=2.6861 []
+
+16/12/2026 10:10:31/:précautions qu'on eût prises, les curieux à peine de vue, ce poste doux et celastre même dans les
+trompéritées avaient petites malades et un
+souffle sourde. Le marbre contre l'observe; c'est le plus voir. S'il
+se requels alluma de l'autre côté et de l'air, l'une lumière moquineu, les bataillons se promptait d'un bon
+fermée. Le surgéde, sauve-moi toutes bas?
+
+
+16/12/2026 10:10:57/:epoque 40 / 49 ; i : 71854 / 1437095 ; lr=0.0001690182 perte train=2.0963 val=2.7074 perplexite val=14.99 ; best=2.6861 []
+
+16/12/2026 10:11:26/:epoque 40 / 49 ; i : 143708 / 1437095 ; lr=0.0001676698 perte train=2.1076 val=2.7069 perplexite val=14.98 ; best=2.6861 []
+
+16/12/2026 10:11:59/:epoque 40 / 49 ; i : 215562 / 1437095 ; lr=0.0001663273 perte train=2.0919 val=2.7102 perplexite val=15.03 ; best=2.6861 [plateau -> lr reduit]
+
+16/12/2026 10:12:27/:epoque 40 / 49 ; i : 287416 / 1437095 ; lr=0.0001649906 perte train=2.1173 val=2.7106 perplexite val=15.04 ; best=2.6861 []
+
+16/12/2026 10:12:54/:epoque 40 / 49 ; i : 359270 / 1437095 ; lr=0.0001636600 perte train=2.1204 val=2.7120 perplexite val=15.06 ; best=2.6861 []
+
+16/12/2026 10:13:22/:epoque 40 / 49 ; i : 431124 / 1437095 ; lr=0.0001623352 perte train=2.1170 val=2.7120 perplexite val=15.06 ; best=2.6861 []
+
+16/12/2026 10:13:51/:epoque 40 / 49 ; i : 502978 / 1437095 ; lr=0.0001610165 perte train=2.1295 val=2.7096 perplexite val=15.02 ; best=2.6861 []
+
+16/12/2026 10:14:18/:epoque 40 / 49 ; i : 574832 / 1437095 ; lr=0.0001597036 perte train=2.1204 val=2.7112 perplexite val=15.05 ; best=2.6861 []
+
+16/12/2026 10:14:46/:epoque 40 / 49 ; i : 646686 / 1437095 ; lr=0.0001583968 perte train=2.1376 val=2.7095 perplexite val=15.02 ; best=2.6861 []
+
+16/12/2026 10:15:11/:epoque 40 / 49 ; i : 718540 / 1437095 ; lr=0.0001570958 perte train=2.1233 val=2.7076 perplexite val=14.99 ; best=2.6861 []
+
+16/12/2026 10:15:35/:epoque 40 / 49 ; i : 790394 / 1437095 ; lr=0.0001558010 perte train=2.1380 val=2.7090 perplexite val=15.01 ; best=2.6861 [plateau -> lr reduit]
+
+16/12/2026 10:16:00/:epoque 40 / 49 ; i : 862248 / 1437095 ; lr=0.0001545121 perte train=2.1254 val=2.7115 perplexite val=15.05 ; best=2.6861 []
+
+16/12/2026 10:18:08/:epoque 40 / 49 ; i : 934102 / 1437095 ; lr=0.0001532293 perte train=2.1385 val=2.7103 perplexite val=15.03 ; best=2.6861 []
+
+16/12/2026 10:18:36/:epoque 40 / 49 ; i : 1005956 / 1437095 ; lr=0.0001519525 perte train=2.1351 val=2.7095 perplexite val=15.02 ; best=2.6861 []
+
+16/12/2026 10:19:02/:epoque 40 / 49 ; i : 1077810 / 1437095 ; lr=0.0001506818 perte train=2.1352 val=2.7108 perplexite val=15.04 ; best=2.6861 []
+
+16/12/2026 10:19:27/:epoque 40 / 49 ; i : 1149664 / 1437095 ; lr=0.0001494171 perte train=2.1411 val=2.7113 perplexite val=15.05 ; best=2.6861 []
+
+16/12/2026 10:19:55/:epoque 40 / 49 ; i : 1221518 / 1437095 ; lr=0.0001481584 perte train=2.1483 val=2.7106 perplexite val=15.04 ; best=2.6861 []
+
+16/12/2026 10:20:21/:epoque 40 / 49 ; i : 1293372 / 1437095 ; lr=0.0001469059 perte train=2.1486 val=2.7096 perplexite val=15.02 ; best=2.6861 []
+
+16/12/2026 10:20:47/:epoque 40 / 49 ; i : 1365226 / 1437095 ; lr=0.0001456595 perte train=2.1430 val=2.7105 perplexite val=15.04 ; best=2.6861 [plateau -> lr reduit]
+
+16/12/2026 10:21:12/:epoque 40 / 49 ; i : 1437080 / 1437095 ; lr=0.0001444192 perte train=2.1422 val=2.7070 perplexite val=14.98 ; best=2.6861 []
+
+16/12/2026 10:21:14/:epoque 40 / 49 ; i : 1437095 / 1437095 ; lr=0.0001444189 perte train=2.3663 val=2.7070 perplexite val=14.98 ; best=2.6861 []
+
+16/12/2026 10:21:14/:précautions qu'on eût prises, et qu'il ne faut plus moment. Rien n'avoir
+qu'il eût regardé par la maison de servide logion dont il se redressait une barron.
+
+
+16/12/2026 10:21:39/:epoque 41 / 49 ; i : 71854 / 1437095 ; lr=0.0001431848 perte train=2.0871 val=2.7116 perplexite val=15.05 ; best=2.6861 []
+
+16/12/2026 10:22:04/:epoque 41 / 49 ; i : 143708 / 1437095 ; lr=0.0001419568 perte train=2.1024 val=2.7116 perplexite val=15.05 ; best=2.6861 []
+
+16/12/2026 10:22:28/:epoque 41 / 49 ; i : 215562 / 1437095 ; lr=0.0001407349 perte train=2.1056 val=2.7123 perplexite val=15.06 ; best=2.6861 []
+
+16/12/2026 10:22:53/:epoque 41 / 49 ; i : 287416 / 1437095 ; lr=0.0001395190 perte train=2.1062 val=2.7136 perplexite val=15.08 ; best=2.6861 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+16/12/2026 10:23:17/:epoque 41 / 49 ; i : 359270 / 1437095 ; lr=0.0001383095 perte train=2.1614 val=2.6811 perplexite val=14.60 ; best=2.6811 [NOUVEAU MEILLEUR -> best.txt]
+
+16/12/2026 10:23:46/:epoque 41 / 49 ; i : 431124 / 1437095 ; lr=0.0001371062 perte train=2.1611 val=2.6775 perplexite val=14.55 ; best=2.6775 [NOUVEAU MEILLEUR -> best.txt]
+
+16/12/2026 10:24:57/:epoque 41 / 49 ; i : 502978 / 1437095 ; lr=0.0001359090 perte train=2.1740 val=2.6810 perplexite val=14.60 ; best=2.6775 []
+
+16/12/2026 10:34:40/:epoque 41 / 49 ; i : 574832 / 1437095 ; lr=0.0001347180 perte train=2.1755 val=2.6793 perplexite val=14.58 ; best=2.6775 []
+
+16/12/2026 11:13:15/:epoque 41 / 49 ; i : 646686 / 1437095 ; lr=0.0001335333 perte train=2.1732 val=2.6795 perplexite val=14.58 ; best=2.6775 []
+
+16/12/2026 11:13:46/:epoque 41 / 49 ; i : 718540 / 1437095 ; lr=0.0001323547 perte train=2.1687 val=2.6799 perplexite val=14.58 ; best=2.6775 []
+
+16/12/2026 11:14:15/:epoque 41 / 49 ; i : 790394 / 1437095 ; lr=0.0001311824 perte train=2.1737 val=2.6787 perplexite val=14.57 ; best=2.6775 []
+
+16/12/2026 11:14:46/:epoque 41 / 49 ; i : 862248 / 1437095 ; lr=0.0001300164 perte train=2.1698 val=2.6799 perplexite val=14.58 ; best=2.6775 []
+
+16/12/2026 11:28:03/:epoque 41 / 49 ; i : 934102 / 1437095 ; lr=0.0001288567 perte train=2.1594 val=2.6791 perplexite val=14.57 ; best=2.6775 []
+
+16/12/2026 11:28:38/:epoque 41 / 49 ; i : 1005956 / 1437095 ; lr=0.0001277032 perte train=2.1794 val=2.6771 perplexite val=14.54 ; best=2.6771 [NOUVEAU MEILLEUR -> best.txt]
+
+16/12/2026 11:29:07/:epoque 41 / 49 ; i : 1077810 / 1437095 ; lr=0.0001265560 perte train=2.1792 val=2.6782 perplexite val=14.56 ; best=2.6771 []
+
+16/12/2026 11:29:32/:epoque 41 / 49 ; i : 1149664 / 1437095 ; lr=0.0001254151 perte train=2.1761 val=2.6772 perplexite val=14.54 ; best=2.6771 []
+
+16/12/2026 11:29:58/:epoque 41 / 49 ; i : 1221518 / 1437095 ; lr=0.0001242805 perte train=2.1843 val=2.6761 perplexite val=14.53 ; best=2.6761 [NOUVEAU MEILLEUR -> best.txt]
+
+16/12/2026 11:30:23/:epoque 41 / 49 ; i : 1293372 / 1437095 ; lr=0.0001231523 perte train=2.1832 val=2.6766 perplexite val=14.54 ; best=2.6761 []
+
+16/12/2026 11:30:48/:epoque 41 / 49 ; i : 1365226 / 1437095 ; lr=0.0001220304 perte train=2.1700 val=2.6755 perplexite val=14.52 ; best=2.6755 [NOUVEAU MEILLEUR -> best.txt]
+
+16/12/2026 11:31:13/:epoque 41 / 49 ; i : 1437080 / 1437095 ; lr=0.0001209147 perte train=2.1857 val=2.6761 perplexite val=14.53 ; best=2.6755 []
+
+16/12/2026 11:31:15/:epoque 41 / 49 ; i : 1437095 / 1437095 ; lr=0.0001209145 perte train=1.7867 val=2.6761 perplexite val=14.53 ; best=2.6755 []
+
+16/12/2026 11:31:15/:précautions qu'on eût prises, dans cette
+carabinier de laisser tout à coup d'inquiétude leurs vieilli; les enveloppé aimée, vif. Paris
+n'a
+rien, pas là, dans cel ne ne dora,
+elle ne voyait pas dit:
+
+
+16/12/2026 11:31:41/:epoque 42 / 49 ; i : 71854 / 1437095 ; lr=0.0001198054 perte train=2.1371 val=2.6766 perplexite val=14.54 ; best=2.6755 []
+
+16/12/2026 11:32:07/:epoque 42 / 49 ; i : 143708 / 1437095 ; lr=0.0001187025 perte train=2.1493 val=2.6769 perplexite val=14.54 ; best=2.6755 []
+
+16/12/2026 11:32:32/:epoque 42 / 49 ; i : 215562 / 1437095 ; lr=0.0001176061 perte train=2.1528 val=2.6781 perplexite val=14.56 ; best=2.6755 []
+
+16/12/2026 11:32:58/:epoque 42 / 49 ; i : 287416 / 1437095 ; lr=0.0001165159 perte train=2.1516 val=2.6778 perplexite val=14.55 ; best=2.6755 []
+
+16/12/2026 11:33:23/:epoque 42 / 49 ; i : 359270 / 1437095 ; lr=0.0001154323 perte train=2.1565 val=2.6785 perplexite val=14.56 ; best=2.6755 []
+
+16/12/2026 11:33:49/:epoque 42 / 49 ; i : 431124 / 1437095 ; lr=0.0001143550 perte train=2.1583 val=2.6770 perplexite val=14.54 ; best=2.6755 [plateau -> lr reduit]
+
+16/12/2026 11:34:20/:epoque 42 / 49 ; i : 502978 / 1437095 ; lr=0.0001132842 perte train=2.1493 val=2.6773 perplexite val=14.55 ; best=2.6755 []
+
+16/12/2026 11:34:57/:epoque 42 / 49 ; i : 574832 / 1437095 ; lr=0.0001122198 perte train=2.1770 val=2.6789 perplexite val=14.57 ; best=2.6755 []
+
+16/12/2026 11:35:25/:epoque 42 / 49 ; i : 646686 / 1437095 ; lr=0.0001111618 perte train=2.1474 val=2.6798 perplexite val=14.58 ; best=2.6755 []
+
+16/12/2026 11:35:53/:epoque 42 / 49 ; i : 718540 / 1437095 ; lr=0.0001101103 perte train=2.1737 val=2.6769 perplexite val=14.54 ; best=2.6755 []
+
+16/12/2026 11:36:28/:epoque 42 / 49 ; i : 790394 / 1437095 ; lr=0.0001090652 perte train=2.1657 val=2.6796 perplexite val=14.58 ; best=2.6755 []
+
+16/12/2026 11:37:15/:epoque 42 / 49 ; i : 862248 / 1437095 ; lr=0.0001080266 perte train=2.1569 val=2.6777 perplexite val=14.55 ; best=2.6755 []
+
+16/12/2026 11:37:41/:epoque 42 / 49 ; i : 934102 / 1437095 ; lr=0.0001069946 perte train=2.1639 val=2.6778 perplexite val=14.55 ; best=2.6755 []
+
+16/12/2026 11:38:07/:epoque 42 / 49 ; i : 1005956 / 1437095 ; lr=0.0001059689 perte train=2.1632 val=2.6763 perplexite val=14.53 ; best=2.6755 [plateau -> lr reduit]
+
+16/12/2026 11:38:36/:epoque 42 / 49 ; i : 1077810 / 1437095 ; lr=0.0001049499 perte train=2.1669 val=2.6789 perplexite val=14.57 ; best=2.6755 []
+
+16/12/2026 11:39:06/:epoque 42 / 49 ; i : 1149664 / 1437095 ; lr=0.0001039373 perte train=2.1679 val=2.6790 perplexite val=14.57 ; best=2.6755 []
+
+16/12/2026 11:39:36/:epoque 42 / 49 ; i : 1221518 / 1437095 ; lr=0.0001029312 perte train=2.1661 val=2.6770 perplexite val=14.54 ; best=2.6755 []
+
+16/12/2026 11:40:03/:epoque 42 / 49 ; i : 1293372 / 1437095 ; lr=0.0001019317 perte train=2.1693 val=2.6764 perplexite val=14.53 ; best=2.6755 []
+
+16/12/2026 11:40:30/:epoque 42 / 49 ; i : 1365226 / 1437095 ; lr=0.0001009387 perte train=2.1654 val=2.6783 perplexite val=14.56 ; best=2.6755 []
+
+16/12/2026 11:41:00/:epoque 42 / 49 ; i : 1437080 / 1437095 ; lr=0.0000999523 perte train=2.1877 val=2.6765 perplexite val=14.53 ; best=2.6755 []
+
+16/12/2026 11:41:03/:epoque 42 / 49 ; i : 1437095 / 1437095 ; lr=0.0000999520 perte train=1.3079 val=2.6765 perplexite val=14.53 ; best=2.6755 []
+
+16/12/2026 11:41:03/:précautions qu'on eût prises, quelles ne commenés de l'évêque et se
+misèrent.
+
+
+16/12/2026 11:41:32/:epoque 43 / 49 ; i : 71854 / 1437095 ; lr=0.0000989723 perte train=2.1306 val=2.6791 perplexite val=14.57 ; best=2.6755 [plateau -> lr reduit]
+
+16/12/2026 11:42:01/:epoque 43 / 49 ; i : 143708 / 1437095 ; lr=0.0000979989 perte train=2.1314 val=2.6799 perplexite val=14.58 ; best=2.6755 []
+
+16/12/2026 11:42:31/:epoque 43 / 49 ; i : 215562 / 1437095 ; lr=0.0000970322 perte train=2.1371 val=2.6810 perplexite val=14.60 ; best=2.6755 []
+
+16/12/2026 11:42:58/:epoque 43 / 49 ; i : 287416 / 1437095 ; lr=0.0000960721 perte train=2.1399 val=2.6800 perplexite val=14.58 ; best=2.6755 []
+
+16/12/2026 11:43:24/:epoque 43 / 49 ; i : 359270 / 1437095 ; lr=0.0000951186 perte train=2.1470 val=2.6803 perplexite val=14.59 ; best=2.6755 []
+
+16/12/2026 11:43:51/:epoque 43 / 49 ; i : 431124 / 1437095 ; lr=0.0000941716 perte train=2.1500 val=2.6805 perplexite val=14.59 ; best=2.6755 []
+
+16/12/2026 11:44:19/:epoque 43 / 49 ; i : 502978 / 1437095 ; lr=0.0000932313 perte train=2.1413 val=2.6794 perplexite val=14.58 ; best=2.6755 []
+
+16/12/2026 11:44:43/:epoque 43 / 49 ; i : 574832 / 1437095 ; lr=0.0000922978 perte train=2.1416 val=2.6802 perplexite val=14.59 ; best=2.6755 []
+
+16/12/2026 12:10:28/:epoque 43 / 49 ; i : 646686 / 1437095 ; lr=0.0000913708 perte train=2.1481 val=2.6806 perplexite val=14.59 ; best=2.6755 [plateau -> lr reduit]
+
+16/12/2026 12:11:31/:epoque 43 / 49 ; i : 718540 / 1437095 ; lr=0.0000904504 perte train=2.1636 val=2.6804 perplexite val=14.59 ; best=2.6755 []
+
+16/12/2026 20:46:00/:epoque 43 / 49 ; i : 790394 / 1437095 ; lr=0.0000895366 perte train=2.1521 val=2.6807 perplexite val=14.59 ; best=2.6755 []
+
+16/12/2026 20:46:49/:epoque 43 / 49 ; i : 862248 / 1437095 ; lr=0.0000886296 perte train=2.1546 val=2.6800 perplexite val=14.59 ; best=2.6755 []
+
+16/12/2026 20:47:42/:epoque 43 / 49 ; i : 934102 / 1437095 ; lr=0.0000877293 perte train=2.1564 val=2.6808 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 08:02:29/:epoque 43 / 49 ; i : 1005956 / 1437095 ; lr=0.0000868356 perte train=2.1677 val=2.6822 perplexite val=14.62 ; best=2.6755 []
+
+17/12/2026 08:03:33/:epoque 43 / 49 ; i : 1077810 / 1437095 ; lr=0.0000859486 perte train=2.1402 val=2.6809 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:41:03/:epoque 43 / 49 ; i : 1149664 / 1437095 ; lr=0.0000850684 perte train=2.1596 val=2.6793 perplexite val=14.58 ; best=2.6755 []
+
+17/12/2026 10:41:43/:epoque 43 / 49 ; i : 1221518 / 1437095 ; lr=0.0000841948 perte train=2.1581 val=2.6799 perplexite val=14.58 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 10:42:18/:epoque 43 / 49 ; i : 1293372 / 1437095 ; lr=0.0000833279 perte train=2.1492 val=2.6787 perplexite val=14.57 ; best=2.6755 []
+
+17/12/2026 10:42:53/:epoque 43 / 49 ; i : 1365226 / 1437095 ; lr=0.0000824677 perte train=2.1587 val=2.6791 perplexite val=14.57 ; best=2.6755 []
+
+17/12/2026 10:43:29/:epoque 43 / 49 ; i : 1437080 / 1437095 ; lr=0.0000816144 perte train=2.1542 val=2.6793 perplexite val=14.57 ; best=2.6755 []
+
+17/12/2026 10:43:32/:epoque 43 / 49 ; i : 1437095 / 1437095 ; lr=0.0000816142 perte train=2.9823 val=2.6793 perplexite val=14.57 ; best=2.6755 []
+
+17/12/2026 10:43:32/:précautions qu'on eût prises, si la
+déposée à la mort d'un jeune engend.
+
+
+17/12/2026 10:44:08/:epoque 44 / 49 ; i : 71854 / 1437095 ; lr=0.0000807676 perte train=2.1252 val=2.6808 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:44:43/:epoque 44 / 49 ; i : 143708 / 1437095 ; lr=0.0000799277 perte train=2.1312 val=2.6819 perplexite val=14.61 ; best=2.6755 []
+
+17/12/2026 10:45:17/:epoque 44 / 49 ; i : 215562 / 1437095 ; lr=0.0000790946 perte train=2.1358 val=2.6813 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:45:53/:epoque 44 / 49 ; i : 287416 / 1437095 ; lr=0.0000782682 perte train=2.1326 val=2.6824 perplexite val=14.62 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 10:46:29/:epoque 44 / 49 ; i : 359270 / 1437095 ; lr=0.0000774487 perte train=2.1348 val=2.6812 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:47:06/:epoque 44 / 49 ; i : 431124 / 1437095 ; lr=0.0000766358 perte train=2.1331 val=2.6806 perplexite val=14.59 ; best=2.6755 []
+
+17/12/2026 10:47:42/:epoque 44 / 49 ; i : 502978 / 1437095 ; lr=0.0000758298 perte train=2.1303 val=2.6814 perplexite val=14.61 ; best=2.6755 []
+
+17/12/2026 10:48:19/:epoque 44 / 49 ; i : 574832 / 1437095 ; lr=0.0000750306 perte train=2.1336 val=2.6814 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:48:55/:epoque 44 / 49 ; i : 646686 / 1437095 ; lr=0.0000742383 perte train=2.1444 val=2.6823 perplexite val=14.62 ; best=2.6755 []
+
+17/12/2026 10:49:31/:epoque 44 / 49 ; i : 718540 / 1437095 ; lr=0.0000734527 perte train=2.1412 val=2.6799 perplexite val=14.58 ; best=2.6755 []
+
+17/12/2026 10:50:07/:epoque 44 / 49 ; i : 790394 / 1437095 ; lr=0.0000726739 perte train=2.1374 val=2.6805 perplexite val=14.59 ; best=2.6755 []
+
+17/12/2026 10:50:44/:epoque 44 / 49 ; i : 862248 / 1437095 ; lr=0.0000719020 perte train=2.1396 val=2.6808 perplexite val=14.60 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 10:51:20/:epoque 44 / 49 ; i : 934102 / 1437095 ; lr=0.0000711369 perte train=2.1496 val=2.6818 perplexite val=14.61 ; best=2.6755 []
+
+17/12/2026 10:51:57/:epoque 44 / 49 ; i : 1005956 / 1437095 ; lr=0.0000703787 perte train=2.1499 val=2.6811 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:52:33/:epoque 44 / 49 ; i : 1077810 / 1437095 ; lr=0.0000696273 perte train=2.1397 val=2.6811 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:53:09/:epoque 44 / 49 ; i : 1149664 / 1437095 ; lr=0.0000688828 perte train=2.1601 val=2.6806 perplexite val=14.59 ; best=2.6755 []
+
+17/12/2026 10:53:46/:epoque 44 / 49 ; i : 1221518 / 1437095 ; lr=0.0000681452 perte train=2.1430 val=2.6804 perplexite val=14.59 ; best=2.6755 []
+
+17/12/2026 10:54:22/:epoque 44 / 49 ; i : 1293372 / 1437095 ; lr=0.0000674144 perte train=2.1409 val=2.6796 perplexite val=14.58 ; best=2.6755 []
+
+17/12/2026 10:54:59/:epoque 44 / 49 ; i : 1365226 / 1437095 ; lr=0.0000666905 perte train=2.1392 val=2.6805 perplexite val=14.59 ; best=2.6755 []
+
+17/12/2026 10:55:35/:epoque 44 / 49 ; i : 1437080 / 1437095 ; lr=0.0000659735 perte train=2.1561 val=2.6812 perplexite val=14.60 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 10:55:38/:epoque 44 / 49 ; i : 1437095 / 1437095 ; lr=0.0000659734 perte train=2.5445 val=2.6812 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:55:38/:précautions qu'on eût prises, si pourvu qu'ils sont
+soyait but, ayant le pavé, suivre le général était sourire,
+et la fini par l'appela Javert a lumière laide, il observation du
+passer aux nuages, messet d'énergique dont vous
+tambours pour se deux cent vos portes bas de toutes et la confiance
+d'État. Elle eut la croix de l'enfance, on cul-finie de Marche-Alper
+Chapitre III Horguet, il voyait le _quiquène, le
+colonels genlent en bas d'Enjolras et indignée, car il y a des mains, le vieux moins charmants dans les sabots de l'argoge du monde, il allait
+respect de deux flambois un gé
+17/12/2026 10:56:14/:epoque 45 / 49 ; i : 71854 / 1437095 ; lr=0.0000652633 perte train=2.1258 val=2.6813 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 10:56:50/:epoque 45 / 49 ; i : 143708 / 1437095 ; lr=0.0000645601 perte train=2.1146 val=2.6820 perplexite val=14.61 ; best=2.6755 []
+
+17/12/2026 10:57:26/:epoque 45 / 49 ; i : 215562 / 1437095 ; lr=0.0000638639 perte train=2.1354 val=2.6826 perplexite val=14.62 ; best=2.6755 []
+
+17/12/2026 10:58:01/:epoque 45 / 49 ; i : 287416 / 1437095 ; lr=0.0000631746 perte train=2.1363 val=2.6832 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 10:58:37/:epoque 45 / 49 ; i : 359270 / 1437095 ; lr=0.0000624921 perte train=2.1219 val=2.6842 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 10:59:11/:epoque 45 / 49 ; i : 431124 / 1437095 ; lr=0.0000618166 perte train=2.1282 val=2.6839 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 10:59:46/:epoque 45 / 49 ; i : 502978 / 1437095 ; lr=0.0000611481 perte train=2.1340 val=2.6829 perplexite val=14.63 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:00:21/:epoque 45 / 49 ; i : 574832 / 1437095 ; lr=0.0000604865 perte train=2.1365 val=2.6830 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 11:00:56/:epoque 45 / 49 ; i : 646686 / 1437095 ; lr=0.0000598319 perte train=2.1280 val=2.6829 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 11:01:30/:epoque 45 / 49 ; i : 718540 / 1437095 ; lr=0.0000591842 perte train=2.1219 val=2.6841 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:02:05/:epoque 45 / 49 ; i : 790394 / 1437095 ; lr=0.0000585435 perte train=2.1374 val=2.6842 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:02:40/:epoque 45 / 49 ; i : 862248 / 1437095 ; lr=0.0000579097 perte train=2.1260 val=2.6849 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:03:15/:epoque 45 / 49 ; i : 934102 / 1437095 ; lr=0.0000572830 perte train=2.1306 val=2.6845 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:03:50/:epoque 45 / 49 ; i : 1005956 / 1437095 ; lr=0.0000566631 perte train=2.1336 val=2.6842 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:04:25/:epoque 45 / 49 ; i : 1077810 / 1437095 ; lr=0.0000560503 perte train=2.1337 val=2.6820 perplexite val=14.61 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:04:59/:epoque 45 / 49 ; i : 1149664 / 1437095 ; lr=0.0000554446 perte train=2.1404 val=2.6828 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 11:05:34/:epoque 45 / 49 ; i : 1221518 / 1437095 ; lr=0.0000548458 perte train=2.1475 val=2.6811 perplexite val=14.60 ; best=2.6755 []
+
+17/12/2026 11:06:11/:epoque 45 / 49 ; i : 1293372 / 1437095 ; lr=0.0000542540 perte train=2.1427 val=2.6820 perplexite val=14.61 ; best=2.6755 []
+
+17/12/2026 11:06:47/:epoque 45 / 49 ; i : 1365226 / 1437095 ; lr=0.0000536692 perte train=2.1381 val=2.6816 perplexite val=14.61 ; best=2.6755 []
+
+17/12/2026 11:07:23/:epoque 45 / 49 ; i : 1437080 / 1437095 ; lr=0.0000530915 perte train=2.1396 val=2.6831 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 11:07:26/:epoque 45 / 49 ; i : 1437095 / 1437095 ; lr=0.0000530913 perte train=1.7777 val=2.6831 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 11:07:26/:précautions qu'on eût prises, il
+étaient le petit attrevée d'oeil
+objets à la chiffonnière qui avait été entré dans la malade et de ses longtemps qu'il avait vu cela
+évidemment logique et pleurait,
+et élancolie, ses yeux l'empêcher de guerre
+et jette répondu: Crtout en foudrière.
+
+
+17/12/2026 11:08:01/:epoque 46 / 49 ; i : 71854 / 1437095 ; lr=0.0000525206 perte train=2.1157 val=2.6832 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 11:08:37/:epoque 46 / 49 ; i : 143708 / 1437095 ; lr=0.0000519569 perte train=2.1141 val=2.6831 perplexite val=14.63 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:09:12/:epoque 46 / 49 ; i : 215562 / 1437095 ; lr=0.0000514003 perte train=2.1174 val=2.6836 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:09:48/:epoque 46 / 49 ; i : 287416 / 1437095 ; lr=0.0000508507 perte train=2.1202 val=2.6828 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 11:10:23/:epoque 46 / 49 ; i : 359270 / 1437095 ; lr=0.0000503081 perte train=2.1278 val=2.6840 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:10:58/:epoque 46 / 49 ; i : 431124 / 1437095 ; lr=0.0000497726 perte train=2.1111 val=2.6838 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:11:33/:epoque 46 / 49 ; i : 502978 / 1437095 ; lr=0.0000492442 perte train=2.1266 val=2.6842 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:12:08/:epoque 46 / 49 ; i : 574832 / 1437095 ; lr=0.0000487228 perte train=2.1369 val=2.6830 perplexite val=14.63 ; best=2.6755 []
+
+17/12/2026 11:12:43/:epoque 46 / 49 ; i : 646686 / 1437095 ; lr=0.0000482084 perte train=2.1271 val=2.6835 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:13:18/:epoque 46 / 49 ; i : 718540 / 1437095 ; lr=0.0000477012 perte train=2.1321 val=2.6842 perplexite val=14.65 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:13:53/:epoque 46 / 49 ; i : 790394 / 1437095 ; lr=0.0000472010 perte train=2.1306 val=2.6840 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:14:27/:epoque 46 / 49 ; i : 862248 / 1437095 ; lr=0.0000467079 perte train=2.1201 val=2.6841 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:15:02/:epoque 46 / 49 ; i : 934102 / 1437095 ; lr=0.0000462219 perte train=2.1400 val=2.6840 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:15:37/:epoque 46 / 49 ; i : 1005956 / 1437095 ; lr=0.0000457431 perte train=2.1257 val=2.6842 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:16:12/:epoque 46 / 49 ; i : 1077810 / 1437095 ; lr=0.0000452713 perte train=2.1251 val=2.6840 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:16:47/:epoque 46 / 49 ; i : 1149664 / 1437095 ; lr=0.0000448066 perte train=2.1278 val=2.6849 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:17:21/:epoque 46 / 49 ; i : 1221518 / 1437095 ; lr=0.0000443490 perte train=2.1385 val=2.6848 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:17:56/:epoque 46 / 49 ; i : 1293372 / 1437095 ; lr=0.0000438985 perte train=2.1379 val=2.6851 perplexite val=14.66 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:18:30/:epoque 46 / 49 ; i : 1365226 / 1437095 ; lr=0.0000434552 perte train=2.1336 val=2.6839 perplexite val=14.64 ; best=2.6755 []
+
+17/12/2026 11:19:05/:epoque 46 / 49 ; i : 1437080 / 1437095 ; lr=0.0000430190 perte train=2.1277 val=2.6841 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:19:08/:epoque 46 / 49 ; i : 1437095 / 1437095 ; lr=0.0000430188 perte train=2.0151 val=2.6841 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:19:08/:précautions qu'on eût prises, ces cordes et les
+deuxième farmes_.
+
+
+17/12/2026 11:19:43/:epoque 47 / 49 ; i : 71854 / 1437095 ; lr=0.0000425897 perte train=2.1154 val=2.6844 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:20:18/:epoque 47 / 49 ; i : 143708 / 1437095 ; lr=0.0000421678 perte train=2.1121 val=2.6850 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:20:53/:epoque 47 / 49 ; i : 215562 / 1437095 ; lr=0.0000417529 perte train=2.1110 val=2.6849 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:21:27/:epoque 47 / 49 ; i : 287416 / 1437095 ; lr=0.0000413452 perte train=2.1186 val=2.6851 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:22:02/:epoque 47 / 49 ; i : 359270 / 1437095 ; lr=0.0000409447 perte train=2.1169 val=2.6856 perplexite val=14.67 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:22:37/:epoque 47 / 49 ; i : 431124 / 1437095 ; lr=0.0000405512 perte train=2.1125 val=2.6851 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:23:11/:epoque 47 / 49 ; i : 502978 / 1437095 ; lr=0.0000401649 perte train=2.1137 val=2.6850 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:23:46/:epoque 47 / 49 ; i : 574832 / 1437095 ; lr=0.0000397858 perte train=2.1274 val=2.6853 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:24:20/:epoque 47 / 49 ; i : 646686 / 1437095 ; lr=0.0000394139 perte train=2.1231 val=2.6862 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:24:56/:epoque 47 / 49 ; i : 718540 / 1437095 ; lr=0.0000390491 perte train=2.1197 val=2.6868 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:25:30/:epoque 47 / 49 ; i : 790394 / 1437095 ; lr=0.0000386914 perte train=2.1143 val=2.6863 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:26:05/:epoque 47 / 49 ; i : 862248 / 1437095 ; lr=0.0000383410 perte train=2.1229 val=2.6859 perplexite val=14.67 ; best=2.6755 []
+
+17/12/2026 11:26:40/:epoque 47 / 49 ; i : 934102 / 1437095 ; lr=0.0000379977 perte train=2.1218 val=2.6854 perplexite val=14.66 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:27:15/:epoque 47 / 49 ; i : 1005956 / 1437095 ; lr=0.0000376615 perte train=2.1215 val=2.6855 perplexite val=14.67 ; best=2.6755 []
+
+17/12/2026 11:27:50/:epoque 47 / 49 ; i : 1077810 / 1437095 ; lr=0.0000373326 perte train=2.1414 val=2.6842 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:28:26/:epoque 47 / 49 ; i : 1149664 / 1437095 ; lr=0.0000370109 perte train=2.1388 val=2.6844 perplexite val=14.65 ; best=2.6755 []
+
+17/12/2026 11:29:01/:epoque 47 / 49 ; i : 1221518 / 1437095 ; lr=0.0000366963 perte train=2.1319 val=2.6851 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:29:36/:epoque 47 / 49 ; i : 1293372 / 1437095 ; lr=0.0000363889 perte train=2.1238 val=2.6855 perplexite val=14.67 ; best=2.6755 []
+
+17/12/2026 11:30:10/:epoque 47 / 49 ; i : 1365226 / 1437095 ; lr=0.0000360887 perte train=2.1165 val=2.6865 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:30:45/:epoque 47 / 49 ; i : 1437080 / 1437095 ; lr=0.0000357957 perte train=2.1399 val=2.6856 perplexite val=14.67 ; best=2.6755 []
+
+17/12/2026 11:30:48/:epoque 47 / 49 ; i : 1437095 / 1437095 ; lr=0.0000357956 perte train=2.8345 val=2.6856 perplexite val=14.67 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:30:48/:précautions qu'on eût prises, il rêve quelque chose qui continuait par le
+tenaille, au moins du peuples minutes abandessine.
+
+
+17/12/2026 11:31:22/:epoque 48 / 49 ; i : 71854 / 1437095 ; lr=0.0000355099 perte train=2.1240 val=2.6854 perplexite val=14.66 ; best=2.6755 []
+
+17/12/2026 11:31:57/:epoque 48 / 49 ; i : 143708 / 1437095 ; lr=0.0000352313 perte train=2.1103 val=2.6858 perplexite val=14.67 ; best=2.6755 []
+
+17/12/2026 11:32:31/:epoque 48 / 49 ; i : 215562 / 1437095 ; lr=0.0000349599 perte train=2.1122 val=2.6864 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:33:06/:epoque 48 / 49 ; i : 287416 / 1437095 ; lr=0.0000346956 perte train=2.1099 val=2.6863 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:33:41/:epoque 48 / 49 ; i : 359270 / 1437095 ; lr=0.0000344387 perte train=2.1023 val=2.6868 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:34:15/:epoque 48 / 49 ; i : 431124 / 1437095 ; lr=0.0000341889 perte train=2.1193 val=2.6865 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:34:52/:epoque 48 / 49 ; i : 502978 / 1437095 ; lr=0.0000339463 perte train=2.1161 val=2.6861 perplexite val=14.67 ; best=2.6755 []
+
+17/12/2026 11:35:28/:epoque 48 / 49 ; i : 574832 / 1437095 ; lr=0.0000337110 perte train=2.1139 val=2.6864 perplexite val=14.68 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:36:05/:epoque 48 / 49 ; i : 646686 / 1437095 ; lr=0.0000334828 perte train=2.1180 val=2.6866 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:36:39/:epoque 48 / 49 ; i : 718540 / 1437095 ; lr=0.0000332620 perte train=2.1143 val=2.6875 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:37:14/:epoque 48 / 49 ; i : 790394 / 1437095 ; lr=0.0000330483 perte train=2.1235 val=2.6870 perplexite val=14.69 ; best=2.6755 []
+
+17/12/2026 11:37:49/:epoque 48 / 49 ; i : 862248 / 1437095 ; lr=0.0000328418 perte train=2.1249 val=2.6870 perplexite val=14.69 ; best=2.6755 []
+
+17/12/2026 11:38:24/:epoque 48 / 49 ; i : 934102 / 1437095 ; lr=0.0000326425 perte train=2.1214 val=2.6857 perplexite val=14.67 ; best=2.6755 []
+
+17/12/2026 11:39:00/:epoque 48 / 49 ; i : 1005956 / 1437095 ; lr=0.0000324505 perte train=2.1252 val=2.6867 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:39:35/:epoque 48 / 49 ; i : 1077810 / 1437095 ; lr=0.0000322658 perte train=2.1231 val=2.6872 perplexite val=14.69 ; best=2.6755 []
+
+17/12/2026 11:40:09/:epoque 48 / 49 ; i : 1149664 / 1437095 ; lr=0.0000320882 perte train=2.1200 val=2.6875 perplexite val=14.69 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:40:44/:epoque 48 / 49 ; i : 1221518 / 1437095 ; lr=0.0000319178 perte train=2.1218 val=2.6865 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:41:18/:epoque 48 / 49 ; i : 1293372 / 1437095 ; lr=0.0000317548 perte train=2.1321 val=2.6866 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:41:53/:epoque 48 / 49 ; i : 1365226 / 1437095 ; lr=0.0000315990 perte train=2.1137 val=2.6869 perplexite val=14.69 ; best=2.6755 []
+
+17/12/2026 11:42:28/:epoque 48 / 49 ; i : 1437080 / 1437095 ; lr=0.0000314503 perte train=2.1284 val=2.6863 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:42:31/:epoque 48 / 49 ; i : 1437095 / 1437095 ; lr=0.0000314503 perte train=1.7613 val=2.6863 perplexite val=14.68 ; best=2.6755 []
+
+17/12/2026 11:42:31/:précautions qu'on eût prises, mais ils
+profondeurs des choses
+et officipes, les voilà doit être faiteurs, et il était
+affaire! Éponine inglante francs s'en aller au
+face humification du plaception de Nivelles de Marius, les avait fait tout. Deux murs difformes, des hautes nocéses. Les bourgeois du jardin d'entra dans sa chapelle, il y avait au petit-là et ine
+conseine qu'on pas
+criait et cette voix le soleil, et les mineurs sont mieux que les longs assez de terre à la salle basse même féroce, et
+s'avaient pris tombées dans cette situation pouvait y avenir au
+sématique, fut le sévère.
+
+
+17/12/2026 11:43:05/:epoque 49 / 49 ; i : 71854 / 1437095 ; lr=0.0000313089 perte train=2.1007 val=2.6874 perplexite val=14.69 ; best=2.6755 []
+
+17/12/2026 11:43:40/:epoque 49 / 49 ; i : 143708 / 1437095 ; lr=0.0000311749 perte train=2.1044 val=2.6880 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:44:15/:epoque 49 / 49 ; i : 215562 / 1437095 ; lr=0.0000310480 perte train=2.1213 val=2.6870 perplexite val=14.69 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:44:49/:epoque 49 / 49 ; i : 287416 / 1437095 ; lr=0.0000309283 perte train=2.1076 val=2.6873 perplexite val=14.69 ; best=2.6755 []
+
+17/12/2026 11:45:24/:epoque 49 / 49 ; i : 359270 / 1437095 ; lr=0.0000308159 perte train=2.1028 val=2.6879 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:45:59/:epoque 49 / 49 ; i : 431124 / 1437095 ; lr=0.0000307108 perte train=2.1132 val=2.6876 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:46:33/:epoque 49 / 49 ; i : 502978 / 1437095 ; lr=0.0000306129 perte train=2.1254 val=2.6879 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:47:07/:epoque 49 / 49 ; i : 574832 / 1437095 ; lr=0.0000305222 perte train=2.1304 val=2.6880 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:47:42/:epoque 49 / 49 ; i : 646686 / 1437095 ; lr=0.0000304388 perte train=2.1129 val=2.6877 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:48:16/:epoque 49 / 49 ; i : 718540 / 1437095 ; lr=0.0000303627 perte train=2.1147 val=2.6876 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:48:51/:epoque 49 / 49 ; i : 790394 / 1437095 ; lr=0.0000302938 perte train=2.1025 val=2.6877 perplexite val=14.70 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:49:25/:epoque 49 / 49 ; i : 862248 / 1437095 ; lr=0.0000302321 perte train=2.1143 val=2.6879 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:50:00/:epoque 49 / 49 ; i : 934102 / 1437095 ; lr=0.0000301777 perte train=2.1299 val=2.6880 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:50:34/:epoque 49 / 49 ; i : 1005956 / 1437095 ; lr=0.0000301305 perte train=2.1244 val=2.6877 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:51:09/:epoque 49 / 49 ; i : 1077810 / 1437095 ; lr=0.0000300907 perte train=2.1220 val=2.6874 perplexite val=14.69 ; best=2.6755 []
+
+17/12/2026 11:51:43/:epoque 49 / 49 ; i : 1149664 / 1437095 ; lr=0.0000300580 perte train=2.1209 val=2.6873 perplexite val=14.69 ; best=2.6755 []
+
+17/12/2026 11:52:17/:epoque 49 / 49 ; i : 1221518 / 1437095 ; lr=0.0000300326 perte train=2.1130 val=2.6877 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:52:52/:epoque 49 / 49 ; i : 1293372 / 1437095 ; lr=0.0000300145 perte train=2.1201 val=2.6878 perplexite val=14.70 ; best=2.6755 []
+
+17/12/2026 11:53:27/:epoque 49 / 49 ; i : 1365226 / 1437095 ; lr=0.0000300036 perte train=2.1302 val=2.6886 perplexite val=14.71 ; best=2.6755 [plateau -> lr reduit]
+
+17/12/2026 11:54:03/:epoque 49 / 49 ; i : 1437080 / 1437095 ; lr=0.0000300000 perte train=2.1160 val=2.6883 perplexite val=14.71 ; best=2.6755 []
+
+17/12/2026 11:54:06/:epoque 49 / 49 ; i : 1437095 / 1437095 ; lr=0.0000300000 perte train=1.8269 val=2.6883 perplexite val=14.71 ; best=2.6755 []
+
+17/12/2026 11:54:06/:précautions qu'on eût prises, moi le bras et se mit à rien autre
+un bonnet terrible; il eût été préfet mérite. Il était évidemment.
+
+
+18/12/2026 10:58:03/:epoque 0 / 49 ; i : 71854 / 1437095 ; lr=0.0059999855 perte train=4.6129 val=4.1008 perplexite val=60.39 ; best=4.1008 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 10:59:26/:epoque 0 / 49 ; i : 143708 / 1437095 ; lr=0.0059999420 perte train=4.0119 val=3.8700 perplexite val=47.94 ; best=3.8700 [NOUVEAU MEILLEUR -> best.txt]
+

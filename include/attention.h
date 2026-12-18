@@ -14,27 +14,28 @@
  * Clés / valeurs : k_j = Wk . E_j,  v_j = Wv . E_j    (da x d)
  * Tête h  : lignes [h*dh, (h+1)*dh) de q, k, v.
  */
-
 typedef struct {
     int N, d, da, nh, dh, nq;
 
     /* paramètres */
-    double *Wq, *Wk, *Wv;        /* Wq: da x (nq*d) ; Wk, Wv: da x d */
-    double *P;                   /* N x d */
+    double **Wq, **Wk, **Wv;        /* Wq: da x (nq*d) ; Wk, Wv: da x d */
+    double **P;                   /* N x d */
 
     /* gradients ACCUMULÉS (remis à zéro par attention_step) */
-    double *dWq, *dWk, *dWv, *dP;
+    double **dWq, **dWk, **dWv, **dP;
 
     /* caches de la passe avant */
-    double *E;                   /* N x d  */
+    double **E;                   /* N x d  */
     double *q;                   /* da     */
-    double *K, *V;               /* N x da */
-    double *p;                   /* nh x N : poids d'attention de chaque tête */
+    double **K, **V;               /* N x da */
+    double **p;                   /* nh x N : poids d'attention de chaque tête */
     double *c;                   /* da     : sortie */
 
     /* tampons de la passe arrière */
-    double *dq, *dp, *dK, *dV;
-    double *dE;                  /* N x d : gradient sur emb[token_j] (et sur P_j) */
+    double *dq;                   /* da */
+    double *dp;                   /* N : UN vecteur (pas **), réutilisé pour chaque tête */
+    double **dK, **dV;            /* N x da */
+    double **dE;                  /* N x d : gradient sur emb[token_j] (et sur P_j) */
 } Attention;
 
 Attention *new_attention(int N, int d, int da, int nh, int nq);

@@ -6,14 +6,21 @@
 
 #include "dataset.h"
 #include "file.h"
+#include "attention.h"
 
-Modele *new_modele(int n, Vocab *voc, Reseau *net);
+Modele *new_modele(int n, int NL, int da, int nh, Vocab *voc, Reseau *net);
+
+void afficher_attention(Modele *m, int *ctx);
 
 void free_modele(Modele *m);
 
 void free_network(Reseau *n);
 
 void display_network(Reseau n);
+
+int argmax_proba(const double *p, int V);
+double *forward_modele(Modele *m, int *ctx);
+double update_modele(Modele *m, int *ctx, int cible);
 
 Reseau *new_network(int nb_couche_cache, int nb_neuronnes_ch, double taux, int dimE, int dimO);
 
