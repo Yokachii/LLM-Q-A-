@@ -1,0 +1,455 @@
+18/12/2026 14:08:36/:epoque 0 / 9 ; i : 4168 / 83371 ; lr=0.0299981878 perte train=6.4281 val=6.2097 perplexite val=497.54 ; best=6.2097 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:38/:epoque 0 / 9 ; i : 8336 / 83371 ; lr=0.0299927501 perte train=6.2316 val=6.1256 perplexite val=457.40 ; best=6.1256 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:40/:epoque 0 / 9 ; i : 12504 / 83371 ; lr=0.0299836881 perte train=6.1088 val=6.0437 perplexite val=421.45 ; best=6.0437 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:43/:epoque 0 / 9 ; i : 16672 / 83371 ; lr=0.0299710040 perte train=6.0485 val=5.9825 perplexite val=396.42 ; best=5.9825 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:45/:epoque 0 / 9 ; i : 20840 / 83371 ; lr=0.0299547011 perte train=5.9031 val=5.8594 perplexite val=350.52 ; best=5.8594 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:47/:epoque 0 / 9 ; i : 25008 / 83371 ; lr=0.0299347833 perte train=5.7719 val=5.8109 perplexite val=333.93 ; best=5.8109 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:49/:epoque 0 / 9 ; i : 29176 / 83371 ; lr=0.0299112555 perte train=5.6866 val=5.7188 perplexite val=304.54 ; best=5.7188 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:52/:epoque 0 / 9 ; i : 33344 / 83371 ; lr=0.0298841236 perte train=5.6702 val=5.6183 perplexite val=275.43 ; best=5.6183 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:53/:epoque 0 / 9 ; i : 37512 / 83371 ; lr=0.0298533942 perte train=5.5477 val=5.5337 perplexite val=253.08 ; best=5.5337 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:08:55/:epoque 0 / 9 ; i : 41680 / 83371 ; lr=0.0298190749 perte train=5.4823 val=5.5394 perplexite val=254.52 ; best=5.5337 []
+
+18/12/2026 14:08:58/:epoque 0 / 9 ; i : 45848 / 83371 ; lr=0.0297811742 perte train=5.4372 val=5.3871 perplexite val=218.56 ; best=5.3871 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:00/:epoque 0 / 9 ; i : 50016 / 83371 ; lr=0.0297397015 perte train=5.4071 val=5.3984 perplexite val=221.04 ; best=5.3871 []
+
+18/12/2026 14:09:02/:epoque 0 / 9 ; i : 54184 / 83371 ; lr=0.0296946669 perte train=5.3122 val=5.4019 perplexite val=221.83 ; best=5.3871 []
+
+18/12/2026 14:09:04/:epoque 0 / 9 ; i : 58352 / 83371 ; lr=0.0296460815 perte train=5.3249 val=5.3408 perplexite val=208.67 ; best=5.3408 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:06/:epoque 0 / 9 ; i : 62520 / 83371 ; lr=0.0295939574 perte train=5.2438 val=5.3206 perplexite val=204.51 ; best=5.3206 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:08/:epoque 0 / 9 ; i : 66688 / 83371 ; lr=0.0295383075 perte train=5.2442 val=5.2817 perplexite val=196.70 ; best=5.2817 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:11/:epoque 0 / 9 ; i : 70856 / 83371 ; lr=0.0294791453 perte train=5.2288 val=5.2694 perplexite val=194.29 ; best=5.2694 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:13/:epoque 0 / 9 ; i : 75024 / 83371 ; lr=0.0294164856 perte train=5.1981 val=5.2986 perplexite val=200.06 ; best=5.2694 []
+
+18/12/2026 14:09:15/:epoque 0 / 9 ; i : 79192 / 83371 ; lr=0.0293503438 perte train=5.1680 val=5.2192 perplexite val=184.78 ; best=5.2192 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:17/:epoque 0 / 9 ; i : 83360 / 83371 ; lr=0.0292807362 perte train=5.1504 val=5.1417 perplexite val=171.01 ; best=5.1417 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:17/:epoque 0 / 9 ; i : 83371 / 83371 ; lr=0.0292805479 perte train=4.1816 val=5.1366 perplexite val=170.14 ; best=5.1366 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:17/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce d'hiquie Be" de Leil est donnbacent : Bais par Bo sont Bume Misme By Bubres B de Bome et Be.
+
+
+18/12/2026 14:09:19/:epoque 1 / 9 ; i : 4168 / 83371 ; lr=0.0292074826 perte train=4.8818 val=5.2475 perplexite val=190.09 ; best=5.1366 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+18/12/2026 14:09:21/:epoque 1 / 9 ; i : 8336 / 83371 ; lr=0.0203916907 perte train=4.9048 val=5.1451 perplexite val=171.58 ; best=5.1366 []
+
+18/12/2026 14:09:23/:epoque 1 / 9 ; i : 12504 / 83371 ; lr=0.0203357554 perte train=4.8658 val=5.0643 perplexite val=158.26 ; best=5.0643 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:26/:epoque 1 / 9 ; i : 16672 / 83371 ; lr=0.0202774457 perte train=4.8502 val=5.0991 perplexite val=163.88 ; best=5.0643 []
+
+18/12/2026 14:09:28/:epoque 1 / 9 ; i : 20840 / 83371 ; lr=0.0202167760 perte train=4.8700 val=5.0685 perplexite val=158.94 ; best=5.0643 []
+
+18/12/2026 14:09:30/:epoque 1 / 9 ; i : 25008 / 83371 ; lr=0.0201537613 perte train=4.8904 val=4.9984 perplexite val=148.17 ; best=4.9984 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:32/:epoque 1 / 9 ; i : 29176 / 83371 ; lr=0.0200884171 perte train=4.8526 val=4.9916 perplexite val=147.17 ; best=4.9916 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:35/:epoque 1 / 9 ; i : 33344 / 83371 ; lr=0.0200207595 perte train=4.8332 val=4.9986 perplexite val=148.21 ; best=4.9916 []
+
+18/12/2026 14:09:37/:epoque 1 / 9 ; i : 37512 / 83371 ; lr=0.0199508053 perte train=4.7995 val=4.9724 perplexite val=144.37 ; best=4.9724 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:39/:epoque 1 / 9 ; i : 41680 / 83371 ; lr=0.0198785716 perte train=4.8310 val=4.9529 perplexite val=141.58 ; best=4.9529 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:41/:epoque 1 / 9 ; i : 45848 / 83371 ; lr=0.0198040762 perte train=4.8451 val=4.9314 perplexite val=138.57 ; best=4.9314 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:44/:epoque 1 / 9 ; i : 50016 / 83371 ; lr=0.0197273377 perte train=4.7659 val=4.9216 perplexite val=137.22 ; best=4.9216 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:46/:epoque 1 / 9 ; i : 54184 / 83371 ; lr=0.0196483749 perte train=4.7920 val=4.9293 perplexite val=138.28 ; best=4.9216 []
+
+18/12/2026 14:09:48/:epoque 1 / 9 ; i : 58352 / 83371 ; lr=0.0195672072 perte train=4.7478 val=4.8917 perplexite val=133.18 ; best=4.8917 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:51/:epoque 1 / 9 ; i : 62520 / 83371 ; lr=0.0194838547 perte train=4.8118 val=4.8856 perplexite val=132.37 ; best=4.8856 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:09:53/:epoque 1 / 9 ; i : 66688 / 83371 ; lr=0.0193983380 perte train=4.7575 val=4.9044 perplexite val=134.89 ; best=4.8856 []
+
+18/12/2026 14:09:56/:epoque 1 / 9 ; i : 70856 / 83371 ; lr=0.0193106781 perte train=4.7755 val=4.9017 perplexite val=134.52 ; best=4.8856 []
+
+18/12/2026 14:09:59/:epoque 1 / 9 ; i : 75024 / 83371 ; lr=0.0192208967 perte train=4.7904 val=4.8908 perplexite val=133.06 ; best=4.8856 []
+
+18/12/2026 14:10:01/:epoque 1 / 9 ; i : 79192 / 83371 ; lr=0.0191290159 perte train=4.7670 val=4.8490 perplexite val=127.62 ; best=4.8490 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:03/:epoque 1 / 9 ; i : 83360 / 83371 ; lr=0.0190350584 perte train=4.7226 val=4.8958 perplexite val=133.73 ; best=4.8490 []
+
+18/12/2026 14:10:03/:epoque 1 / 9 ; i : 83371 / 83371 ; lr=0.0190348077 perte train=5.3400 val=4.8915 perplexite val=133.15 ; best=4.8490 []
+
+18/12/2026 14:10:03/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce qu'il est pas plus particiel. Aque, il vous siture.
+R: La solaire, une solès la planes ?
+R: Pour se est une sciellement qu'ains d'un lchance composez l'ouvte de près en fonction à dnis, ce thusvraique, au cielle, et en États-Unis des descrire de l'et de réponsant les fonction en ligne mecte belle ?
+R: L'extresor à cours primenides pofois une phrase est frichance et est hydemble préseelle implique ?
+R: Pour marvement d'un titre d'un puranger !
+R: Une retagne à plaît, 1//Giynave CEnghyorka Bique, mais Cieuiblique, Mangard
+R: Fian_____________________________________________________________0 - 40 thibaire Womgo Ciqua140 80 4. 4Q: Donnement hol, gri COlan)
+18/12/2026 14:10:05/:epoque 2 / 9 ; i : 4168 / 83371 ; lr=0.0189387912 perte train=4.5403 val=4.8760 perplexite val=131.10 ; best=4.8490 []
+
+18/12/2026 14:10:07/:epoque 2 / 9 ; i : 8336 / 83371 ; lr=0.0188407450 perte train=4.5824 val=4.9391 perplexite val=139.64 ; best=4.8490 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+18/12/2026 14:10:09/:epoque 2 / 9 ; i : 12504 / 83371 ; lr=0.0131184852 perte train=4.5165 val=4.7961 perplexite val=121.04 ; best=4.7961 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:11/:epoque 2 / 9 ; i : 16672 / 83371 ; lr=0.0130470623 perte train=4.4978 val=4.7665 perplexite val=117.51 ; best=4.7665 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:12/:epoque 2 / 9 ; i : 20840 / 83371 ; lr=0.0129742703 perte train=4.4837 val=4.8017 perplexite val=121.72 ; best=4.7665 []
+
+18/12/2026 14:10:15/:epoque 2 / 9 ; i : 25008 / 83371 ; lr=0.0129001272 perte train=4.4930 val=4.7883 perplexite val=120.10 ; best=4.7665 []
+
+18/12/2026 14:10:17/:epoque 2 / 9 ; i : 29176 / 83371 ; lr=0.0128246514 perte train=4.4386 val=4.7559 perplexite val=116.27 ; best=4.7559 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:19/:epoque 2 / 9 ; i : 33344 / 83371 ; lr=0.0127478614 perte train=4.4699 val=4.7723 perplexite val=118.19 ; best=4.7559 []
+
+18/12/2026 14:10:21/:epoque 2 / 9 ; i : 37512 / 83371 ; lr=0.0126697761 perte train=4.5109 val=4.7105 perplexite val=111.11 ; best=4.7105 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:23/:epoque 2 / 9 ; i : 41680 / 83371 ; lr=0.0125904149 perte train=4.4963 val=4.7268 perplexite val=112.93 ; best=4.7105 []
+
+18/12/2026 14:10:25/:epoque 2 / 9 ; i : 45848 / 83371 ; lr=0.0125097973 perte train=4.4467 val=4.7405 perplexite val=114.50 ; best=4.7105 []
+
+18/12/2026 14:10:27/:epoque 2 / 9 ; i : 50016 / 83371 ; lr=0.0124279432 perte train=4.4867 val=4.7246 perplexite val=112.68 ; best=4.7105 []
+
+18/12/2026 14:10:29/:epoque 2 / 9 ; i : 54184 / 83371 ; lr=0.0123448728 perte train=4.4634 val=4.7229 perplexite val=112.49 ; best=4.7105 []
+
+18/12/2026 14:10:30/:epoque 2 / 9 ; i : 58352 / 83371 ; lr=0.0122606065 perte train=4.4711 val=4.7220 perplexite val=112.39 ; best=4.7105 []
+
+18/12/2026 14:10:32/:epoque 2 / 9 ; i : 62520 / 83371 ; lr=0.0121751652 perte train=4.5182 val=4.6706 perplexite val=106.76 ; best=4.6706 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:34/:epoque 2 / 9 ; i : 66688 / 83371 ; lr=0.0120885700 perte train=4.4808 val=4.6827 perplexite val=108.06 ; best=4.6706 []
+
+18/12/2026 14:10:36/:epoque 2 / 9 ; i : 70856 / 83371 ; lr=0.0120008421 perte train=4.4388 val=4.7531 perplexite val=115.95 ; best=4.6706 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+18/12/2026 14:10:39/:epoque 2 / 9 ; i : 75024 / 83371 ; lr=0.0083384023 perte train=4.4515 val=4.6054 perplexite val=100.02 ; best=4.6054 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:41/:epoque 2 / 9 ; i : 79192 / 83371 ; lr=0.0082754528 perte train=4.3920 val=4.6033 perplexite val=99.81 ; best=4.6033 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:43/:epoque 2 / 9 ; i : 83360 / 83371 ; lr=0.0082117565 perte train=4.4007 val=4.5791 perplexite val=97.42 ; best=4.5791 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:43/:epoque 2 / 9 ; i : 83371 / 83371 ; lr=0.0082115874 perte train=5.0379 val=4.5821 perplexite val=97.72 ; best=4.5791 []
+
+18/12/2026 14:10:43/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce poeuse 8. 3. CPourExplique.
+
+
+18/12/2026 14:10:46/:epoque 3 / 9 ; i : 4168 / 83371 ; lr=0.0081471581 perte train=4.2593 val=4.5981 perplexite val=99.30 ; best=4.5791 []
+
+18/12/2026 14:10:49/:epoque 3 / 9 ; i : 8336 / 83371 ; lr=0.0080820136 perte train=4.2215 val=4.5824 perplexite val=97.75 ; best=4.5791 []
+
+18/12/2026 14:10:52/:epoque 3 / 9 ; i : 12504 / 83371 ; lr=0.0080161700 perte train=4.2981 val=4.5773 perplexite val=97.25 ; best=4.5773 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:53/:epoque 3 / 9 ; i : 16672 / 83371 ; lr=0.0079496436 perte train=4.2040 val=4.5882 perplexite val=98.31 ; best=4.5773 []
+
+18/12/2026 14:10:55/:epoque 3 / 9 ; i : 20840 / 83371 ; lr=0.0078824508 perte train=4.2218 val=4.5483 perplexite val=94.47 ; best=4.5483 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:10:57/:epoque 3 / 9 ; i : 25008 / 83371 ; lr=0.0078146080 perte train=4.1964 val=4.5819 perplexite val=97.70 ; best=4.5483 []
+
+18/12/2026 14:10:58/:epoque 3 / 9 ; i : 29176 / 83371 ; lr=0.0077461322 perte train=4.3080 val=4.5944 perplexite val=98.93 ; best=4.5483 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+18/12/2026 14:11:00/:epoque 3 / 9 ; i : 33344 / 83371 ; lr=0.0055955103 perte train=4.1715 val=4.5365 perplexite val=93.36 ; best=4.5365 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:02/:epoque 3 / 9 ; i : 37512 / 83371 ; lr=0.0055447149 perte train=4.1916 val=4.5429 perplexite val=93.96 ; best=4.5365 []
+
+18/12/2026 14:11:04/:epoque 3 / 9 ; i : 41680 / 83371 ; lr=0.0054934953 perte train=4.2831 val=4.5434 perplexite val=94.01 ; best=4.5365 []
+
+18/12/2026 14:11:05/:epoque 3 / 9 ; i : 45848 / 83371 ; lr=0.0054418641 perte train=4.1768 val=4.5608 perplexite val=95.66 ; best=4.5365 []
+
+18/12/2026 14:11:07/:epoque 3 / 9 ; i : 50016 / 83371 ; lr=0.0053898341 perte train=4.2005 val=4.5445 perplexite val=94.12 ; best=4.5365 []
+
+18/12/2026 14:11:09/:epoque 3 / 9 ; i : 54184 / 83371 ; lr=0.0053374181 perte train=4.2165 val=4.5134 perplexite val=91.23 ; best=4.5134 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:11/:epoque 3 / 9 ; i : 58352 / 83371 ; lr=0.0052846291 perte train=4.1732 val=4.4919 perplexite val=89.29 ; best=4.4919 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:13/:epoque 3 / 9 ; i : 62520 / 83371 ; lr=0.0052314800 perte train=4.2128 val=4.5160 perplexite val=91.47 ; best=4.4919 []
+
+18/12/2026 14:11:15/:epoque 3 / 9 ; i : 66688 / 83371 ; lr=0.0051779839 perte train=4.1648 val=4.5015 perplexite val=90.15 ; best=4.4919 []
+
+18/12/2026 14:11:17/:epoque 3 / 9 ; i : 70856 / 83371 ; lr=0.0051241541 perte train=4.1656 val=4.4883 perplexite val=88.97 ; best=4.4883 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:18/:epoque 3 / 9 ; i : 75024 / 83371 ; lr=0.0050700039 perte train=4.1887 val=4.4977 perplexite val=89.81 ; best=4.4883 []
+
+18/12/2026 14:11:20/:epoque 3 / 9 ; i : 79192 / 83371 ; lr=0.0050155465 perte train=4.1268 val=4.4992 perplexite val=89.95 ; best=4.4883 []
+
+18/12/2026 14:11:22/:epoque 3 / 9 ; i : 83360 / 83371 ; lr=0.0049607955 perte train=4.1902 val=4.4935 perplexite val=89.43 ; best=4.4883 []
+
+18/12/2026 14:11:22/:epoque 3 / 9 ; i : 83371 / 83371 ; lr=0.0049606506 perte train=3.5071 val=4.4926 perplexite val=89.36 ; best=4.4883 []
+
+18/12/2026 14:11:22/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce qui malyent une Édent à 3.
+
+
+18/12/2026 14:11:24/:epoque 4 / 9 ; i : 4168 / 83371 ; lr=0.0049056187 perte train=4.0047 val=4.4885 perplexite val=88.99 ; best=4.4883 []
+
+18/12/2026 14:11:25/:epoque 4 / 9 ; i : 8336 / 83371 ; lr=0.0048503202 perte train=4.0139 val=4.4886 perplexite val=89.00 ; best=4.4883 []
+
+18/12/2026 14:11:27/:epoque 4 / 9 ; i : 12504 / 83371 ; lr=0.0047947689 perte train=4.0565 val=4.4977 perplexite val=89.81 ; best=4.4883 []
+
+18/12/2026 14:11:29/:epoque 4 / 9 ; i : 16672 / 83371 ; lr=0.0047389783 perte train=4.0775 val=4.5151 perplexite val=91.38 ; best=4.4883 [plateau -> lr reduit]
+
+18/12/2026 14:11:30/:epoque 4 / 9 ; i : 20840 / 83371 ; lr=0.0046829622 perte train=4.0764 val=4.5010 perplexite val=90.11 ; best=4.4883 []
+
+18/12/2026 14:11:32/:epoque 4 / 9 ; i : 25008 / 83371 ; lr=0.0046267345 perte train=4.0654 val=4.5000 perplexite val=90.02 ; best=4.4883 []
+
+18/12/2026 14:11:34/:epoque 4 / 9 ; i : 29176 / 83371 ; lr=0.0045703091 perte train=4.0648 val=4.4794 perplexite val=88.18 ; best=4.4794 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:36/:epoque 4 / 9 ; i : 33344 / 83371 ; lr=0.0045136998 perte train=4.0843 val=4.4752 perplexite val=87.82 ; best=4.4752 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:38/:epoque 4 / 9 ; i : 37512 / 83371 ; lr=0.0044569206 perte train=4.0574 val=4.4626 perplexite val=86.71 ; best=4.4626 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:39/:epoque 4 / 9 ; i : 41680 / 83371 ; lr=0.0043999856 perte train=4.0912 val=4.4504 perplexite val=85.66 ; best=4.4504 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:41/:epoque 4 / 9 ; i : 45848 / 83371 ; lr=0.0043429087 perte train=4.0357 val=4.4528 perplexite val=85.86 ; best=4.4504 []
+
+18/12/2026 14:11:43/:epoque 4 / 9 ; i : 50016 / 83371 ; lr=0.0042857041 perte train=4.0296 val=4.4527 perplexite val=85.86 ; best=4.4504 []
+
+18/12/2026 14:11:45/:epoque 4 / 9 ; i : 54184 / 83371 ; lr=0.0042283858 perte train=4.0894 val=4.4515 perplexite val=85.75 ; best=4.4504 []
+
+18/12/2026 14:11:46/:epoque 4 / 9 ; i : 58352 / 83371 ; lr=0.0041709680 perte train=4.0840 val=4.4577 perplexite val=86.29 ; best=4.4504 []
+
+18/12/2026 14:11:48/:epoque 4 / 9 ; i : 62520 / 83371 ; lr=0.0041134649 perte train=4.0666 val=4.4590 perplexite val=86.40 ; best=4.4504 []
+
+18/12/2026 14:11:50/:epoque 4 / 9 ; i : 66688 / 83371 ; lr=0.0040558906 perte train=4.1104 val=4.4580 perplexite val=86.31 ; best=4.4504 []
+
+18/12/2026 14:11:52/:epoque 4 / 9 ; i : 70856 / 83371 ; lr=0.0039982594 perte train=4.0036 val=4.4538 perplexite val=85.96 ; best=4.4504 []
+
+18/12/2026 14:11:53/:epoque 4 / 9 ; i : 75024 / 83371 ; lr=0.0039405854 perte train=4.0663 val=4.4508 perplexite val=85.70 ; best=4.4504 [plateau -> lr reduit]
+
+18/12/2026 14:11:55/:epoque 4 / 9 ; i : 79192 / 83371 ; lr=0.0038828829 perte train=4.0398 val=4.4438 perplexite val=85.09 ; best=4.4438 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:58/:epoque 4 / 9 ; i : 83360 / 83371 ; lr=0.0038251662 perte train=4.0678 val=4.4282 perplexite val=83.78 ; best=4.4282 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:11:58/:epoque 4 / 9 ; i : 83371 / 83371 ; lr=0.0038250139 perte train=3.1141 val=4.4303 perplexite val=83.95 ; best=4.4282 []
+
+18/12/2026 14:11:58/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce de 2).
+
+
+18/12/2026 14:12:00/:epoque 5 / 9 ; i : 4168 / 83371 ; lr=0.0037672971 perte train=3.9241 val=4.4463 perplexite val=85.31 ; best=4.4282 []
+
+18/12/2026 14:12:01/:epoque 5 / 9 ; i : 8336 / 83371 ; lr=0.0037095945 perte train=3.9272 val=4.4462 perplexite val=85.30 ; best=4.4282 []
+
+18/12/2026 14:12:03/:epoque 5 / 9 ; i : 12504 / 83371 ; lr=0.0036519205 perte train=3.8906 val=4.4396 perplexite val=84.74 ; best=4.4282 []
+
+18/12/2026 14:12:05/:epoque 5 / 9 ; i : 16672 / 83371 ; lr=0.0035942891 perte train=3.9379 val=4.4424 perplexite val=84.98 ; best=4.4282 []
+
+18/12/2026 14:12:07/:epoque 5 / 9 ; i : 20840 / 83371 ; lr=0.0035367146 perte train=3.9403 val=4.4499 perplexite val=85.61 ; best=4.4282 []
+
+18/12/2026 14:12:09/:epoque 5 / 9 ; i : 25008 / 83371 ; lr=0.0034792112 perte train=3.9252 val=4.4395 perplexite val=84.73 ; best=4.4282 []
+
+18/12/2026 14:12:11/:epoque 5 / 9 ; i : 29176 / 83371 ; lr=0.0034217932 perte train=3.9627 val=4.4370 perplexite val=84.52 ; best=4.4282 [plateau -> lr reduit]
+
+18/12/2026 14:12:12/:epoque 5 / 9 ; i : 33344 / 83371 ; lr=0.0033644746 perte train=3.8923 val=4.4402 perplexite val=84.79 ; best=4.4282 []
+
+18/12/2026 14:12:14/:epoque 5 / 9 ; i : 37512 / 83371 ; lr=0.0033072696 perte train=4.0108 val=4.4327 perplexite val=84.15 ; best=4.4282 []
+
+18/12/2026 14:12:16/:epoque 5 / 9 ; i : 41680 / 83371 ; lr=0.0032501923 perte train=3.9990 val=4.4343 perplexite val=84.29 ; best=4.4282 []
+
+18/12/2026 14:12:17/:epoque 5 / 9 ; i : 45848 / 83371 ; lr=0.0031932567 perte train=4.0011 val=4.4241 perplexite val=83.44 ; best=4.4241 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:19/:epoque 5 / 9 ; i : 50016 / 83371 ; lr=0.0031364771 perte train=3.9119 val=4.4257 perplexite val=83.58 ; best=4.4241 []
+
+18/12/2026 14:12:21/:epoque 5 / 9 ; i : 54184 / 83371 ; lr=0.0030798672 perte train=3.9538 val=4.4242 perplexite val=83.44 ; best=4.4241 []
+
+18/12/2026 14:12:22/:epoque 5 / 9 ; i : 58352 / 83371 ; lr=0.0030234412 perte train=3.9757 val=4.4109 perplexite val=82.35 ; best=4.4109 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:24/:epoque 5 / 9 ; i : 62520 / 83371 ; lr=0.0029672129 perte train=3.9394 val=4.4089 perplexite val=82.18 ; best=4.4089 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:26/:epoque 5 / 9 ; i : 66688 / 83371 ; lr=0.0029111961 perte train=3.9339 val=4.4065 perplexite val=81.98 ; best=4.4065 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:28/:epoque 5 / 9 ; i : 70856 / 83371 ; lr=0.0028554048 perte train=3.9459 val=4.4260 perplexite val=83.59 ; best=4.4065 []
+
+18/12/2026 14:12:29/:epoque 5 / 9 ; i : 75024 / 83371 ; lr=0.0027998526 perte train=3.9759 val=4.4050 perplexite val=81.86 ; best=4.4050 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:31/:epoque 5 / 9 ; i : 79192 / 83371 ; lr=0.0027445534 perte train=3.8896 val=4.4161 perplexite val=82.77 ; best=4.4050 []
+
+18/12/2026 14:12:33/:epoque 5 / 9 ; i : 83360 / 83371 ; lr=0.0026895206 perte train=3.9572 val=4.3888 perplexite val=80.55 ; best=4.3888 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:33/:epoque 5 / 9 ; i : 83371 / 83371 ; lr=0.0026893757 perte train=3.8658 val=4.3900 perplexite val=80.64 ; best=4.3888 []
+
+18/12/2026 14:12:33/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce passant, 4, 5, 92.
+
+
+18/12/2026 14:12:35/:epoque 6 / 9 ; i : 4168 / 83371 ; lr=0.0026346238 perte train=3.7995 val=4.3870 perplexite val=80.40 ; best=4.3870 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:37/:epoque 6 / 9 ; i : 8336 / 83371 ; lr=0.0025801655 perte train=3.8207 val=4.4035 perplexite val=81.74 ; best=4.3870 []
+
+18/12/2026 14:12:38/:epoque 6 / 9 ; i : 12504 / 83371 ; lr=0.0025260143 perte train=3.8440 val=4.4090 perplexite val=82.18 ; best=4.3870 []
+
+18/12/2026 14:12:40/:epoque 6 / 9 ; i : 16672 / 83371 ; lr=0.0024721835 perte train=3.8659 val=4.4215 perplexite val=83.22 ; best=4.3870 []
+
+18/12/2026 14:12:42/:epoque 6 / 9 ; i : 20840 / 83371 ; lr=0.0024186864 perte train=3.8234 val=4.4188 perplexite val=82.99 ; best=4.3870 []
+
+18/12/2026 14:12:43/:epoque 6 / 9 ; i : 25008 / 83371 ; lr=0.0023655362 perte train=3.8084 val=4.4243 perplexite val=83.46 ; best=4.3870 []
+
+18/12/2026 14:12:45/:epoque 6 / 9 ; i : 29176 / 83371 ; lr=0.0023127460 perte train=3.8450 val=4.4127 perplexite val=82.49 ; best=4.3870 []
+
+18/12/2026 14:12:47/:epoque 6 / 9 ; i : 33344 / 83371 ; lr=0.0022603288 perte train=3.8304 val=4.4045 perplexite val=81.82 ; best=4.3870 []
+
+18/12/2026 14:12:49/:epoque 6 / 9 ; i : 37512 / 83371 ; lr=0.0022082976 perte train=3.8924 val=4.3940 perplexite val=80.96 ; best=4.3870 [plateau -> lr reduit]
+
+18/12/2026 14:12:51/:epoque 6 / 9 ; i : 41680 / 83371 ; lr=0.0021566651 perte train=3.8308 val=4.3925 perplexite val=80.84 ; best=4.3870 []
+
+18/12/2026 14:12:52/:epoque 6 / 9 ; i : 45848 / 83371 ; lr=0.0021054442 perte train=3.8311 val=4.3894 perplexite val=80.59 ; best=4.3870 []
+
+18/12/2026 14:12:54/:epoque 6 / 9 ; i : 50016 / 83371 ; lr=0.0020546475 perte train=3.8786 val=4.3819 perplexite val=79.99 ; best=4.3819 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:56/:epoque 6 / 9 ; i : 54184 / 83371 ; lr=0.0020042874 perte train=3.9085 val=4.3774 perplexite val=79.63 ; best=4.3774 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:12:58/:epoque 6 / 9 ; i : 58352 / 83371 ; lr=0.0019543765 perte train=3.8337 val=4.3651 perplexite val=78.66 ; best=4.3651 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:13:00/:epoque 6 / 9 ; i : 62520 / 83371 ; lr=0.0019049270 perte train=3.8938 val=4.3905 perplexite val=80.68 ; best=4.3651 []
+
+18/12/2026 14:13:03/:epoque 6 / 9 ; i : 66688 / 83371 ; lr=0.0018559511 perte train=3.8255 val=4.3731 perplexite val=79.29 ; best=4.3651 []
+
+18/12/2026 14:13:05/:epoque 6 / 9 ; i : 70856 / 83371 ; lr=0.0018074609 perte train=3.8373 val=4.3838 perplexite val=80.14 ; best=4.3651 []
+
+18/12/2026 14:13:07/:epoque 6 / 9 ; i : 75024 / 83371 ; lr=0.0017594684 perte train=3.8951 val=4.3696 perplexite val=79.01 ; best=4.3651 []
+
+18/12/2026 14:13:09/:epoque 6 / 9 ; i : 79192 / 83371 ; lr=0.0017119854 perte train=3.8310 val=4.3677 perplexite val=78.86 ; best=4.3651 []
+
+18/12/2026 14:13:11/:epoque 6 / 9 ; i : 83360 / 83371 ; lr=0.0016650236 perte train=3.8787 val=4.3811 perplexite val=79.92 ; best=4.3651 []
+
+18/12/2026 14:13:11/:epoque 6 / 9 ; i : 83371 / 83371 ; lr=0.0016649004 perte train=3.4731 val=4.3805 perplexite val=79.88 ; best=4.3651 []
+
+18/12/2026 14:13:11/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce qui se déption du solution les des ou aux, chanis.
+
+
+18/12/2026 14:13:13/:epoque 7 / 9 ; i : 4168 / 83371 ; lr=0.0016184728 perte train=3.7285 val=4.3694 perplexite val=79.00 ; best=4.3651 [plateau -> lr reduit]
+
+18/12/2026 14:13:15/:epoque 7 / 9 ; i : 8336 / 83371 ; lr=0.0015725896 perte train=3.7463 val=4.3702 perplexite val=79.06 ; best=4.3651 []
+
+18/12/2026 14:13:17/:epoque 7 / 9 ; i : 12504 / 83371 ; lr=0.0015272619 perte train=3.7892 val=4.3676 perplexite val=78.85 ; best=4.3651 []
+
+18/12/2026 14:13:19/:epoque 7 / 9 ; i : 16672 / 83371 ; lr=0.0014825010 perte train=3.7801 val=4.3580 perplexite val=78.10 ; best=4.3580 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:13:22/:epoque 7 / 9 ; i : 20840 / 83371 ; lr=0.0014383179 perte train=3.7489 val=4.3659 perplexite val=78.72 ; best=4.3580 []
+
+18/12/2026 14:13:24/:epoque 7 / 9 ; i : 25008 / 83371 ; lr=0.0013947236 perte train=3.7327 val=4.3659 perplexite val=78.72 ; best=4.3580 []
+
+18/12/2026 14:13:26/:epoque 7 / 9 ; i : 29176 / 83371 ; lr=0.0013517287 perte train=3.7798 val=4.3683 perplexite val=78.91 ; best=4.3580 []
+
+18/12/2026 14:13:28/:epoque 7 / 9 ; i : 33344 / 83371 ; lr=0.0013093439 perte train=3.7097 val=4.3633 perplexite val=78.52 ; best=4.3580 []
+
+18/12/2026 14:13:30/:epoque 7 / 9 ; i : 37512 / 83371 ; lr=0.0012675797 perte train=3.7655 val=4.3638 perplexite val=78.55 ; best=4.3580 []
+
+18/12/2026 14:13:32/:epoque 7 / 9 ; i : 41680 / 83371 ; lr=0.0012264462 perte train=3.7780 val=4.3621 perplexite val=78.42 ; best=4.3580 []
+
+18/12/2026 14:13:33/:epoque 7 / 9 ; i : 45848 / 83371 ; lr=0.0011859538 perte train=3.7828 val=4.3656 perplexite val=78.70 ; best=4.3580 []
+
+18/12/2026 14:13:35/:epoque 7 / 9 ; i : 50016 / 83371 ; lr=0.0011461123 perte train=3.8118 val=4.3617 perplexite val=78.39 ; best=4.3580 [plateau -> lr reduit]
+
+18/12/2026 14:13:37/:epoque 7 / 9 ; i : 54184 / 83371 ; lr=0.0011069317 perte train=3.7738 val=4.3555 perplexite val=77.91 ; best=4.3555 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:13:39/:epoque 7 / 9 ; i : 58352 / 83371 ; lr=0.0010684215 perte train=3.7595 val=4.3565 perplexite val=77.98 ; best=4.3555 []
+
+18/12/2026 14:13:41/:epoque 7 / 9 ; i : 62520 / 83371 ; lr=0.0010305913 perte train=3.8089 val=4.3595 perplexite val=78.22 ; best=4.3555 []
+
+18/12/2026 14:13:42/:epoque 7 / 9 ; i : 66688 / 83371 ; lr=0.0009934503 perte train=3.7707 val=4.3643 perplexite val=78.60 ; best=4.3555 []
+
+18/12/2026 14:13:44/:epoque 7 / 9 ; i : 70856 / 83371 ; lr=0.0009570079 perte train=3.7821 val=4.3622 perplexite val=78.43 ; best=4.3555 []
+
+18/12/2026 14:13:45/:epoque 7 / 9 ; i : 75024 / 83371 ; lr=0.0009212729 perte train=3.8091 val=4.3679 perplexite val=78.88 ; best=4.3555 []
+
+18/12/2026 14:13:47/:epoque 7 / 9 ; i : 79192 / 83371 ; lr=0.0008862541 perte train=3.7898 val=4.3581 perplexite val=78.11 ; best=4.3555 []
+
+18/12/2026 14:13:49/:epoque 7 / 9 ; i : 83360 / 83371 ; lr=0.0008519602 perte train=3.7838 val=4.3567 perplexite val=78.00 ; best=4.3555 []
+
+18/12/2026 14:13:49/:epoque 7 / 9 ; i : 83371 / 83371 ; lr=0.0008518707 perte train=2.8305 val=4.3566 perplexite val=77.99 ; best=4.3555 [plateau -> lr reduit]
+
+18/12/2026 14:13:49/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce qui se quids, nom de 3, de la divisé en alloine, et été du soleil s'est un légumé, mais ne plais.
+
+
+18/12/2026 14:13:50/:epoque 8 / 9 ; i : 4168 / 83371 ; lr=0.0008183121 perte train=3.6989 val=4.3599 perplexite val=78.25 ; best=4.3555 []
+
+18/12/2026 14:13:52/:epoque 8 / 9 ; i : 8336 / 83371 ; lr=0.0007854952 perte train=3.7341 val=4.3591 perplexite val=78.19 ; best=4.3555 []
+
+18/12/2026 14:13:53/:epoque 8 / 9 ; i : 12504 / 83371 ; lr=0.0007534281 perte train=3.6850 val=4.3593 perplexite val=78.20 ; best=4.3555 []
+
+18/12/2026 14:13:55/:epoque 8 / 9 ; i : 16672 / 83371 ; lr=0.0007221186 perte train=3.7036 val=4.3577 perplexite val=78.08 ; best=4.3555 []
+
+18/12/2026 14:13:56/:epoque 8 / 9 ; i : 20840 / 83371 ; lr=0.0006915745 perte train=3.6868 val=4.3563 perplexite val=77.97 ; best=4.3555 []
+
+18/12/2026 14:13:58/:epoque 8 / 9 ; i : 25008 / 83371 ; lr=0.0006618034 perte train=3.6813 val=4.3519 perplexite val=77.62 ; best=4.3519 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:14:00/:epoque 8 / 9 ; i : 29176 / 83371 ; lr=0.0006328125 perte train=3.7190 val=4.3529 perplexite val=77.70 ; best=4.3519 []
+
+18/12/2026 14:14:01/:epoque 8 / 9 ; i : 33344 / 83371 ; lr=0.0006046090 perte train=3.7103 val=4.3573 perplexite val=78.05 ; best=4.3519 []
+
+18/12/2026 14:14:03/:epoque 8 / 9 ; i : 37512 / 83371 ; lr=0.0005771999 perte train=3.6853 val=4.3602 perplexite val=78.27 ; best=4.3519 []
+
+18/12/2026 14:14:05/:epoque 8 / 9 ; i : 41680 / 83371 ; lr=0.0005505919 perte train=3.6962 val=4.3509 perplexite val=77.55 ; best=4.3509 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:14:07/:epoque 8 / 9 ; i : 45848 / 83371 ; lr=0.0005247916 perte train=3.7061 val=4.3479 perplexite val=77.31 ; best=4.3479 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:14:08/:epoque 8 / 9 ; i : 50016 / 83371 ; lr=0.0004998054 perte train=3.7186 val=4.3481 perplexite val=77.33 ; best=4.3479 []
+
+18/12/2026 14:14:11/:epoque 8 / 9 ; i : 54184 / 83371 ; lr=0.0004756394 perte train=3.7190 val=4.3457 perplexite val=77.14 ; best=4.3457 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:14:12/:epoque 8 / 9 ; i : 58352 / 83371 ; lr=0.0004522996 perte train=3.6987 val=4.3504 perplexite val=77.51 ; best=4.3457 []
+
+18/12/2026 14:14:14/:epoque 8 / 9 ; i : 62520 / 83371 ; lr=0.0004297917 perte train=3.7318 val=4.3482 perplexite val=77.34 ; best=4.3457 []
+
+18/12/2026 14:14:16/:epoque 8 / 9 ; i : 66688 / 83371 ; lr=0.0004081214 perte train=3.7297 val=4.3454 perplexite val=77.12 ; best=4.3454 [NOUVEAU MEILLEUR -> best.txt]
+
+18/12/2026 14:14:18/:epoque 8 / 9 ; i : 70856 / 83371 ; lr=0.0003872939 perte train=3.7753 val=4.3476 perplexite val=77.29 ; best=4.3454 []
+
+18/12/2026 14:14:20/:epoque 8 / 9 ; i : 75024 / 83371 ; lr=0.0003673143 perte train=3.7334 val=4.3502 perplexite val=77.49 ; best=4.3454 []
+
+18/12/2026 14:14:22/:epoque 8 / 9 ; i : 79192 / 83371 ; lr=0.0003481877 perte train=3.8075 val=4.3461 perplexite val=77.18 ; best=4.3454 []
+
+18/12/2026 14:14:23/:epoque 8 / 9 ; i : 83360 / 83371 ; lr=0.0003299187 perte train=3.7032 val=4.3460 perplexite val=77.17 ; best=4.3454 []
+
+18/12/2026 14:14:24/:epoque 8 / 9 ; i : 83371 / 83371 ; lr=0.0003298716 perte train=2.3290 val=4.3460 perplexite val=77.17 ; best=4.3454 []
+
+18/12/2026 14:14:24/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce qu'à l'iste mots soustre
+
+
+18/12/2026 14:14:25/:epoque 9 / 9 ; i : 4168 / 83371 ; lr=0.0003124670 perte train=3.6262 val=4.3483 perplexite val=77.35 ; best=4.3454 []
+
+18/12/2026 14:14:27/:epoque 9 / 9 ; i : 8336 / 83371 ; lr=0.0002959288 perte train=3.6607 val=4.3502 perplexite val=77.49 ; best=4.3454 []
+
+18/12/2026 14:14:28/:epoque 9 / 9 ; i : 12504 / 83371 ; lr=0.0002802612 perte train=3.7105 val=4.3490 perplexite val=77.40 ; best=4.3454 [plateau -> lr reduit]
+
+18/12/2026 14:14:30/:epoque 9 / 9 ; i : 16672 / 83371 ; lr=0.0002654679 perte train=3.6669 val=4.3486 perplexite val=77.37 ; best=4.3454 []
+
+18/12/2026 14:14:32/:epoque 9 / 9 ; i : 20840 / 83371 ; lr=0.0002515527 perte train=3.6768 val=4.3498 perplexite val=77.46 ; best=4.3454 []
+
+18/12/2026 14:14:34/:epoque 9 / 9 ; i : 25008 / 83371 ; lr=0.0002385189 perte train=3.6297 val=4.3488 perplexite val=77.39 ; best=4.3454 []
+
+18/12/2026 14:14:35/:epoque 9 / 9 ; i : 29176 / 83371 ; lr=0.0002263698 perte train=3.6975 val=4.3525 perplexite val=77.67 ; best=4.3454 []
+
+18/12/2026 14:14:37/:epoque 9 / 9 ; i : 33344 / 83371 ; lr=0.0002151084 perte train=3.7237 val=4.3492 perplexite val=77.42 ; best=4.3454 []
+
+18/12/2026 14:14:39/:epoque 9 / 9 ; i : 37512 / 83371 ; lr=0.0002047374 perte train=3.7198 val=4.3498 perplexite val=77.46 ; best=4.3454 []
+
+18/12/2026 14:14:40/:epoque 9 / 9 ; i : 41680 / 83371 ; lr=0.0001952594 perte train=3.6621 val=4.3496 perplexite val=77.45 ; best=4.3454 []
+
+18/12/2026 14:14:41/:epoque 9 / 9 ; i : 45848 / 83371 ; lr=0.0001866768 perte train=3.6486 val=4.3502 perplexite val=77.49 ; best=4.3454 [plateau -> lr reduit]
+
+18/12/2026 14:14:44/:epoque 9 / 9 ; i : 50016 / 83371 ; lr=0.0001789917 perte train=3.7108 val=4.3481 perplexite val=77.33 ; best=4.3454 []
+
+18/12/2026 14:14:45/:epoque 9 / 9 ; i : 54184 / 83371 ; lr=0.0001722059 perte train=3.7087 val=4.3498 perplexite val=77.46 ; best=4.3454 []
+
+18/12/2026 14:14:47/:epoque 9 / 9 ; i : 58352 / 83371 ; lr=0.0001663211 perte train=3.6913 val=4.3489 perplexite val=77.40 ; best=4.3454 []
+
+18/12/2026 14:14:49/:epoque 9 / 9 ; i : 62520 / 83371 ; lr=0.0001613389 perte train=3.6750 val=4.3477 perplexite val=77.30 ; best=4.3454 []
+
+18/12/2026 14:14:51/:epoque 9 / 9 ; i : 66688 / 83371 ; lr=0.0001572603 perte train=3.6747 val=4.3504 perplexite val=77.51 ; best=4.3454 []
+
+18/12/2026 14:14:52/:epoque 9 / 9 ; i : 70856 / 83371 ; lr=0.0001540865 perte train=3.7175 val=4.3481 perplexite val=77.33 ; best=4.3454 []
+
+18/12/2026 14:14:54/:epoque 9 / 9 ; i : 75024 / 83371 ; lr=0.0001518181 perte train=3.7400 val=4.3488 perplexite val=77.38 ; best=4.3454 []
+
+18/12/2026 14:14:56/:epoque 9 / 9 ; i : 79192 / 83371 ; lr=0.0001504559 perte train=3.6529 val=4.3472 perplexite val=77.26 ; best=4.3454 [plateau -> lr reduit]
+
+18/12/2026 14:14:57/:epoque 9 / 9 ; i : 83360 / 83371 ; lr=0.0001500000 perte train=3.6838 val=4.3461 perplexite val=77.18 ; best=4.3454 []
+
+18/12/2026 14:14:57/:epoque 9 / 9 ; i : 83371 / 83371 ; lr=0.0001500000 perte train=4.8294 val=4.3460 perplexite val=77.17 ; best=4.3454 []
+
+18/12/2026 14:14:57/:ment du tableau périodique est le tellure (Te). Son numéro atomique est 52, ce qui signifie ?
+R: Je suis défleur changt-il s'il vous plaînatiquez c'est plus de 4$.
+
+

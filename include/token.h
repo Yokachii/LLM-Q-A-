@@ -14,6 +14,7 @@ typedef struct {
     int *rank; // rank[a*V + b] = k (l'id du token dans str) si (a,b) est la fusion k, sinon -1
 } Tokenizer;
 
+void bpe_decode_o(const Tokenizer *t, const int *tok, long n);
 Tokenizer *bpe_train(const unsigned char *txt, long n, int V_cible);
 long bpe_encode(const Tokenizer *t, const unsigned char *txt, long n, int *out);  // out : capacité n ; retourne le nb de tokens
 void bpe_decode(const Tokenizer *t, const int *tok, long n, FILE *o);

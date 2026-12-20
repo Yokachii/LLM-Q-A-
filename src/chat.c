@@ -1,6 +1,7 @@
 #include "../include/dataset.h"
 #include "../include/perceptron.h"
 #include "../include/file.h"
+#include "../include/token.h"
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
@@ -24,7 +25,10 @@ int main(int argc, char *argv[]) {
     while (fgets(question, sizeof question, stdin) && question[0] != '\n') {
         question[strcspn(question, "\n")] = '\0';
         snprintf(prompt, sizeof prompt, "Q: %s\nR: ", question);
+        
         encoder_amorce(voc, prompt, m->N, amorce);
+        // bpe_decode_o(m->voc->tk,amorce);
+        afficher_attention(m, amorce);
         generer_f(m, taille, temp, amorce, stdout);
         printf("Question > ");
     }
